@@ -38,7 +38,7 @@ const afterSchoolData = [
     history: '移動履歴あり',
     battery: '最大約1週間',
     monthly: '539円',
-    note: '2026年4月1日付の公式告知で現行端末の販売が終了しています（2026年10月17日 公式確認）。新規の購入はできません。既にお持ちの場合、エリア通知・移動履歴に対応しており、電池持ちは上記2機種より短いため、こまめな充電が前提です。',
+    note: '2026年4月1日付の公式告知で現行端末の販売が終了しています（2026年10月17日 公式確認）。新規の購入はできません。また、2026年11月18日からサイバー攻撃への対策として専用アプリ「Pocket GPS」が停止しています（公式は12月7日の週の再開を目標・2026年11月29日 公式確認）。既にお持ちの場合、エリア通知・移動履歴に対応しており、電池持ちは上記2機種より短いため、こまめな充電が前提です。',
   },
 ];
 
@@ -90,7 +90,7 @@ export default function AfterSchoolComparePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: '学童・習い事の行き帰りに子供GPS比較', datePublished: '2026-06-27', dateModified: '2026-06-27', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: '学童・習い事の行き帰りに子供GPS比較', datePublished: '2026-06-27', dateModified: '2026-11-29', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: '比較', href: '/compare/' }, { name: '学童・習い事向けGPS比較' }]} />
 
       <section className="bg-[#F4F7FA] py-12">

@@ -41,7 +41,7 @@ const costData = [
     initial: '事務手数料3,300円',
     contract: '縛りなし',
     tco: '37,224円',
-    note: '2026年4月1日付の公式告知で現行端末の販売が終了しています（2026年10月17日 公式確認）。新規の購入はできません。参考として、販売時の本体価格・初期事務手数料3,300円をもとにした3年総額を掲載しています。',
+    note: '2026年4月1日付の公式告知で現行端末の販売が終了しています（2026年10月17日 公式確認）。新規の購入はできません。また、2026年11月18日からサイバー攻撃への対策として専用アプリ「Pocket GPS」が停止しています（公式は12月7日の週の再開を目標・2026年11月29日 公式確認）。参考として、販売時の本体価格・初期事務手数料3,300円をもとにした3年総額を掲載しています。',
   },
 ];
 
@@ -97,7 +97,7 @@ export default function CostComparePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: '子供GPSはどれが安い？コスパ・料金比較', datePublished: '2026-06-27', dateModified: '2026-06-27', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: '子供GPSはどれが安い？コスパ・料金比較', datePublished: '2026-06-27', dateModified: '2026-11-29', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: '比較', href: '/compare/' }, { name: 'コスパ・料金比較' }]} />
 
       <section className="bg-[#F4F7FA] py-12">

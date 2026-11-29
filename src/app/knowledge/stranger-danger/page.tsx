@@ -31,7 +31,7 @@ export default function StrangerDangerPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供の不審者対策にGPSは有効？【見守り機能の活用法】", "datePublished": "2026-03-15", "dateModified": "2026-11-28", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供の不審者対策にGPSは有効？【見守り機能の活用法】", "datePublished": "2026-03-15", "dateModified": "2026-11-29", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/knowledge/' }, { name: '不審者対策とGPS' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -116,6 +116,7 @@ export default function StrangerDangerPage() {
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-g500 mb-8">※ソラノメは2026年4月1日付の公式告知で現行端末の販売を終了しています。2026年11月18日からはサイバー攻撃への対策として専用アプリ「Pocket GPS」が停止しており、公式は12月7日の週の再開を目標としています（<a href="https://soranome.net/page/news20261127" target="_blank" rel="noopener noreferrer nofollow" className="underline">2026年11月27日付の公式のお知らせ</a>・2026年11月29日確認）。</p>
 
           <h2 className="section-title">GPS以外の防犯対策との併用</h2>
           <div className="grid sm:grid-cols-2 gap-4 mb-8">
