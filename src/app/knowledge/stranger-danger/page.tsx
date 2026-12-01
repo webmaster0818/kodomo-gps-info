@@ -116,7 +116,7 @@ export default function StrangerDangerPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-g500 mb-8">※ソラノメは2026年4月1日付の公式告知で現行端末の販売を終了しています。2026年11月18日からはサイバー攻撃への対策として専用アプリ「Pocket GPS」が停止しており、公式は12月7日の週の再開を目標としています（<a href="https://soranome.net/page/news20261127" target="_blank" rel="noopener noreferrer nofollow" className="underline">2026年11月27日付の公式のお知らせ</a>・2026年11月29日確認）。</p>
+          <p className="text-xs text-g500 mb-8">※ソラノメは2026年4月1日付の公式告知で現行端末の販売を終了しています。2026年11月18日からはサイバー攻撃への対策として専用アプリ「Pocket GPS」が停止しており、公式は12月7日の再開を目標としています（2026年11月30日付のお知らせ・<a href="https://soranome.net/page/news20261130" target="_blank" rel="noopener noreferrer nofollow" className="underline">2026年11月30日付の公式のお知らせ</a>・2026年11月29日確認）。</p>
 
           <h2 className="section-title">GPS以外の防犯対策との併用</h2>
           <div className="grid sm:grid-cols-2 gap-4 mb-8">
