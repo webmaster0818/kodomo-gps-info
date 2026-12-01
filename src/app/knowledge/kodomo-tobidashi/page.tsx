@@ -19,10 +19,10 @@ const SHISHIN = 'https://www.npa.go.jp/bureau/traffic/20230701shishin.pdf';
 const LAW = 'https://laws.e-gov.go.jp/law/335AC0000000105';
 
 const ratio = [
-  { k: '未就学児', t: '38.6%', o: '7.7%', w: '18.0%', n: '26.0%' },
-  { k: '小学生', t: '31.3%', o: '17.5%', w: '0.0%', n: '43.0%' },
-  { k: '中学生', t: '17.6%', o: '18.1%', w: '0.0%', n: '56.7%' },
-  { k: '全年齢', t: '3.4%', o: '17.1%', w: '0.2%', n: '65.9%' },
+  { k: '未就学児', t: '38.6%', n: '26.0%' },
+  { k: '小学生', t: '31.3%', n: '43.0%' },
+  { k: '中学生', t: '17.6%', n: '56.7%' },
+  { k: '全年齢', t: '3.4%', n: '65.9%' },
 ];
 
 const teach = [
@@ -103,8 +103,6 @@ export default function KodomoTobidashiPage() {
                 <tr className="bg-blue-light">
                   <th className={th}>年齢層</th>
                   <th className={th}>飛び出し</th>
-                  <th className={th}>横断違反</th>
-                  <th className={th}>幼児のひとり歩き</th>
                   <th className={th}>違反なし</th>
                 </tr>
               </thead>
@@ -113,8 +111,6 @@ export default function KodomoTobidashiPage() {
                   <tr key={r.k} className="border-b border-gray-100">
                     <td className="p-3 font-bold text-g800">{r.k}</td>
                     <td className={td}><strong>{r.t}</strong></td>
-                    <td className={td}>{r.o}</td>
-                    <td className={td}>{r.w}</td>
                     <td className={td}>{r.n}</td>
                   </tr>
                 ))}
@@ -122,7 +118,7 @@ export default function KodomoTobidashiPage() {
             </table>
           </div>
           <p className="text-xs text-g400 mb-8">
-            出典：<a href={WP8} target="_blank" rel="noopener noreferrer" className={a}>内閣府「令和8年版交通安全白書」特集第2章第3節 特集-第18図</a>（警察庁資料による・第1・第2当事者の合計・{CHECKED}）。信号無視・路上遊戯・その他の列は省略しています。白書は「特に、飛び出しについては、いずれも3割以上を占めている」としています。
+            出典：<a href={WP8} target="_blank" rel="noopener noreferrer" className={a}>内閣府「令和8年版交通安全白書」特集第2章第3節 特集-第18図</a>（警察庁資料による・第1・第2当事者の合計・{CHECKED}）。横断違反・信号無視・路上遊戯・幼児のひとり歩き・その他の列は省略しています。白書は「特に、飛び出しについては、いずれも3割以上を占めている」としています。
           </p>
 
           <h2 className="section-title">年齢・学年・場面で見る傾向</h2>
