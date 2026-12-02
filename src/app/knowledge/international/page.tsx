@@ -38,7 +38,7 @@ const deviceData = [
   { name: 'BoT（BoTトーク含む）', review: '/review/bot-talk/', overseas: '不可', reason: '日本国内のLTE網を利用しているため、端末を海外で利用できない。子どもが国内・保護者が海外の場合はアプリで確認可', src: 'BoT公式ヘルプ（2026-02-17更新）', url: 'https://support.bot.app/hc/ja/articles/13238381889561' },
   { name: 'みてねみまもりGPS', review: '/review/mitene/', overseas: '不可', reason: '日本国内のLTE通信網（LTE Cat.M1）を使うため、海外に持ち出すと位置情報を送れない。見守る側のアプリは海外でも利用可', src: 'みてねみまもりGPS公式ヘルプ（2025-11-19更新）', url: 'https://help.gps.mitene.us/hc/ja/articles/900005418863' },
   { name: 'あんしんウォッチャー（au）', review: '/review/anshin-watcher/', overseas: '不可', reason: '「本製品は海外ではご利用いただけません」と明記', src: 'au公式 製品ページ', url: 'https://www.au.com/life/auhome/device/uha01a/' },
-  { name: 'soranome（販売終了）', review: '/review/soranome/', overseas: '不可', reason: '「国内でのご利用を前提としています。国外にもちだしての利用はできません」と明記', src: 'soranome公式サイト', url: 'https://soranome.net/' },
+  { name: 'soranome（販売終了）', review: '/review/soranome/', overseas: '不可', reason: '「国内でのご利用を前提としています。国外にもちだしての利用はできません」と明記。なお、2026年11月18日からサイバー攻撃への対策として専用アプリ「Pocket GPS」が停止しています（公式は12月7日の再開を目標・2026年12月2日 公式確認）', src: 'soranome公式サイト', url: 'https://soranome.net/' },
   { name: 'まもサーチ', review: '/review/mamosearch/', overseas: '公式に明記なし', reason: '公式には「ソフトバンクLTEのエリア内でご利用いただけます」とあり、海外利用の可否を直接示すFAQは確認できず', src: 'まもサーチ公式サイト', url: 'https://mamosearch.jp/' },
 ];
 
@@ -61,7 +61,7 @@ export default function InternationalPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供用GPSは海外で使える？BoT・みてね等5機種の公式回答と旅行中の代わりの方法", "datePublished": "2026-03-15", "dateModified": "2026-10-30", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供用GPSは海外で使える？BoT・みてね等5機種の公式回答と旅行中の代わりの方法", "datePublished": "2026-03-15", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/knowledge/' }, { name: '海外での利用' }]} />
 
       <section className="bg-[#F4F7FA] py-12">

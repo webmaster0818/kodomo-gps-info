@@ -37,7 +37,7 @@ const deviceGuides = [
   { name: 'みてねみまもりGPS', period: '最大90日間', steps: 'アプリ「みてねみまもりGPS」を開く → 「きろく」タブ → 日付を選択 → 地図上に移動ルートが表示', note: 'タイムライン表示で、時刻ごとの位置を確認できます。' },
   { name: 'あんしんウォッチャー', period: '最大90日間', steps: 'au HOME アプリを開く → 端末を選択 → 「移動りれき」→ 日付指定で地図表示', note: '指定した日時の位置情報をピンポイントで確認できます。' },
   { name: 'BoTトーク', period: '過去1週間', steps: 'BoTアプリの地図画面を開く → 左下のカレンダーマークから日付を選択 → 画面下の青いバーを左右にスライドして時間をさかのぼる', note: '点線は特定した地点を時系列で結んだもので、実際に移動した道と異なる場合があります（BoT公式ヘルプ・2026年10月28日確認）。' },
-  { name: 'soranome（ソラノメ・販売終了）', period: '最大30日間', steps: 'soranomeアプリを開く → 「履歴」→ 日時を選択 → 移動ルートを地図で確認', note: 'シンプルな画面で、操作しやすい設計です。' },
+  { name: 'soranome（ソラノメ・販売終了）', period: '最大30日間', steps: '専用アプリ「Pocket GPS」を開く → 「履歴」→ 日時を選択 → 移動ルートを地図で確認', note: '2026年11月18日からサイバー攻撃への対策として専用アプリ「Pocket GPS」が停止しています（公式は12月7日の再開を目標・2026年12月2日 公式確認）。停止中はアプリで履歴を確認できません。' },
 ];
 
 const usageIdeas = [
@@ -51,7 +51,7 @@ export default function HistoryCheckPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供用GPSの移動履歴の確認方法｜機種別ガイド", "datePublished": "2026-03-15", "dateModified": "2026-06-14", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供用GPSの移動履歴の確認方法｜機種別ガイド", "datePublished": "2026-03-15", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/knowledge/' }, { name: '移動履歴の確認方法' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
