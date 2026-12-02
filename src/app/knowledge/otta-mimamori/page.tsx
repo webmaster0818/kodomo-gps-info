@@ -185,6 +185,9 @@ export default function OttaMimamoriPage() {
           <p className="text-sm text-g700 mb-8">
             公式FAQでは、現在地に基地局がない限り現在地は表示できず、最後に検知した位置を表示すると説明されています。下校後の寄り道先や習い事の帰りなど「今どこにいるか」をすぐ確認したい場合はGPS端末、通学路の通過記録と電池の手間の少なさを重視する場合はottaが向いています。選び方は「<Link href="/knowledge/how-to-choose/" className="text-blue underline">子供GPSの選び方</Link>」をご覧ください。
           </p>
+          <p className="text-sm text-g700 mb-8">
+            学校の校門で通過を通知する型のサービスには、ほかに株式会社ミマモルメの「登下校ミマモルメ」があります（お子さまの学校が導入校である場合に利用できます）。同社のGPS端末と併用する場合の料金は「<Link href="/review/mimamorume-gps/" className="text-blue underline">ミマモルメGPS2のレビュー</Link>」で整理しています（2026年12月2日 公式確認）。
+          </p>
 
           <h2 className="section-title">自治体での配布の例</h2>
           <p className="text-sm text-g700 mb-3">

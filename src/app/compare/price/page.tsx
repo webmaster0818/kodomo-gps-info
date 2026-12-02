@@ -90,6 +90,33 @@ export default function PricePage() {
             </table>
           </div>
           <p className="text-xs text-g500 mb-8">※ 価格は税込です。はろここトーク・ハミック（Hamic POCKET L）・SayuU 2 は2026年10月26日に各社の公式サイトで確認しました。</p>
+          <div className="card-hover p-5 mb-8">
+            <h3 className="font-bold text-g800 mb-2">参考：上記10機種の表に含めていない機種（2026年12月2日 公式確認）</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm border-collapse">
+                <thead>
+                  <tr className="bg-blue-light">
+                    <th className="py-2 px-3 text-left font-bold text-g800">機種名</th>
+                    <th className="py-2 px-3 text-right font-bold text-g800">月額</th>
+                    <th className="py-2 px-3 text-right font-bold text-g800">初期登録料（本体代含む）</th>
+                    <th className="py-2 px-3 text-right font-bold text-g800">年間コスト</th>
+                    <th className="py-2 px-3 text-right font-bold text-g800">2年総コスト</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-b border-g100">
+                    {/* ASP: A8 s00000027044001 承認後に設置 */}
+                    <td className="py-2 px-3 font-semibold text-g700"><Link href="/review/mimamorume-gps/" className="text-blue underline">ミマモルメGPS2</Link></td>
+                    <td className="py-2 px-3 text-right text-g600">638円（登下校ミマモルメ等の契約者は528円）</td>
+                    <td className="py-2 px-3 text-right text-g600">6,380円</td>
+                    <td className="py-2 px-3 text-right text-g600">14,036円（528円の場合 12,716円）</td>
+                    <td className="py-2 px-3 text-right text-g600">21,692円（528円の場合 19,052円）</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-g500 mt-2">※ 税込。年間コスト＝初期登録料＋月額×12か月、2年総コスト＝初期登録料＋月額×24か月で、上の表と同じ計算式です。初期登録料に本体代が含まれます。出典：株式会社ミマモルメ公式サイト「ミマモルメGPS2」（2026年12月2日確認）。</p>
+          </div>
 
           <h2 className="section-title">2年間の総コスト（安い順）</h2>
           <div className="space-y-3 mb-8">
