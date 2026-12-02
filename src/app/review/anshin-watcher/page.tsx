@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import { AnshinWatcherAffText } from '@/components/AffiliateAnshinWatcher';
 
 export const metadata: Metadata = {
   title: 'あんしんウォッチャーの寿命と買い替えの目安｜電池交換不可・保証1年・充電できない時の対処【2026年10月】',
@@ -282,6 +283,7 @@ export default function AnshinWatcherPage() {
           <div className="mt-10 text-center bg-orange-light rounded-2xl p-8">
             <h2 className="text-xl font-extrabold text-g800 mb-3">あんしんウォッチャーをご検討中の方へ</h2>
             <p className="text-g600 mb-6 text-sm">2台目月額0円とau品質を備え、兄弟・姉妹の見守りに適したGPS端末です。</p>
+            <div className="mb-6"><AnshinWatcherAffText /></div>
             <div className="flex flex-wrap justify-center gap-4">
               <Link href="/" className="btn-primary">他の機種と比較する</Link>
               <Link href="/review/soranome/" className="btn-accent">次: ソラノメ（販売終了）</Link>
