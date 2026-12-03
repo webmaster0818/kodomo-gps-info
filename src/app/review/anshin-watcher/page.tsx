@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 const faqData = [
-  { q: 'あんしんウォッチャーの実際の口コミはどこで読めますか？', a: '楽天市場など販売ページのレビュー欄で、購入者の実際の口コミを読むことができます。口コミを読む際は、「電池持ち」「位置のズレ」「通知の速さ」に関する記述が、通学見守りという用途に直結する判断材料になります。当ページでは口コミの転載・創作は行わず、公式の一次情報（料金・仕様）を確認日とあわせて整理しています。' },
+  { q: 'あんしんウォッチャーの実際の口コミはどこで読めますか？', a: 'オリコン顧客満足度の子ども見守りGPS調査（総合75.9点・位置情報の精度72.0点）や、操作に使うau HOMEアプリのApp Storeレビュー（アプリ全体で★2.0・409件）で確認できます。当サイトがApp Storeの公開レビューから「あんしんウォッチャー」に触れた43件を分類したところ、位置のずれ（18件）と通知が来ない・遅れる（17件）が多く、好意的な記述は10件でした（2026年12月3日確認）。購入者の声は楽天市場など販売ページのレビュー欄でも読めます。' },
   { q: 'あんしんウォッチャーの月額料金は？', a: '月額539円（税込・au HOME基本利用料）です。通常版のセットプランは初月を含む12カ月目の末日まで月額無料、LEのセットプランは初月無料の特典があります（以降は自動更新で539円/月）。日割り計算はありません。' },
   { q: '2台目は本当に無料ですか？', a: '2台目の月額料金は0円です。1つのau IDにつき最大2台まで利用登録でき、月額539円は契約単位の料金のため、2台登録しても追加の月額はかかりません（本体代金は別途必要です）。兄弟・姉妹で使う場合、1台あたり約270円のランニングコストになります。' },
   { q: '何人まで見守りできますか？', a: '契約者のほかに家族9人を招待でき、契約者を含め最大10人で位置情報を共有できます。両親・祖父母・親戚まで見守りメンバーに追加できます。' },
@@ -43,7 +43,7 @@ export default function AnshinWatcherPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "あんしんウォッチャーの寿命と買い替えの目安｜電池交換不可・保証1年・充電できない時の対処", "datePublished": "2026-03-15", "dateModified": "2026-11-22", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "あんしんウォッチャーの寿命と買い替えの目安｜電池交換不可・保証1年・充電できない時の対処", "datePublished": "2026-03-15", "dateModified": "2026-12-03", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'あんしんウォッチャー' }]} />
 
       <section className="bg-orange-light py-12">
@@ -51,7 +51,7 @@ export default function AnshinWatcherPage() {
           <div className="flex items-center gap-3 mb-4">
             <span className="tag-pill bg-orange text-white">2台目無料</span>
             <span className="tag-pill bg-blue text-white">au品質</span>
-            <span className="tag-pill bg-green text-white">2026年10月30日 更新</span>
+            <span className="tag-pill bg-green text-white">2026年12月3日 更新</span>
           </div>
           <h1 className="text-3xl md:text-4xl font-extrabold text-g800 mb-4">
             あんしんウォッチャーの寿命と買い替えの目安・レビュー
@@ -245,6 +245,52 @@ export default function AnshinWatcherPage() {
                 <p className="text-sm text-g600">{f.desc}</p>
               </div>
             ))}
+          </div>
+
+          <h2 className="section-title">あんしんウォッチャーの口コミ・評判（第三者調査とアプリレビューの集計）</h2>
+          <div className="card-hover p-6 mb-8">
+            <h3 className="font-bold text-g800 mb-2">オリコン顧客満足度調査の得点</h3>
+            <p className="text-sm text-g600 mb-3">
+              オリコンの子ども見守りGPSの調査（3歳〜中学生の子どもに見守りGPSを利用している4,952人が対象）では、あんしんウォッチャーの総合得点は<strong>75.9点</strong>です。項目別では、初期設定のしやすさ79.2点・GPS端末の使いやすさ79.1点・アプリの使いやすさ77.0点・料金74.1点・位置情報の精度72.0点・サポートサービス71.9点で、<strong>位置情報の精度とサポートが相対的に低い</strong>結果です。推奨意向は89.4％、継続意向は93.2％と掲載されています（同ページのコメント総数は18件。順位は掲載されていません）。
+            </p>
+            <h3 className="font-bold text-g800 mb-2">App Storeレビュー43件の集計（当サイト調べ）</h3>
+            <p className="text-sm text-g600 mb-3">
+              あんしんウォッチャーは専用アプリではなく、KDDIの「au HOME」アプリで位置確認や通知を行います。au HOMEアプリ全体のApp Storeの評価は<strong>★2.0（409件）</strong>です（iTunes Search APIで取得）。このうち、App Storeで公開されている直近のレビュー192件から、本文またはタイトルに「あんしんウォッチャー」「安心ウォッチャー」とある<strong>43件</strong>（投稿日2022年3月〜2026年1月）を当サイトで抽出しました。
+            </p>
+            <div className="overflow-x-auto mb-3">
+              <table className="w-full text-sm">
+                <thead>
+                  <tr className="border-b-2 border-g200 text-left">
+                    <th className="py-2 px-2 text-g700">内容（キーワードで分類・1件に複数該当あり）</th>
+                    <th className="py-2 px-2 text-g700">件数</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ['位置がずれる・精度に不満（学校にいる時間に離れた場所が表示される等）', '18件'],
+                    ['通知が来ない・遅れる（エリア通知・現在地通知ボタンの通知を含む）', '17件'],
+                    ['アプリが落ちる・ログインを求められる・開けない', '11件'],
+                    ['通知スポットの範囲が広い（最小半径100mに関する指摘）', '4件'],
+                    ['役に立つ・助かる・便利などの好意的な記述を含む', '10件'],
+                  ].map(([k, n]) => (
+                    <tr key={k} className="border-b border-g100">
+                      <td className="py-2 px-2 text-g700">{k}</td>
+                      <td className="py-2 px-2 text-g600">{n}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <ul className="space-y-1 text-sm text-g600 mb-3">
+              <li>・星の内訳は★1が25件・★2が11件・★3が4件・★4が3件・★5が0件です。投稿年は2022年14件・2023年10件・2024年13件・2025年4件・2026年2件で、2022年秋には「通知が急に来なくなった」という投稿が集中しています</li>
+              <li>・好意的な記述では「2台目を追加しても月額料金が変わらない」「通知スポットの登録が便利」「アップデート後に通知の遅れが改善された」などが挙げられています。一方で、au→UQ mobileへの乗り換えで無料期間が終わり本体の買い直しが必要になったという注意点の投稿もありました</li>
+              <li>・App Storeのレビューは不具合を感じた方が投稿しやすい傾向があり、満足している利用者の声は少なく出やすい点にご留意ください。上記はアプリに関する声で、本体の故障率を示すものではありません</li>
+            </ul>
+            <p className="text-xs text-g400">
+              出典（2026年12月3日確認）：
+              <a href="https://life.oricon.co.jp/rank-child-gps/company/au/" target="_blank" rel="noopener noreferrer" className="text-blue underline">オリコン顧客満足度「あんしんウォッチャーの評判・口コミ」</a>／
+              <a href="https://apps.apple.com/jp/app/id1255081307" target="_blank" rel="noopener noreferrer" className="text-blue underline">App Store「au HOME」</a>（レビューはApp Storeの公開レビューフィードから取得し、当サイトで分類）。口コミの転載・創作はしていません。
+            </p>
           </div>
 
           <h2 className="section-title">メリット・デメリット</h2>
