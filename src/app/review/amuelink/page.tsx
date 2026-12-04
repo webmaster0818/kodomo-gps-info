@@ -32,7 +32,7 @@ export default function AmuelinkPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "amue link（アミューリンク）の口コミ・評判は？料金・電池持ち・特徴を解説", "datePublished": "2026-06-30", "dateModified": "2026-11-15", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "amue link（アミューリンク）の口コミ・評判は？料金・電池持ち・特徴を解説", "datePublished": "2026-06-30", "dateModified": "2026-12-04", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Product", "name": "amue link（アミューリンク）", "brand": {"@type": "Brand", "name": "ソニーネットワークコミュニケーションズ"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'amue link（アミューリンク）' }]} />
 
@@ -178,31 +178,25 @@ export default function AmuelinkPage() {
           </div>
 
           {/* User Reviews */}
-          <h2 className="section-title">口コミの傾向</h2>
+          <h2 className="section-title">口コミ・評判（App Storeの評価と当サイト集計）</h2>
           <p className="text-g600 mb-4 text-sm">
-            App Store・各レビューサイトに見られる傾向を、出典のある範囲で要約しています（創作した個別の口コミは掲載しておりません）。
+            保護者が使う「amue link」アプリのApp Storeの評価は<strong>1.7（153件の評価）</strong>です（2026年12月4日確認・最新版2.4.7は2026年10月27日公開）。アプリの評価には、端末の位置の精度や通知など、サービス全体への感想が含まれます。
           </p>
-          <div className="grid sm:grid-cols-2 gap-4 mb-4">
-            <div className="card-hover p-5 bg-green-light/40">
-              <h3 className="font-bold text-green-dark text-sm mb-2">良い傾向</h3>
-              <ul className="space-y-2 text-sm text-g700">
-                <li>・「思ったより小さい」と軽さ・コンパクトさを評価する声</li>
-                <li>・移動の道のりを正確に記録できたという声</li>
-                <li>・移動手段の色分け表示がわかりやすいとの評価</li>
-                <li>・ボイスメッセージで連絡が取れる安心感</li>
-              </ul>
-            </div>
-            <div className="card-hover p-5 bg-orange-light/40">
-              <h3 className="font-bold text-orange-dark text-sm mb-2">気になる傾向</h3>
-              <ul className="space-y-2 text-sm text-g700">
-                <li>・電池持ちが短い点を難点とする声</li>
-                <li>・GPS精度が低いと感じる場面があるという指摘</li>
-                <li>・エリアの出発・到着通知で誤報があるという声</li>
-              </ul>
-            </div>
+          <div className="card-hover p-5 mb-4">
+            <h3 className="font-bold text-g800 text-sm mb-2">App Storeの新しいレビュー50件の内訳（2023年5月〜2026年10月投稿・当サイト集計）</h3>
+            <ul className="space-y-1 text-sm text-g700">
+              <li>・星の内訳：★1 36件・★2 9件・★3 2件・★4 3件・★5 0件</li>
+              <li>・位置・精度（「位置」「精度」「GPS」「ずれ」を含む）：24件（★2以下 21件／★4以上 2件）</li>
+              <li>・ボイスメッセージ（「ボイス」「メッセージ」「声」を含む）：10件（★2以下 8件／★4以上 2件）</li>
+              <li>・通知（「通知」を含む）：8件（★2以下 5件／★4以上 2件）</li>
+              <li>・電池（「電池」「バッテリ」「充電」を含む）：6件（★2以下 4件／★4以上 1件）</li>
+              <li>・接続・ログイン：4件（すべて★2以下）</li>
+            </ul>
+            <p className="text-xs text-g500 mt-2">本文と見出しに各語を含むレビューを数えたもので、1件が複数の話題に重複して数えられています。</p>
           </div>
+          <p className="text-sm text-g700 mb-2">新しいレビューは低評価が中心で、位置の精度への不満が最も多く見られました。本体の販売は終了しているため、これから選ぶ場合は販売中のほかの機種と比べることをおすすめします。</p>
           <p className="text-xs text-g400 mb-8">
-            ※口コミは公開レビューの傾向を要約したものです。出典: <a href="https://apps.apple.com/jp/app/amue-link/id1533416797" className="underline" target="_blank" rel="noopener noreferrer">amue link（App Store）</a>、各レビューサイト（2026年6月確認）
+            ※口コミは投稿者個人の感想です。当サイトは件数の集計のみを行い、個別の内容の真偽は確認していません。出典: <a href="https://apps.apple.com/jp/app/amue-link/id1533416797" className="underline" target="_blank" rel="noopener noreferrer">amue link（App Store）</a>（2026年12月4日確認）
           </p>
 
           {/* 向く人・向かない人 */}
