@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import { MimamorumeAffText } from '@/components/AffiliateMimamorume';
 
 // 2026年12月2日に株式会社ミマモルメの公式サイト（https://www.hanshin-anshin.jp/ の gps2・gps_hikaku・gps・gps/payments・mimamorume・company）、
 // 公式オンラインストアのGPS2ページ（https://mimamorume-store.jp/pages/gps-lp）、公式FAQ（helpfeel）を開いて確認した内容のみを掲載
@@ -66,7 +67,7 @@ export default function MimamorumeGpsPage() {
               <li>・<strong>注意点</strong>：位置をカーナビのようにリアルタイムで追う表示はできないと公式に記載されています。ACアダプターは付属しません。</li>
             </ul>
             <p className="text-xs text-g500 mt-3">出典：<a href={OFFICIAL} target="_blank" rel="noopener noreferrer nofollow" className="text-blue underline">株式会社ミマモルメ「ミマモルメGPS2」</a>・<a href="https://www.hanshin-anshin.jp/gps_hikaku/" target="_blank" rel="noopener noreferrer nofollow" className="text-blue underline">仕様を比較する</a>（{CHECKED}確認）。<Link href="/compare/price/" className="text-blue underline">他機種との料金比較はこちら</Link></p>
-            {/* ASP: A8 s00000027044001 承認後に設置 */}
+            <div className="mt-4"><MimamorumeAffText /></div>
             <div className="mt-4">
               <a href={OFFICIAL} target="_blank" rel="noopener noreferrer nofollow" className="btn-accent">公式サイトで料金・仕様を確認する</a>
             </div>
@@ -267,8 +268,8 @@ export default function MimamorumeGpsPage() {
           <div className="mt-10 text-center bg-green-light rounded-2xl p-8">
             <h2 className="text-xl font-extrabold text-g800 mb-3">ミマモルメGPS2の申込前に</h2>
             <p className="text-g600 mb-6 text-sm">料金・仕様は変更される場合があります。お申込み前に公式サイトで最新情報をご確認ください。</p>
+            <div className="mb-6"><MimamorumeAffText /></div>
             <div className="flex flex-wrap justify-center gap-4">
-              {/* ASP: A8 s00000027044001 承認後に設置 */}
               <a href={OFFICIAL} target="_blank" rel="noopener noreferrer nofollow" className="btn-accent">公式サイトを見る</a>
               <Link href="/compare/price/" className="btn-primary">他の機種と料金を比較する</Link>
             </div>
