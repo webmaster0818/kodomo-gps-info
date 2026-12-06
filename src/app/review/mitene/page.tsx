@@ -34,7 +34,7 @@ export default function MitenePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "みてねみまもりGPSの口コミ・評判と3機種レビュー", "datePublished": "2026-03-15", "dateModified": "2026-11-12", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "みてねみまもりGPSの口コミ・評判と3機種レビュー", "datePublished": "2026-03-15", "dateModified": "2026-12-07", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'みてねみまもりGPS' }]} />
 
       {/* Hero */}
@@ -90,6 +90,7 @@ export default function MitenePage() {
                   ['位置情報の精度', '70.0点・5位', '同上'],
                   ['推奨意向／継続意向', '89.6点／93.6点', '同上'],
                   ['アプリの評価', '4.2（約9.3万件）', 'App Store「みてねみまもりGPS」（MIXI, Inc.）'],
+                  ['商品レビュー（トーク MT05）', '4.29（1,024件。星5 576件／星4 297件／星3 67件／星2 40件／星1 44件）', '楽天市場 ミクシィ楽天市場店（2026年12月7日確認）'],
                 ].map(([k, v, src]) => (
                   <tr key={k} className="border-b border-g100">
                     <td className="py-2 px-2 font-semibold text-g700">{k}</td>
@@ -121,6 +122,17 @@ export default function MitenePage() {
             </div>
           </div>
           <p className="text-xs text-g400 mb-8">傾向は、オリコン顧客満足度の企業ページ（life.oricon.co.jp/rank-child-gps/company/mitene/）に掲載された利用者の口コミ18件を当サイトで要約したものです。位置情報の精度の評価が他の項目より低い点は、オリコンの項目別得点（6社中5位）とも一致しています。精度を重視する場合は、<Link href="/compare/accuracy/" className="text-blue underline">測位精度の比較</Link>もあわせてご確認ください。</p>
+          <div className="card-hover p-5 mb-8">
+            <h3 className="font-bold text-g800 mb-2">楽天市場のレビュー30件を当サイトで読んだ結果（2026年12月7日）</h3>
+            <ul className="space-y-1.5 text-sm text-g700">
+              <li>・対象：ミクシィ楽天市場店「みてねみまもりGPSトーク（MT05）」のレビュー1ページ目に表示された30件（注文日は主に2026年2月〜5月。星5が21件、星4が9件）</li>
+              <li>・位置情報について：「正確」「到着の通知が届く」と評価する投稿が7件、「学校に着いた通知が来ないことがある」「誤作動が年に数回ある」が各1件でした。</li>
+              <li>・電池について：「充電の減りが早い」「週1回は充電が必要」とする投稿が2件ありました。</li>
+              <li>・その他：トーク（ボイスメッセージ）の音が聞き取りやすいという投稿、専用ケースが売り切れていたという投稿（2件）がありました。</li>
+              <li>・注意点：30件中20件に、投稿者のお友だち紹介コード（入力すると月額の初月分が無料になる仕組み）が記載されていました。投稿者にも特典がある可能性があるため、評価の高さは割り引いて読むことをおすすめします。</li>
+            </ul>
+            <p className="text-xs text-g400 mt-3">出典：楽天市場 みんなのレビュー（ミクシィ楽天市場店・みてねみまもりGPSトーク MT05）。件数・平均・星の内訳は2026年12月7日の表示値で、傾向は1ページ目の30件を当サイトが読んで数えたものです（全1,024件の集計ではありません）。</p>
+          </div>
 
           <h2 className="section-title">みてねみまもりGPSとは</h2>
           <p className="text-g600 mb-6">
@@ -173,7 +185,7 @@ export default function MitenePage() {
 
           {/* 機種比較 */}
           <h2 className="section-title">3機種の違い（MG05 / トーク / トークPlus）</h2>
-          <p className="text-g600 mb-4 text-sm">みてねみまもりGPSには、現在3つの型番があります。トーク機能の要否と防犯ブザーの有無で選ぶことが基本です（本体価格・月額は2026年10月19日に公式サイト mitene.us/gps の定価を確認。キャンペーン期間中は割引される場合があります）。</p>
+          <p className="text-g600 mb-4 text-sm">みてねみまもりGPSには、現在3つの型番があります。トーク機能の要否と防犯ブザーの有無で選ぶことが基本です（本体価格・月額は2026年12月7日に公式サイト mitene.us/gps の定価を再確認。キャンペーン期間中は割引される場合があります）。</p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full text-sm">
               <thead>
@@ -191,6 +203,23 @@ export default function MitenePage() {
               </tbody>
             </table>
           </div>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="border-b-2 border-g200 bg-blue-light text-left">
+                  <th className="py-2 px-2 text-g700">機種</th>
+                  <th className="py-2 px-2 text-g700">1年間の総額</th>
+                  <th className="py-2 px-2 text-g700">3年間の総額</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-g100"><td className="py-2 px-2 font-semibold text-g700">MG05</td><td className="py-2 px-2">11,616円</td><td className="py-2 px-2">24,288円</td></tr>
+                <tr className="border-b border-g100"><td className="py-2 px-2 font-semibold text-g700">トーク(MT05)</td><td className="py-2 px-2">14,656円</td><td className="py-2 px-2">32,608円</td></tr>
+                <tr><td className="py-2 px-2 font-semibold text-g700">トークPlus(MB06)</td><td className="py-2 px-2">16,456円</td><td className="py-2 px-2">34,408円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-g400 mb-6">当サイトの試算です。公式サイトの定価（本体＋月額×12か月／36か月、税込。2026年12月7日確認）で計算しており、キャンペーン割引やお友だち紹介コードによる初月無料は含めていません。</p>
           <div className="card-hover p-5 mb-8">
             <h3 className="font-bold text-g800 mb-2">機種の選び方</h3>
             <ul className="space-y-2 text-sm text-g700">
