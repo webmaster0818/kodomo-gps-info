@@ -6,11 +6,11 @@ import Breadcrumb from '@/components/Breadcrumb';
 export const metadata: Metadata = {
   title: 'みてねみまもりGPSの口コミ・評判｜オリコン満足度3位・App Store 4.2（9.3万件）と3機種の違い【2026年11月】',
   description:
-    'みてねみまもりGPSの口コミ・評判を、2026年オリコン顧客満足度（総合75.0点・3位、回答4,952人）とApp Storeの評価4.2（9.3万件）で整理しました。良い声・気になる声の傾向、3機種の料金と公式仕様も掲載しています。',
+    'みてねみまもりGPSの口コミ・評判を、2026年オリコン顧客満足度（総合75.0点・3位、回答4,952人）とApp Storeの評価4.2（約9.5万件）で整理しました。良い声・気になる声の傾向、3機種の料金と公式仕様も掲載しています。',
 };
 
 const faqData = [
-  { q: 'みてねみまもりGPSの評判はどうですか？', a: '2026年オリコン顧客満足度ランキング（子ども見守りGPS）では総合75.0点で3位（みもりGPSトークと同点）、評価項目では「初期設定のしやすさ」79.2点・「GPS端末の使いやすさ」78.9点が2位、「位置情報の精度」70.0点は5位でした。App Storeのアプリ評価は4.2（約9.3万件）です（いずれも2026年11月12日確認）。エリア通知やボタン操作の手軽さを評価する声が多い一方、位置の更新の遅れや誤差を指摘する声もあります。' },
+  { q: 'みてねみまもりGPSの評判はどうですか？', a: '2026年オリコン顧客満足度ランキング（子ども見守りGPS）では総合75.0点で3位（みもりGPSトークと同点）、評価項目では「初期設定のしやすさ」79.2点・「GPS端末の使いやすさ」78.9点が2位、「位置情報の精度」70.0点は5位でした。App Storeのアプリ評価は4.2（約9.5万件・2026年12月8日確認）です（オリコンは2026年11月12日確認）。エリア通知やボタン操作の手軽さを評価する声が多い一方、位置の更新の遅れや誤差を指摘する声もあります。' },
   { q: 'みてねみまもりGPSの口コミはどこで読めますか？', a: 'オリコン顧客満足度の企業ページ（life.oricon.co.jp）に利用者の口コミが、App Storeのアプリページにレビューが掲載されています。機種（MG05／トーク／トークPlus）によって機能が異なるため、どの機種に対する口コミかを確認したうえで参考にされることをおすすめします。当ページでは口コミの転載・創作は行わず、傾向の要約と出典・確認日のみを掲載しています。' },
   { q: 'みてねみまもりGPSの月額料金はいくら？', a: '公式ヘルプの名称で、GPSプラン（位置情報のみ）が月額528円（税込）、ボイスメッセージ付GPSプラン（トーク・トークPlus）が月額748円（税込）です（2026年12月7日確認）。' },
   { q: 'トークとトークPlusの違いは何ですか？', a: 'どちらもボイスメッセージを送り合える機種です。トークPlus（MB06・2026年発売）は、これに防犯ブザーとディスプレイが加わったモデルで、防犯ブザーが作動すると保護者のスマートフォンに通知が届きます。本体はトーク（MT05）が5,680円、トークPlusが7,480円で、月額はどちらも748円です（2026年11月12日 公式サイト確認）。' },
@@ -34,7 +34,7 @@ export default function MitenePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "みてねみまもりGPSの口コミ・評判と3機種レビュー", "datePublished": "2026-03-15", "dateModified": "2026-12-07", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "みてねみまもりGPSの口コミ・評判と3機種レビュー", "datePublished": "2026-03-15", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'みてねみまもりGPS' }]} />
 
       {/* Hero */}
@@ -60,7 +60,7 @@ export default function MitenePage() {
             <ul className="space-y-1.5 text-sm text-g700">
               <li>・<strong>強み</strong>：東証プライム上場の<strong>MIXI（旧ミクシィ）</strong>が運営しています。用途に応じて<strong>3機種（MG05・トーク・トークPlus）</strong>から選べます。</li>
               <li>・<strong>弱み</strong>：トーク・通話を使う場合は上位プランとなり、月額が上がります。位置精度に特化した設計ではありません。</li>
-              <li>・<strong>評判</strong>：2026年オリコン顧客満足度で<strong>総合75.0点・3位</strong>（回答4,952人）、App Storeの評価は<strong>4.2（約9.3万件）</strong>です。初期設定・端末の使いやすさの評価が高く、位置情報の精度は6社中5位でした。</li>
+              <li>・<strong>評判</strong>：2026年オリコン顧客満足度で<strong>総合75.0点・3位</strong>（回答4,952人）、App Storeの評価は<strong>4.2（約9.5万件・12月8日確認）</strong>です。初期設定・端末の使いやすさの評価が高く、位置情報の精度は6社中5位でした。</li>
               <li>・<strong>料金</strong>：月額<strong>528円〜748円</strong>です（機種により異なります）。</li>
               <li>・<strong>適したご家庭</strong>：大手企業が運営する安心感を重視するご家庭、将来トーク機能も使いたいご家庭です。<strong>適さないご家庭</strong>：最安値や位置精度を最優先するご家庭です。</li>
             </ul>
@@ -89,7 +89,7 @@ export default function MitenePage() {
                   ['サポートサービス', '70.1点・4位', '同上'],
                   ['位置情報の精度', '70.0点・5位', '同上'],
                   ['推奨意向／継続意向', '89.6点／93.6点', '同上'],
-                  ['アプリの評価', '4.2（約9.3万件）', 'App Store「みてねみまもりGPS」（MIXI, Inc.）'],
+                  ['アプリの評価', '4.2（約9.5万件・2026年12月8日確認）', 'App Store「みてねみまもりGPS」（MIXI, Inc.）'],
                   ['商品レビュー（トーク MT05）', '4.29（1,024件。星5 576件／星4 297件／星3 67件／星2 40件／星1 44件）', '楽天市場 ミクシィ楽天市場店（2026年12月7日確認）'],
                 ].map(([k, v, src]) => (
                   <tr key={k} className="border-b border-g100">
