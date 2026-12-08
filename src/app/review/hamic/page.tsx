@@ -6,7 +6,7 @@ import { HamicAffText } from '@/components/AffiliateHamic';
 export const metadata: Metadata = {
   title: 'Hamic（ハミック）の口コミ・評判｜App Store 3.3・Google Play 2.8と2028年春のサービス終了予定【2026年11月】',
   description:
-    'Hamee提供のキッズスマホ「Hamic」の口コミ・評判を、App Store 3.3（243件）・Google Play 2.8（99件）の評価と公式情報で確認しました。2028年春のサービス終了予定、MIELS nicoの購入とシェアプランの料金、解約条件を整理しています。',
+    'Hamee提供のキッズスマホ「Hamic」の口コミ・評判を、App Store 3.3（243件）・Google Play 2.8（102件）の評価と公式情報で確認しました。2028年春のサービス終了予定、電話番号を使わない通話の仕様、MIELS nicoの購入とシェアプランの料金、解約条件を整理しています。',
 };
 
 const faqData = [
@@ -16,7 +16,9 @@ const faqData = [
   { q: 'カメラ機能はありますか？', a: 'はい。カメラを搭載しています。撮影した写真をメッセージで送信したり、保護者のアプリで確認したりできます。' },
   { q: 'GPS見守り機能はありますか？', a: 'はい。リアルタイムの位置確認、移動履歴、エリア通知などのGPS見守り機能を標準で搭載しています。' },
   { q: 'Hamicのサービスはいつまで使えますか？', a: 'Hamic公式FAQでは、2028年春にサービスを終了する予定とされています。正確な終了日は2026年11月時点で未定で、2027年中に案内され、確定した終了日は90日以上前までに知らされます。終了までは従来どおり使え、いつでも違約金なしで解約できます（Hamic公式FAQ・2026年11月28日確認）。' },
-  { q: 'Hamicの口コミ・評判はどうですか？', a: '保護者が使うHamicアプリの評価は、App Storeで3.3（243件）、Google Playで2.8（99件）です（2026年11月28日確認）。アプリの評価のため、端末そのものの評価とは異なる点にご注意ください。' },
+  { q: 'Hamicの口コミ・評判はどうですか？', a: '保護者が使うHamicアプリの評価は、App Storeで3.3（243件）、Google Playで2.8（102件）です（2026年12月9日確認）。アプリの評価のため、端末そのものの評価とは異なる点にご注意ください。' },
+  { q: 'Hamicから110番やキッズケータイに電話できますか？', a: 'Hamic公式FAQでは、Hamic端末の通話はデータ通信を使うもので「電話番号を用いた音声通話非対応」とされています。そのため、電話番号あての発信（110番・119番や、キッズケータイなど電話番号で通話する端末を含む）はこの仕様では想定されていないと当サイトでは判断しています。110番について明記した公式の記載は、2026年12月9日時点で当サイトでは確認できていません。緊急時の連絡手段は、契約前にご家庭で決めておくことをおすすめします（Hamic公式FAQ・2026年12月9日確認）。' },
+  { q: 'HamicでLINEは使えますか？', a: 'Hamic MIELS nicoの公式ページでは「電話番号認証が必要なアプリはご利用いただけません」とされています。LINEの新規登録は通常、電話番号の認証を使うため、Hamicの回線だけでLINEを始めることは難しいとお考えください。アプリの追加は保護者がGoogleファミリーリンクで許可する仕組みです（Hamic公式 MIELS nico ページ・2026年12月9日確認）。' },
 ];
 
 const faqJsonLd = {
@@ -33,7 +35,7 @@ export default function HamicPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "Hamic レビュー", "datePublished": "2026-03-15", "dateModified": "2026-11-28", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "Hamic レビュー", "datePublished": "2026-03-15", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'Hamic' }]} />
 
       {/* Hero */}
@@ -108,6 +110,46 @@ export default function HamicPage() {
             </div>
           </div>
 
+          {/* 現行機種 MIELS nico の仕様（2026-12-09 追加・公式製品ページで確認） */}
+          <h2 className="section-title">現行機種 Hamic MIELS nico の仕様</h2>
+          <p className="text-g600 mb-3 text-sm">公式ストアで現在案内されている端末はHamic MIELS nicoです（上の基本スペックの防水・バッテリーは旧機種Hamic POCKET Lの値です）。</p>
+          <div className="overflow-x-auto mb-3">
+            <table className="w-full text-sm">
+              <tbody>
+                {[
+                  ['画面', '4インチ（540×1080）'],
+                  ['カメラ', '背面1,300万画素・前面800万画素'],
+                  ['メモリ／ストレージ', '3GB／32GB（SDカード最大128GB）'],
+                  ['電池', '3,500mAh（Hamic POCKET Lは2,000mAh）'],
+                  ['防塵・防水', 'IP65（iFaceケース装着時）'],
+                  ['大きさ・重さ', '137.3×67.9×18.4mm・188.3g（いずれもiFaceケース含む）'],
+                  ['SIM', 'eSIM'],
+                  ['防犯ブザー', '録音機能付き。作動時に現在地を記録・送信し、周囲の音を自動で録音して保護者に送信'],
+                  ['ビーコン', '内蔵。電池切れや電源オフの状態でも、一定期間は位置情報を送信（公式は「2025年6月自社調べ」で他にない機能と説明）'],
+                  ['アプリの管理', 'Googleファミリーリンクでアプリのインストール許可・利用時間の制限・閲覧制限'],
+                  ['料金', '購入：本体29,700円＋月額1,100円／シェアプラン：初期費用3,300円＋月額2,200円（いずれも税込・データ1GB/月）'],
+                ].map(([k, v]) => (
+                  <tr key={k} className="border-b border-g100">
+                    <td className="py-2 font-semibold text-g700 w-1/3">{k}</td>
+                    <td className="py-2 text-g600">{v}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-g500 mb-8">出典：Hamic公式「Hamic MIELS nico」製品ページ（2026年12月9日確認）。</p>
+
+          {/* 通話・LINE・緊急時（2026-12-09 追加・公式FAQで確認） */}
+          <h2 className="section-title">通話・LINE・緊急時の連絡で確認したい仕様</h2>
+          <ul className="space-y-2 text-sm text-g700 mb-3">
+            <li>・<strong>電話番号を使った音声通話には対応していません。</strong>Hamic端末の通話はデータ通信を使うHamicアプリの通話です。そのため、迷惑電話がかかってこない一方で、電話番号あての発信（110番・119番、キッズケータイなど電話番号で通話する端末）はこの仕様では想定されていないと当サイトでは判断しています（110番について明記した公式の記載は確認できていません）</li>
+            <li>・通話・メッセージの相手も、Hamicアプリを使う形です（公式のアプリページ・FAQの記載から当サイトが整理）</li>
+            <li>・<strong>電話番号認証が必要なアプリは使えません</strong>（MIELS nico 公式ページ）。LINEの新規登録は通常、電話番号の認証を使うため、LINEを使わせたい目的には向きません</li>
+            <li>・Googleファミリーリンクで<strong>スクールタイム</strong>を設定している間は、Hamicアプリを含むアプリが使えず、端末からの通話発信もできません。公式FAQは、この間に緊急で連絡が必要な場合は、防犯ブザーを引いて自動録音した音声を保護者に送る方法を案内しています（スクールタイム中はブザー音は鳴らず、画面表示のみ）</li>
+            <li>・イヤホンを使った通話には対応していません（公式FAQ）</li>
+          </ul>
+          <p className="text-xs text-g500 mb-8">出典：Hamic公式「Hamic FAQ」・「Hamic MIELS nico」製品ページ・「Hamic APP」ページ（2026年12月9日確認）。</p>
+
           {/* サービス終了予定（2026-11-28 追加・公式FAQで確認） */}
           <div className="mb-8 rounded-xl border-2 border-orange p-5 bg-orange-light">
             <h2 className="section-title">Hamicは2028年春にサービス終了予定です</h2>
@@ -126,11 +168,11 @@ export default function HamicPage() {
               <thead><tr className="border-b border-g200"><th className="py-2 text-left">ストア</th><th className="py-2 text-left">評価</th><th className="py-2 text-left">件数</th><th className="py-2 text-left">備考</th></tr></thead>
               <tbody>
                 <tr className="border-b border-g100"><td className="py-2">App Store（Hamic）</td><td className="py-2">3.3</td><td className="py-2">243件</td><td className="py-2">最終更新 2026年4月21日（バージョン5.3.4）</td></tr>
-                <tr className="border-b border-g100"><td className="py-2">Google Play（Hamic）</td><td className="py-2">2.8</td><td className="py-2">99件</td><td className="py-2">5万回以上ダウンロード</td></tr>
+                <tr className="border-b border-g100"><td className="py-2">Google Play（Hamic）</td><td className="py-2">2.8</td><td className="py-2">102件</td><td className="py-2">11月28日の99件から3件増え、評価は2.8のまま</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-g500 mb-8">出典：App Store（iTunes Search API）・Google Play の Hamic アプリのページ（2026年11月28日に当サイトで取得）。保護者が使うアプリの評価で、端末そのものの評価ではありません。Amazon・楽天の端末の評価は、当サイトでは取得できませんでした。</p>
+          <p className="text-xs text-g500 mb-8">出典：App Store（iTunes Search API）・Google Play の Hamic アプリのページ（2026年12月9日に当サイトで再取得。App Storeは11月28日と同じ値）。保護者が使うアプリの評価で、端末そのものの評価ではありません。Amazon・楽天の端末の評価は、当サイトでは取得できませんでした。</p>
 
           {/* Features */}
           <h2 className="section-title">主な機能</h2>
@@ -162,6 +204,8 @@ export default function HamicPage() {
                 <li>・SIM込みで月額1,100円のわかりやすい料金</li>
                 <li>・スマートフォンを持たせる前の練習に適している点</li>
                 <li>・保護者による利用制限管理が充実</li>
+                <li>・防犯ブザーの作動時に、現在地と周囲の録音を保護者へ自動送信（MIELS nico・公式）</li>
+                <li>・電話番号を持たないため、知らない番号からの電話がかからない</li>
               </ul>
             </div>
             <div className="bg-orange-light rounded-xl p-6">
@@ -174,6 +218,8 @@ export default function HamicPage() {
                 <li>・2028年春（予定）にサービスが終了する点（公式FAQ）</li>
                 <li>・契約にはクレジットカードが必要で、月の途中から始めても日割りにならない点（公式 料金ページ）</li>
                 <li>・画面があるため、遊びに使用される懸念がある点</li>
+                <li>・電話番号を使った通話に対応しておらず、110番やキッズケータイの番号へは発信できないと考えられる点（公式FAQの仕様から当サイトが判断）</li>
+                <li>・LINEなど電話番号認証が必要なアプリは使えない点（MIELS nico 公式ページ）</li>
               </ul>
             </div>
           </div>
