@@ -5,7 +5,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 export const metadata: Metadata = {
   title: 'キッズケータイ コンパクト SK-41D（ドコモ）のレビュー｜腕につける39g・月額550円・電池・SOSボタンをKY-41Cと比較【2026年11月】',
   description:
-    'ドコモのキッズケータイ コンパクト SK-41D を、ドコモ公式の製品ページとスペック表で整理しています。腕につけられる約39gの本体、月額550円、イマドコサーチ月額330円、連続待受約120時間などの仕様と、SOSボタンなどの見守り機能、KY-41Cとの違いをまとめています。',
+    'ドコモのキッズケータイ コンパクト SK-41D を、ドコモ公式の製品ページとスペック表で整理しています。腕につけられる約39gの本体、月額660円、イマドコサーチ月額330円、連続待受約120時間などの仕様と、SOSボタンなどの見守り機能、KY-41Cとの違いをまとめています。',
   keywords: ['SK-41D', 'キッズケータイ コンパクト', 'ドコモ', 'イマドコサーチ', 'レビュー'],
 };
 
@@ -37,13 +37,13 @@ const compareRows: [string, string, string][] = [
   ['連続待受時間', '約120時間', '約320時間'],
   ['カメラ', '非対応', 'アウト・イン 各約500万画素'],
   ['緊急時', 'SOSボタン（緊急連絡先の保護者へ発信）', '防犯ブザー約100dB（作動時に緊急連絡先へ発信可能）'],
-  ['料金プラン', 'キッズケータイプラン 月額550円', 'キッズケータイプラン 月額550円'],
+  ['料金プラン', 'キッズケータイプラン 月額660円', 'キッズケータイプラン 月額660円'],
 ];
 
 const faqData = [
   {
     q: 'SK-41Dの月額料金はいくらですか？',
-    a: 'ドコモの製品ページでは、SK-41Dで使う「キッズケータイプラン」が月額550円（税込）と案内されています。保護者のスマートフォンから居場所を検索するには、別途イマドコサーチ（月額330円・税込、初回31日間無料）の契約が必要です（2026年11月24日確認）。本体はオープン価格のため、販売店で確認する必要があります。',
+    a: 'ドコモの製品ページでは、SK-41Dで使う「キッズケータイプラン」が月額660円（税込）と案内されています（2026年12月1日に550円から改定・2026年12月9日確認）。保護者のスマートフォンから居場所を検索するには、別途イマドコサーチ（月額330円・税込、初回31日間無料）の契約が必要です（2026年11月24日確認）。本体はオープン価格のため、販売店で確認する必要があります。',
   },
   {
     q: 'SK-41Dに防犯ブザーはありますか？',
@@ -73,7 +73,7 @@ export default function Sk41dPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'キッズケータイ コンパクト SK-41D（ドコモ）のレビュー', datePublished: '2026-11-24', dateModified: '2026-11-24', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'キッズケータイ コンパクト SK-41D（ドコモ）のレビュー', datePublished: '2026-11-24', dateModified: '2026-12-09', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'キッズケータイ コンパクト SK-41D' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -92,7 +92,7 @@ export default function Sk41dPage() {
           <div className="card-hover p-6 mb-8">
             <h2 className="font-extrabold text-g800 mb-2">結論：軽さと「腕につけて着信に気づける」点を重視する場合の選択肢です。カメラ・防犯ブザーが必要ならKY-41Cも比較してください</h2>
             <ul className="space-y-1.5 text-sm text-g700">
-              <li>・<strong>料金</strong>：キッズケータイプラン月額550円に、保護者側のイマドコサーチ月額330円を合わせると、毎月880円（税込）が目安です（本体代金は別・オープン価格）。</li>
+              <li>・<strong>料金</strong>：キッズケータイプラン月額660円に、保護者側のイマドコサーチ月額330円を合わせると、毎月990円（税込）が目安です（本体代金は別・オープン価格）。</li>
               <li>・<strong>できること</strong>：登録した相手との通話・＋メッセージ（文章・音声・位置情報）、SOSボタンでの保護者への発信、自宅Wi-Fiを使った帰宅通知。</li>
               <li>・<strong>注意点</strong>：カメラは非対応で、画像・スタンプは送れません。電池は542mAh・連続待受約120時間で、KY-41C（1500mAh・約320時間）より短くなります。</li>
             </ul>
@@ -128,7 +128,7 @@ export default function Sk41dPage() {
               <tbody>
                 <tr className="border-b border-gray-100 align-top">
                   <td className="p-3 font-bold text-g800">キッズケータイプラン</td>
-                  <td className="p-3 text-g700">550円</td>
+                  <td className="p-3 text-g700">660円（2026年12月1日改定・旧550円・2026年12月9日確認）</td>
                   <td className="p-3 text-g700">お子さまの回線。＋メッセージで文章や音声メッセージを送る場合のパケット通信料は無料</td>
                 </tr>
                 <tr className="border-b border-gray-100 align-top">

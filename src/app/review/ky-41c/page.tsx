@@ -5,14 +5,14 @@ import Breadcrumb from '@/components/Breadcrumb';
 export const metadata: Metadata = {
   title: 'キッズケータイ KY-41C（ドコモ）のレビュー｜月額550円・109g・電池・見守り機能をGPS端末と比較【2026年11月】',
   description:
-    'ドコモのキッズケータイ KY-41C を、NTTドコモ公式の製品ページとスペック表の記載で整理しています。キッズケータイプラン月額550円、イマドコサーチ月額330円、重さ約109g・電池1500mAh・防水IPX5/IPX8などの仕様と、帰宅通知・遠隔操作などの見守り機能、子ども用GPS端末との違いをまとめています。',
+    'ドコモのキッズケータイ KY-41C を、NTTドコモ公式の製品ページとスペック表の記載で整理しています。キッズケータイプラン月額660円、イマドコサーチ月額330円、重さ約109g・電池1500mAh・防水IPX5/IPX8などの仕様と、帰宅通知・遠隔操作などの見守り機能、子ども用GPS端末との違いをまとめています。',
   keywords: ['KY-41C', 'キッズケータイ', 'ドコモ', 'イマドコサーチ', 'レビュー'],
 };
 
 const PRODUCT = 'https://www.docomo.ne.jp/product/ky41c/';
 const SPEC = 'https://www.docomo.ne.jp/product/ky41c/spec.html';
 const IMADOCO = 'https://www.docomo.ne.jp/service/imadoco/';
-const CHECKED = '2026年11月16日確認';
+const CHECKED = '2026年12月9日確認';
 
 const specs: [string, string][] = [
   ['発売日', '2023年2月24日（製造：京セラ株式会社）'],
@@ -32,7 +32,7 @@ const specs: [string, string][] = [
 const faqData = [
   {
     q: 'KY-41Cの月額料金はいくらですか？',
-    a: 'ドコモの製品ページでは、KY-41Cで使う「キッズケータイプラン」が月額550円（税込）と案内されています。保護者のスマートフォンから居場所を検索するには、別途イマドコサーチ（月額330円・税込、初回31日間無料、見守る方のみ）の契約が必要です（2026年11月16日確認）。',
+    a: 'ドコモの製品ページでは、KY-41Cで使う「キッズケータイプラン」が月額660円（税込）と案内されています（2026年12月1日に550円から改定）。保護者のスマートフォンから居場所を検索するには、別途イマドコサーチ（月額330円・税込、初回31日間無料、見守る方のみ）の契約が必要です（2026年12月9日確認）。',
   },
   {
     q: 'KY-41CでLINEやインターネットは使えますか？',
@@ -62,7 +62,7 @@ export default function Ky41cPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'キッズケータイ KY-41C（ドコモ）のレビュー', datePublished: '2026-11-16', dateModified: '2026-11-16', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'キッズケータイ KY-41C（ドコモ）のレビュー', datePublished: '2026-11-16', dateModified: '2026-12-09', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'キッズケータイ KY-41C' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -81,7 +81,7 @@ export default function Ky41cPage() {
           <div className="card-hover p-6 mb-8">
             <h2 className="font-extrabold text-g800 mb-2">結論：通話と位置確認を1台にまとめたい場合の選択肢です。位置確認だけなら軽いGPS端末も比較してください</h2>
             <ul className="space-y-1.5 text-sm text-g700">
-              <li>・<strong>料金</strong>：キッズケータイプラン月額550円に、保護者側のイマドコサーチ月額330円を合わせると、毎月880円（税込）が目安です（本体代金は別）。</li>
+              <li>・<strong>料金</strong>：キッズケータイプラン月額660円に、保護者側のイマドコサーチ月額330円を合わせると、毎月990円（税込）が目安です（本体代金は別）。</li>
               <li>・<strong>できること</strong>：登録した相手との通話・＋メッセージ、約100dBの防犯ブザー、自宅Wi-Fiを使った帰宅通知、保護者のスマホからのマナーモード解除。</li>
               <li>・<strong>注意点</strong>：重さは約109gで、子ども用GPS端末（例：あんしんウォッチャー約53g、みてねみまもりGPS MG05 61g）より重くなります。インターネット・SNS・LINEは使えません。</li>
             </ul>
@@ -117,7 +117,7 @@ export default function Ky41cPage() {
               <tbody>
                 <tr className="border-b border-gray-100 align-top">
                   <td className="p-3 font-bold text-g800">キッズケータイプラン</td>
-                  <td className="p-3 text-g700">550円</td>
+                  <td className="p-3 text-g700">660円（2026年12月1日改定・旧550円）</td>
                   <td className="p-3 text-g700">お子さまの回線。＋メッセージでの写真・動画の送信はパケット通信料無料</td>
                 </tr>
                 <tr className="border-b border-gray-100 align-top">
@@ -151,7 +151,7 @@ export default function Ky41cPage() {
 
           <h2 className="section-title">子ども用GPS端末との違い</h2>
           <p className="text-sm text-g700 mb-3">
-            KY-41Cは、通話できる点と、防犯ブザー・カメラを備える点が子ども用GPS端末との大きな違いです。一方で、重さは約109gで、たとえばみてねみまもりGPS MG05（61g）やあんしんウォッチャー（約53g）と比べると重くなります。月額は、キッズケータイプランとイマドコサーチを合わせて880円で、位置確認のみのGPS端末（月額528〜539円の機種）より高くなります（いずれも各社公式の記載・{CHECKED}）。
+            KY-41Cは、通話できる点と、防犯ブザー・カメラを備える点が子ども用GPS端末との大きな違いです。一方で、重さは約109gで、たとえばみてねみまもりGPS MG05（61g）やあんしんウォッチャー（約53g）と比べると重くなります。月額は、キッズケータイプランとイマドコサーチを合わせて990円で、位置確認のみのGPS端末（月額528〜539円の機種）より高くなります（いずれも各社公式の記載・{CHECKED}）。
           </p>
           <p className="text-sm text-g700 mb-8">
             学校によっては、通話できる端末の持ち込みを認めていない場合があります。購入前に学校のルールを確認することをおすすめします。詳しくは「<Link href="/compare/gps-vs-phone/" className="text-blue underline">GPSとキッズケータイの比較</Link>」「<Link href="/knowledge/school-rules/" className="text-blue underline">小学校のGPS持ち込みルール</Link>」をご覧ください。

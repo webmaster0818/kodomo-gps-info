@@ -159,8 +159,8 @@ export default function SmartphoneVsGpsPage() {
               </thead>
               <tbody>
                 {[
-                  { name: 'キッズケータイ KY-41C', carrier: 'ドコモ', price: '550円〜', gps: 'あり（イマドコサーチ）' },
-                  { name: 'mamorino6', carrier: 'au', price: '550円〜', gps: 'あり（安心ナビ）' },
+                  { name: 'キッズケータイ KY-41C', carrier: 'ドコモ', price: '660円〜', gps: 'あり（イマドコサーチ）' },
+                  { name: 'mamorino6', carrier: 'au', price: '660円〜', gps: 'あり（安心ナビ）' },
                   { name: 'キッズフォン3', carrier: 'ソフトバンク', price: '748円', gps: 'あり（位置ナビ）' },
                   { name: 'Hamic POCKET L', carrier: 'SIMフリー', price: '1,100円〜', gps: 'あり（専用アプリ）' },
                 ].map((row) => (

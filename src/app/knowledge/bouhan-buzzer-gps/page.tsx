@@ -29,7 +29,7 @@ const rows: Row[] = [
     type: 'キッズケータイ',
     notify: '緊急連絡先の保護者に電話を発信できる。居場所はイマドコサーチ（月額330円）で確認',
     volume: '約100dB（本体から10cmの場合）',
-    monthly: 'キッズケータイプラン550円',
+    monthly: 'キッズケータイプラン660円（2026年12月1日改定）',
     src: 'https://www.docomo.ne.jp/product/ky41c/',
     srcLabel: 'ドコモ KY-41C 製品ページ',
     href: '/review/ky-41c/',

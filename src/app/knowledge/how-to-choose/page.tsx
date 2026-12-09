@@ -102,7 +102,7 @@ export default function HowToChoosePage() {
               <h3 className="font-bold text-green-dark mb-3">キッズケータイ</h3>
               <p className="text-sm text-g600 mb-3">通話とGPS機能を備えた携帯電話タイプ</p>
               <ul className="space-y-1 text-sm text-g700">
-                <li>・月額550円〜+通話料</li>
+                <li>・月額660円〜+通話料</li>
                 <li>・音声通話対応</li>
                 <li>・防犯ブザー搭載</li>
                 <li>・キャリア回線利用</li>

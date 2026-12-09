@@ -35,7 +35,7 @@ const priceData = [
   { name: 'みもりGPSトーク', monthly: 748, device: 5280, initial: 0, annual: 14256, twoYear: 23232 },
   { name: 'まもサーチ', monthly: 528, device: 5280, initial: 0, annual: 11616, twoYear: 17952 },
   { name: 'ハミック（POCKET L・公式ストア売り切れ）', monthly: 1100, device: 18700, initial: 0, annual: 31900, twoYear: 45100 },
-  { name: 'キッズケータイ（docomo）', monthly: 550, device: 14256, initial: 3850, annual: 10450, twoYear: 31356 },
+  { name: 'キッズケータイ（docomo）', monthly: 660, device: 14256, initial: 3850, annual: 26026, twoYear: 33946 },
   { name: 'はろここトーク（音声あり）', monthly: 748, device: 5940, initial: 0, annual: 14916, twoYear: 23892 },
   { name: 'SayuU 2', monthly: 1210, device: 19800, initial: 0, annual: 34320, twoYear: 48840 },
 ];
