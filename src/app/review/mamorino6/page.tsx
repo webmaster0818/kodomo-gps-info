@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import { AnshinNaviAffText } from '@/components/AffiliateAnshinNavi';
 
 export const metadata: Metadata = {
   title: 'mamorino6（au）のレビュー｜月額847円・101g・GPS・カメラ連動防犯ブザー・安心ナビの仕様と料金【2026年11月】',
@@ -135,6 +136,8 @@ export default function Mamorino6Page() {
           <p className="text-xs text-g400 mb-8">
             出典：<a href={PLAN} target="_blank" rel="noopener noreferrer" className="text-blue underline">au「ジュニアケータイプランME」</a>、<a href={PRODUCT} target="_blank" rel="noopener noreferrer" className="text-blue underline">mamorino6 製品ページ（安心ナビ・注記）</a>（{CHECKED}）。au PAY カードお支払い割は「スマイルハート割引」と重ねて適用できないと記載されています。本体代金は契約状況や購入店で異なるため掲載していません。
           </p>
+
+          <div className="mb-8"><AnshinNaviAffText /></div>
 
           <h2 className="section-title">見守りに使える機能</h2>
           <ul className="space-y-2 text-sm text-g700 mb-3">

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
+import { AnshinNaviAffText } from '@/components/AffiliateAnshinNavi';
 
 export const metadata: Metadata = {
   title: 'キッズケータイの機種変更｜ドコモ・au・ソフトバンクの手続き場所・事務手数料・プランの条件を公式で比較【2026年11月】',
@@ -137,6 +138,8 @@ export default function KidsKeitaiKishuhenkoPage() {
           <p className="text-sm text-g700 mb-8">
             auのジュニアケータイプランMEは、申し込み時点で小学生以下の方が推奨機種（mamorino6）を利用する場合のプランです。契約者とお子さまそれぞれの本人確認書類が必要と案内されています。月額は847円で、au PAY カードお支払い割を適用すると660円です。保護者がお子さまの居場所を確認する安心ナビは、探す方が月額330円で、新規の利用者は初月無料ですが、2回目以降の加入は加入日から情報料がかかると記載されています。データについては、公式FAQで「電話帳や画像など、データはお客さまご自身でバックアップ・移行を行っていただきます」と案内されています。詳しくは「<Link href="/review/mamorino6/" className="text-blue underline">mamorino6 のレビュー</Link>」をご覧ください。
           </p>
+
+          <div className="mb-8"><AnshinNaviAffText /></div>
 
           <h2 className="section-title">ソフトバンク：基本プラン2（キッズフォン）と位置ナビ</h2>
           <p className="text-sm text-g700 mb-8">
