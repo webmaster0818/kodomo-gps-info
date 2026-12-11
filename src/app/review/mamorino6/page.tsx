@@ -67,7 +67,7 @@ export default function Mamorino6Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'mamorino6（au）のレビュー', datePublished: '2026-11-24', dateModified: '2026-11-24', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'mamorino6（au）のレビュー', datePublished: '2026-11-24', dateModified: '2026-12-11', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'mamorino6' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -137,6 +137,7 @@ export default function Mamorino6Page() {
             出典：<a href={PLAN} target="_blank" rel="noopener noreferrer" className="text-blue underline">au「ジュニアケータイプランME」</a>、<a href={PRODUCT} target="_blank" rel="noopener noreferrer" className="text-blue underline">mamorino6 製品ページ（安心ナビ・注記）</a>（{CHECKED}）。au PAY カードお支払い割は「スマイルハート割引」と重ねて適用できないと記載されています。本体代金は契約状況や購入店で異なるため掲載していません。
           </p>
 
+          <p className="text-sm text-g600 mb-3">安心ナビの口コミ（App Storeレビューの集計）・対応機種・au以外の回線での利用条件は、<Link href="/review/anshin-navi/" className="text-blue underline">安心ナビ（au）の口コミ・評判</Link>のページにまとめています。</p>
           <div className="mb-8"><AnshinNaviAffText /></div>
 
           <h2 className="section-title">見守りに使える機能</h2>
