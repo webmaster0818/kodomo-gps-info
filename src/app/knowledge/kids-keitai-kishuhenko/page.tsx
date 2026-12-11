@@ -57,7 +57,7 @@ const faqData = [
   },
   {
     q: 'ドコモのキッズケータイプランは値上げされますか？',
-    a: 'ドコモの料金プランページでは、2026年12月1日から月額料金を改定すると案内されています。ドコモの料金改定ページでは、キッズケータイプラン3の月額は550円から660円（いずれも税込）になると掲載されています（2026年11月24日確認）。',
+    a: 'ドコモのキッズケータイプラン3の月額は660円（税込）です（料金プランページ・2026年12月11日確認）。2026年12月1日の料金改定で、550円から660円に変わりました（ドコモ 料金改定のお知らせ）。',
   },
 ];
 
@@ -126,9 +126,9 @@ export default function KidsKeitaiKishuhenkoPage() {
             出典：<a href="https://www.docomo.ne.jp/charge/kidskeitaiplan-3/" target="_blank" rel="noopener noreferrer" className="text-blue underline">ドコモ キッズケータイプラン3</a>、<a href="https://www.docomo.ne.jp/support/switch_shop/" target="_blank" rel="noopener noreferrer" className="text-blue underline">ドコモ 店頭での手続き（契約事務手数料）</a>、<a href="https://www.au.com/mobile/charge/juniorphone-me/" target="_blank" rel="noopener noreferrer" className="text-blue underline">au ジュニアケータイプランME</a>、<a href="https://www.au.com/support/faq/details/00/0000/000032/pg00003220/" target="_blank" rel="noopener noreferrer" className="text-blue underline">au よくあるご質問「機種変更の手数料はいくらですか？」</a>、<a href="https://www.softbank.jp/mobile/price_plan/kids-phone/" target="_blank" rel="noopener noreferrer" className="text-blue underline">ソフトバンク 基本プラン2（キッズフォン）</a>、<a href="https://www.softbank.jp/shop/support/necessary/fee/" target="_blank" rel="noopener noreferrer" className="text-blue underline">ソフトバンク 契約事務手数料</a>（{CHECKED}）。機種代金は購入方法や時期により異なるため掲載していません。
           </p>
 
-          <h2 className="section-title">ドコモ：キッズケータイプラン3は12月1日から月額660円</h2>
+          <h2 className="section-title">ドコモ：キッズケータイプラン3は月額660円（2026年12月1日改定）</h2>
           <p className="text-sm text-g700 mb-3">
-            ドコモのキッズケータイプラン3で使える機種は、KY-41C・SK-41D・SH-03M と案内されています。料金プランページには「2026年12月1日（火曜）から、月額料金を改定します」と記載されており、ドコモの料金改定ページでは、月額は550円から660円（いずれも税込）になると掲載されています。家族以外への通話料は30秒あたり22円です。
+            ドコモのキッズケータイプラン3で使える機種は、KY-41C・SK-41D・SH-03M と案内されています。料金プランページでは月額660円（税込・2026年12月11日確認）と掲載されています。ドコモの料金改定のお知らせのとおり、2026年12月1日に550円から660円へ改定されました。家族以外への通話料は30秒あたり22円です。
           </p>
           <p className="text-sm text-g700 mb-8">
             ドコモショップで手続きする場合、通常の契約に必要な書類に加えて、利用者（お子さま）のパスポートなどの書類（コピー可）が必要と案内されています。保護者がお子さまの居場所を確認するには、保護者側の回線でイマドコサーチ（月額330円）の契約が必要です。機種ごとの仕様は「<Link href="/review/ky-41c/" className="text-blue underline">KY-41C のレビュー</Link>」「<Link href="/review/sk-41d/" className="text-blue underline">SK-41D のレビュー</Link>」をご覧ください。
