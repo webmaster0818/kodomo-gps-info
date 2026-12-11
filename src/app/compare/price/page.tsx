@@ -32,7 +32,7 @@ const priceData = [
   { name: 'BoTトーク', monthly: 528, device: 5280, initial: 0, annual: 11616, twoYear: 17952 },
   { name: 'あんしんウォッチャー', monthly: 539, device: 5680, initial: 0, annual: 12148, twoYear: 18616 },
   { name: 'ソラノメ（販売終了）', monthly: 539, device: 14520, initial: 3300, annual: 10068, twoYear: 30756 },
-  { name: 'みもりGPSトーク', monthly: 748, device: 5280, initial: 0, annual: 14256, twoYear: 23232 },
+  { name: 'みもりGPSトーク', monthly: 748, device: 4480, initial: 0, annual: 13456, twoYear: 22432 },
   { name: 'まもサーチ', monthly: 528, device: 5280, initial: 0, annual: 11616, twoYear: 17952 },
   { name: 'ハミック（POCKET L・公式ストア売り切れ）', monthly: 1100, device: 18700, initial: 0, annual: 31900, twoYear: 45100 },
   { name: 'キッズケータイ（docomo）', monthly: 660, device: 14256, initial: 3850, annual: 26026, twoYear: 33946 },
