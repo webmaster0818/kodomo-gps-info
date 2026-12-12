@@ -5,14 +5,15 @@ import Breadcrumb from '@/components/Breadcrumb';
 export const metadata: Metadata = {
   title: 'SayuU（サユー）の評判・口コミは？【2026年】トヨタの交通安全GPSの実力・料金を解説',
   description:
-    'トヨタが開発したSayuU（サユー）をレビューします。左右確認検知・かけ出し検知・通話・テキストチャットに対応し、現行のSayuU 2は月額1,210円、本体19,800円です（2026年11月23日 公式確認）。交通安全に特化したGPS端末の機能と料金を解説します。',
+    'トヨタが開発したSayuU（サユー）をレビューします。左右確認検知・かけ出し検知・通話・テキストチャットに対応し、SayuU 2は月額1,210円、本体19,800円です（2026年12月12日 公式確認）。SayuU 1は11月30日で販売を終了しました。交通安全に特化したGPS端末の機能と料金を解説します。',
 };
 
 const faqData = [
   { q: 'SayuU（サユー）の左右確認検知とは？', a: '横断歩道などで、お子さまが左右を確認したかどうかをセンサーで検知する機能です。公式FAQでは、内蔵のモーションセンサで角速度をもとにOK/NGを判定し、保護者は後で行動の履歴を振り返れると説明されています。安全確認地点には、トヨタ車の統計データに基づいて一時停止を無視する車両が多い地点が全国にあらかじめ設定されています（手動登録は20地点まで）。' },
   { q: 'かけ出し検知（走行検知）とはどのような機能ですか？', a: 'お子さまが走り出したことを検知・記録し、保護者に通知する機能です。公式FAQでは、モーションセンサで検知した加速度とGPSで測った移動速度から判定すると説明されています。公式は「親子間で安全な歩行について話すきっかけ」としての活用を案内しています。車やバイクでの移動を検知する機能ではありません。' },
   { q: '通話機能はどう使いますか？', a: '保護者のスマートフォンアプリから、GPS端末に電話をかけることができます。また、お子さまもGPS端末のボタンを押して保護者に発信できます。双方向の通話に対応しています。' },
-  { q: '月額料金と本体価格はいくらですか？', a: '現行のSayuU 2は、月額料金1,210円（税込）、本体価格19,800円（税込）です（2026年11月23日 公式確認）。旧モデルのSayuU 1は、2026年10月20日掲載の公式のお知らせで「2026年11月30日をもって販売を終了」とされています（11月23日時点の公式販売サイトでは9,800円で販売中）。初期費用として送料780円と事務手数料1,210円もかかります。' },
+  { q: '月額料金と本体価格はいくらですか？', a: 'SayuU 2は、本体19,800円、月額1,210円、送料780円、事務手数料1,210円です（いずれも税込・2026年12月12日 公式確認）。SayuU 1は2026年11月30日で販売を終了しました（公式のお知らせ 2026年10月20日）。' },
+  { q: '利用を始めた月の月額料金はどうなりますか？', a: '公式の製品ページでは、利用開始月の月額料金は日単位の計算とされています。例えば20日に端末とスマートフォンをペアリングした場合は、20日から月末までの料金が日割りで請求されます。料金は利用月の翌月10日にクレジットカードで決済されます（2026年12月12日 公式確認）。' },
   { q: 'バッテリーはどれくらい持ちますか？', a: '公式サポートのFAQでは、SayuU 2は「2日に1回の充電が必要」とされています（1日あたり移動モード4時間・みまもりOFF帯3時間30分・待機モード16時間30分で使った場合の目安。電池容量は1,440mAh）。旧モデルのSayuU 1は1日1回の充電が目安です。' },
   { q: 'トヨタが開発しているのはなぜですか？', a: 'トヨタは「交通事故ゼロ」をビジョンに掲げており、自動車の安全技術にとどまらず、歩行者の安全も守ることを目的に開発されました。左右確認検知の安全確認地点には、トヨタ車の統計データに基づく地点が使われています。' },
 ];
@@ -31,7 +32,7 @@ export default function SayuuPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "SayuU（サユー）レビュー", "datePublished": "2026-03-15", "dateModified": "2026-11-23", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "SayuU（サユー）レビュー", "datePublished": "2026-03-15", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'SayuU（サユー）' }]} />
 
       <section className="bg-orange-light py-12">
@@ -56,10 +57,10 @@ export default function SayuuPage() {
             <ul className="space-y-1.5 text-sm text-g700">
               <li>・<strong>強み</strong>：他機種にない<strong>左右確認検知・かけ出し検知</strong>の交通安全機能を備え、<strong>双方向通話</strong>にも対応しています。トヨタが提供する製品です。</li>
               <li>・<strong>弱み</strong>：月額<strong>1,210円</strong>と他機種の約2倍で、本体も<strong>19,800円</strong>（SayuU 2）と高額です。充電は公式FAQで「2日に1回」が目安です。</li>
-              <li>・<strong>料金</strong>：月額1,210円（税込）と本体19,800円（税込・SayuU 2）です。旧モデルのSayuU 1は2026年11月30日で販売終了の予定です（公式のお知らせ）。</li>
+              <li>・<strong>料金</strong>：月額1,210円（税込）と本体19,800円（税込・SayuU 2）です。購入時に送料780円と事務手数料1,210円（いずれも税込）がかかります。SayuU 1は2026年11月30日で販売を終了しました（公式のお知らせ）。</li>
               <li>・<strong>適したご家庭</strong>：交通安全の習慣づけを重視するご家庭、通話も使いたいご家庭です。<strong>適さないご家庭</strong>：料金と電池持ちを重視するご家庭、位置確認のみで足りるご家庭です。</li>
             </ul>
-            <p className="text-xs text-g500 mt-3">出典：トヨタ（SayuU）公式の製品ページ・仕様・お知らせ、公式販売サイト（shop.sayuu.site）、公式サポートFAQ（2026年11月23日確認）。料金・仕様は変更される場合があります。お申し込み前に、公式サイトにて最新情報をご確認ください。<Link href="/#ranking" className="text-orange underline">他機種との比較ランキングはこちら</Link></p>
+            <p className="text-xs text-g500 mt-3">出典：トヨタ（SayuU）公式の製品ページ・仕様・お知らせ、公式販売サイト（shop.sayuu.site）、公式サポートFAQ（2026年11月23日確認・料金と販売状況は2026年12月12日確認）。料金・仕様は変更される場合があります。お申し込み前に、公式サイトにて最新情報をご確認ください。<Link href="/#ranking" className="text-orange underline">他機種との比較ランキングはこちら</Link></p>
           </div>
 
           <h2 className="section-title">SayuU（サユー）とは</h2>
@@ -79,6 +80,7 @@ export default function SayuuPage() {
                     ['提供元', 'トヨタ自動車'],
                     ['月額料金', '1,210円（税込）'],
                     ['本体価格', '19,800円（税込・SayuU 2）'],
+                    ['初期費用', '送料780円・事務手数料1,210円（税込）'],
                     ['測位方式', 'GNSS（みちびき含む）+A-GPS+Wi-Fi+携帯基地局'],
                     ['バッテリー', '容量1,440mAh・2日に1回の充電が目安（公式FAQ・利用条件つき）'],
                     ['通話・メッセージ', '通話・テキストチャット・ボイスメッセージ'],
