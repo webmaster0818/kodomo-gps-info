@@ -8,6 +8,9 @@ import { MimamorumeAffText } from '@/components/AffiliateMimamorume';
 const CHECKED = '2026年12月2日';
 const OFFICIAL = 'https://www.hanshin-anshin.jp/gps2/';
 const STORE = 'https://mimamorume-store.jp/pages/gps-lp';
+// 口コミ節：2026年12月14日に App Store の公開データ（iTunes Search API・カスタマーレビューRSS）を取得して当サイトで集計
+const APP_CHECKED = '2026年12月14日';
+const APP_URL = 'https://apps.apple.com/jp/app/id1077120198';
 
 export const metadata: Metadata = {
   title: 'ミマモルメGPS2のレビュー【2026年12月】月額638円・電池1か月以上・登下校ミマモルメとの違いを公式情報で解説',
@@ -22,6 +25,7 @@ const faqData = [
   { q: 'リアルタイムで位置を追えますか？', a: '公式サイトには「位置情報の変化をカーナビゲーションのようにリアルタイムで自動的に捉え、地図上に表示することはできません」と記載されています。位置の検知間隔は3段階（頻度優先 約2〜3分／おすすめ 約3〜5分／バランス 約10〜15分）から選びます。' },
   { q: '登下校ミマモルメとは何が違いますか？', a: '登下校ミマモルメは、ランドセルに入れたICタグが校門のセンサーを通過したときに通知するサービスで、お子さまの学校が導入校である必要があります。ミマモルメGPS2は学校に関係なく申し込めるGPS端末で、学校外の現在地や移動履歴を確認できます。公式サイトでは2つの併用を案内しています。' },
   { q: '最低利用期間や解約金はありますか？', a: '公式オンラインストアのよくある質問では、契約期間の縛りや解約時の違約金はないと案内されています。一括お支払いコースの場合は、残りの利用料金から返金手数料1,100円（税込）を差し引いて返金されます（2026年12月2日 公式確認）。' },
+  { q: 'ミマモルメGPSの口コミ・評判はどうですか？', a: 'App Store のアプリ「ミマモルメ」は評価4.3（26,841件）です。ただし、このアプリは登下校ミマモルメ（ICタグ）と共通のため、GPSの評価だけを表す数字ではありません。公開されている最新のレビュー413件のうち、GPS・位置情報に触れた64件を当サイトで分類したところ、位置のずれ・精度に触れたものが28件、更新や表示が遅い・止まるが19件、アプリの起動・動作が重いが10件で、★1〜2が49件でした。安心・便利といった好意的な内容は10件です（2026年12月14日取得）。端末の機種はレビューから判別できません。' },
   { q: 'どのスマートフォンで使えますか？', a: '公式オンラインストアのよくある質問では、アプリ「ミマモルメ」の対応OSはiOS 11以上・Android 8.0以上で、通信キャリアは問わないと案内されています。契約者が許可した家族であれば、何名でもアプリにGPS端末を登録できます。' },
 ];
 
@@ -39,7 +43,7 @@ export default function MimamorumeGpsPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ミマモルメGPS2のレビュー", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ミマモルメGPS2のレビュー", "datePublished": "2026-12-02", "dateModified": "2026-12-14", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'ミマモルメGPS2' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -212,6 +216,29 @@ export default function MimamorumeGpsPage() {
             出典：<a href="https://www.hanshin-anshin.jp/mimamorume/" target="_blank" rel="noopener noreferrer nofollow" className="text-blue underline">株式会社ミマモルメ「登下校ミマモルメ」</a>（{CHECKED}確認）。
           </p>
 
+          <h2 className="section-title" id="reviews">口コミ・評判（App Store のレビューを当サイトで集計）</h2>
+          <div className="mb-8 text-sm text-g700 leading-relaxed">
+            <p className="mb-3">
+              当サイトはミマモルメGPS2を実際に使った体験談を持っていません。そのため、保護者が使うアプリ「ミマモルメ」の App Store の公開データを{APP_CHECKED}に取得し、件数を数えた結果のみを掲載しています。
+            </p>
+            <div className="overflow-x-auto mb-3">
+              <table className="w-full text-sm border-collapse">
+                <tbody>
+                  <tr className="border-b border-g200"><th className="text-left py-2 pr-4 whitespace-nowrap">アプリ全体の評価</th><td className="py-2">4.3（26,841件。★のみの評価を含む）</td></tr>
+                  <tr className="border-b border-g200"><th className="text-left py-2 pr-4 whitespace-nowrap">取得できた文章つきレビュー</th><td className="py-2">最新413件（2016年4月〜2026年12月10日）。うち★1〜2が338件</td></tr>
+                  <tr className="border-b border-g200"><th className="text-left py-2 pr-4 whitespace-nowrap">GPS・位置情報に触れたレビュー</th><td className="py-2">64件（★1 35件・★2 14件・★3 6件・★4 4件・★5 5件）。うち2025年以降は25件</td></tr>
+                  <tr className="border-b border-g200"><th className="text-left py-2 pr-4 whitespace-nowrap">64件の内容（1件が複数に該当）</th><td className="py-2">位置のずれ・精度 28件／更新や表示が遅い・止まる 19件／アプリの起動・動作が重い 10件／地下鉄で追えない 2件／安心・便利など好意的な内容 10件</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="mb-3">
+              GPSに触れたレビューでは、「学校内に居るのに道を挟んだ公園にいるように表示されている」（2026年10月）のような位置のずれや、「登下校の時間、一番確認したい時間帯は画面すら表示されない」（2026年4月）のような表示の遅さを挙げる声が多くありました。一方で、「少しズレた位置で検知することもありますが、やはり何も状況が分からないのとは違って安心できます」（2026年4月・★5）という声もあります。
+            </p>
+            <p className="text-xs text-g500">
+              ※アプリ「ミマモルメ」は登下校ミマモルメ（ICタグ）と共通のため、全体の評価はGPSだけの評価ではありません。レビューからは旧モデル（ミマモルメGPS）とGPS2のどちらの利用者かを判別できません。不満がある方ほどレビューを書く傾向があるため、目安としてご覧ください。公式サイトでも、位置をリアルタイムで追う表示はできないと記載されています。出典：<a href={APP_URL} target="_blank" rel="noopener noreferrer nofollow" className="text-blue underline">App Store「ミマモルメ」</a>（{APP_CHECKED}取得・分類は当サイト）。
+            </p>
+          </div>
+
           <h2 className="section-title">メリット・デメリット</h2>
           <div className="grid sm:grid-cols-2 gap-4 mb-8">
             <div className="bg-green-light rounded-xl p-6">
@@ -232,6 +259,7 @@ export default function MimamorumeGpsPage() {
                 <li>・約50gで、旧型（34g）より重い</li>
                 <li>・ACアダプターは付属しない</li>
                 <li>・防水は生活防水</li>
+                <li>・App Store のレビューでは位置のずれ・表示の遅さを挙げる声が多い（<a href="#reviews" className="text-blue underline">口コミの集計</a>）</li>
               </ul>
             </div>
           </div>
