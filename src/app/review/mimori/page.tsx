@@ -108,7 +108,7 @@ export default function MimoriPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "みもりGPSトークの口コミ・評判と料金・機能", "datePublished": "2026-03-15", "dateModified": "2026-12-06", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "みもりGPSトークの口コミ・評判と料金・機能", "datePublished": "2026-03-15", "dateModified": "2026-12-14", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'みもりGPSトーク' }]} />
 
       {/* Hero */}
@@ -181,7 +181,7 @@ export default function MimoriPage() {
             </table>
           </div>
           <p className="text-xs text-g500 mb-8">
-            出典：みもり公式サイト（<a href="https://machicomi.jp/mimori/" target="_blank" rel="noopener noreferrer" className="text-blue underline">トップ</a>・<a href="https://machicomi.jp/mimori/spec.html" target="_blank" rel="noopener noreferrer" className="text-blue underline">製品仕様</a>・<a href="https://machicomi.jp/mimori/terms_mmr.html" target="_blank" rel="noopener noreferrer" className="text-blue underline">利用規約</a>）{CHECKED}確認。公式トップページでは対応OSを「iOS 15以降・Android 7以降」と記載していますが、本表は製品仕様ページの記載によります。料金・仕様は変更される場合があります。お申し込み前に、公式サイトにて最新情報をご確認ください。
+            出典：みもり公式サイト（<a href="https://machicomi.jp/mimori/" target="_blank" rel="noopener noreferrer" className="text-blue underline">トップ</a>・<a href="https://machicomi.jp/mimori/spec.html" target="_blank" rel="noopener noreferrer" className="text-blue underline">製品仕様</a>・<a href="https://machicomi.jp/mimori/terms_mmr.html" target="_blank" rel="noopener noreferrer" className="text-blue underline">利用規約</a>）{CHECKED}確認。対応OSは公式内で記載が分かれており、トップページは「iOS 15以降・Android 7以降」、よくある質問は「iOS 13以降・Android 7以降」です（2026年12月14日確認）。App Store の保護者アプリ「みもり」（ドリームエリア株式会社）の動作条件は iOS 15.0以降です（2026年12月14日確認）。本表は条件が最も厳しい製品仕様ページの記載によります。料金・仕様は変更される場合があります。お申し込み前に、公式サイトにて最新情報をご確認ください。
           </p>
 
           {/* Features */}
