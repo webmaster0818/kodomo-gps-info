@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const TOP = 'https://rental.tregps.com/';
 const PRICE = 'https://rental.tregps.com/price';
 const PRODUCT = 'https://rental.tregps.com/product';
-const CHECKED = '2026年11月17日確認';
+const CHECKED = '2026年12月16日確認';
 
 // 公式料金表（税込）。列は Type U / Type U+ / Type S / Type P
 const prices: [string, number, number, number, number][] = [
@@ -36,7 +36,7 @@ const yen = (n: number) => `${n.toLocaleString('ja-JP')}円`;
 const faqData = [
   {
     q: 'レンタル期間はいつから数えますか？',
-    a: '公式サイトでは、商品到着日の翌日からレンタル期間が始まると案内されています。不在で受け取れなかった場合も、レンタル期間は翌日から始まります。使い始める日が決まっている場合は、お届け日の指定が勧められています（2026年11月17日確認）。',
+    a: '公式サイトでは、商品到着日の翌日からレンタル期間が始まると案内されています。不在で受け取れなかった場合も、レンタル期間は翌日から始まります。使い始める日が決まっている場合は、お届け日の指定が勧められています（2026年12月16日確認）。',
   },
   {
     q: '返却が遅れるとどうなりますか？',
@@ -66,7 +66,7 @@ export default function TreGpsRentalPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'TRE GPS レンタルの料金と端末', datePublished: '2026-11-17', dateModified: '2026-11-17', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'TRE GPS レンタルの料金と端末', datePublished: '2026-11-17', dateModified: '2026-12-16', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'TRE GPS レンタル' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -123,6 +123,13 @@ export default function TreGpsRentalPage() {
           <p className="text-sm text-g700 mb-3">共通の機能として、履歴の保存1年間、管理者数は無制限、エリア設定5個、移動検知・速度検知・現在地シェア・充電通知・SOS通知が公式の比較表に記載されています。充電持ちはネットワーク環境によって変わります。</p>
           <p className="text-xs text-g400 mb-8">
             出典：TRE GPS レンタル「<a href={PRODUCT} target="_blank" rel="noopener noreferrer" className="text-blue underline">商品一覧（機能比較）</a>」「<a href={TOP} target="_blank" rel="noopener noreferrer" className="text-blue underline">トップページ</a>」（{CHECKED}）
+          </p>
+
+          <h2 className="section-title">年末年始に使う場合の申込期限とクーポン（2026年12月16日確認）</h2>
+          <p className="mb-3">冬休みや帰省で使う場合は、<strong>2026年12月23日（水）正午までの申し込み</strong>が必要です。公式の案内では、12月24日〜2027年1月3日が休業期間で、12月23日正午以降の申し込みは1月4日からの発送になります。休業中はサポート対応も休みのため、到着後の動作確認は12月23日までに済ませられる日程が安心です。</p>
+          <p className="mb-3">また、12月22日までの申し込みで Type U・Type U+ のレンタル料金が10％オフになるクーポン（コード santa26）が案内されています。2027年1月11日までの納品日指定が条件で、利用は1人1回です。Type U の7日プラン（3,880円）なら、割引額は388円です（当サイト計算）。</p>
+          <p className="text-xs text-gray-500 mb-6">
+            出典：TRE GPS レンタル「<a href={TOP} target="_blank" rel="noopener noreferrer" className="text-blue underline">トップページのお知らせ</a>」（{CHECKED}）
           </p>
 
           <h2 className="section-title">レンタル料金表（税込）</h2>
