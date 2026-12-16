@@ -4,7 +4,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import { AnshinWatcherAffText } from '@/components/AffiliateAnshinWatcher';
 
 export const metadata: Metadata = {
-  title: 'あんしんウォッチャーの寿命と買い替えの目安｜電池交換不可・保証1年・充電できない時の対処【2026年10月】',
+  title: 'あんしんウォッチャーの寿命と買い替えの目安｜電池交換不可・保証1年・充電できない時の対処【2026年12月】',
   description:
     'あんしんウォッチャー（KDDI/au）の寿命と買い替えの目安を公式情報で整理しました。電池は内蔵式で交換できません。保証は購入から1年で、期間内の故障は新しい機器と交換、期間外は預かり修理がなく新規購入となります。充電できない時の公式の確認手順や電池残量の見方も掲載しています（2026年10月20日確認）。',
 };
@@ -26,7 +26,7 @@ const faqData = [
   { q: '電池残量はどうやって確認しますか？', a: '本体のボタンを1回押すと、LEDの色で残量を確認できます。取扱説明書によると、消灯は0%、赤点灯は1〜10%、緑点灯は11〜100%です。また、LEDが赤く点滅している場合はエラーを示します。動作が不安定な場合は、ボタンを約10秒長押しすると再起動できます。' },
   { q: '解約した端末を、あとで再び使えますか？', a: '公式FAQによると、解約後はその端末を利用できなくなります。ただし、解約月の翌月末までに同じau IDでau HOME（またはwith HOME）に申し込み、機器登録を行った場合に限り再利用できます。それ以外の場合は、新しい機器の購入が必要です。' },
   { q: 'あんしんウォッチャーの2台目の月額はいくらですか？', a: '2台目の月額は0円です。月額539円は1つのau ID（au HOME契約）単位の料金で、2台目を登録しても月額は増えません（本体代金は別途必要です）。兄弟・姉妹2人で使うと、1台あたり約270円のランニングコストになります。なお、1つのau IDで登録できるのは2台までです。' },
-  { q: 'あんしんウォッチャーのデメリット・短所は？', a: '主なデメリットは、(1)トーク・通話機能がない、(2)電池が内蔵式で交換できない（劣化したら買い替え）、(3)1つのau IDで登録できるのは2台まで、(4)海外では利用できない、(5)解約した端末は原則再利用できない、の5点です。お子さまと通話・メッセージをしたい場合は、トーク機能のある他機種もあわせてご検討ください。' },
+  { q: 'あんしんウォッチャーのデメリット・短所は？', a: '主なデメリットは、(1)トーク・通話機能がない、(2)電池が内蔵式で交換できない（劣化したら買い替え）、(3)見守りアプリはスマートフォン専用で、iPad・タブレットでは利用できない、(4)1つのau IDで登録できるのは2台まで、(5)海外では利用できない、(6)解約した端末は原則再利用できない、の6点です。口コミでは、位置のずれと通知の遅れ・不達の指摘が多く見られます（当サイトがApp Storeのレビュー43件を分類）。お子さまと通話・メッセージをしたい場合は、トーク機能のある他機種もあわせてご検討ください。' },
 ];
 
 const faqJsonLd = {
@@ -43,7 +43,7 @@ export default function AnshinWatcherPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "あんしんウォッチャーの寿命と買い替えの目安｜電池交換不可・保証1年・充電できない時の対処", "datePublished": "2026-03-15", "dateModified": "2026-12-03", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "あんしんウォッチャーの寿命と買い替えの目安｜電池交換不可・保証1年・充電できない時の対処", "datePublished": "2026-03-15", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'あんしんウォッチャー' }]} />
 
       <section className="bg-orange-light py-12">
@@ -51,7 +51,7 @@ export default function AnshinWatcherPage() {
           <div className="flex items-center gap-3 mb-4">
             <span className="tag-pill bg-orange text-white">2台目無料</span>
             <span className="tag-pill bg-blue text-white">au品質</span>
-            <span className="tag-pill bg-green text-white">2026年12月3日 更新</span>
+            <span className="tag-pill bg-green text-white">2026年12月16日 更新</span>
           </div>
           <h1 className="text-3xl md:text-4xl font-extrabold text-g800 mb-4">
             あんしんウォッチャーの寿命と買い替えの目安・レビュー
@@ -227,6 +227,40 @@ export default function AnshinWatcherPage() {
             <p className="text-sm text-g600 mt-3">
               長く使う場合は12カ月無料の通常版、初期費用を抑えたい場合や2台目にはLEを選ぶのが基本的な考え方です。
             </p>
+            <h3 className="font-bold text-g800 mt-4 mb-2">小学生以下のお子さまがいる場合は、LEの本体代金が無料になる特典があります</h3>
+            <p className="text-sm text-g600 mb-3">
+              KDDIの公式ページでは、会員登録無料の「かるがも貯金プログラム」に加入し、マイページから申し込むと、LEの本体代金5,680円が<strong>無料</strong>になると案内されています。対象は、小学生以下（学齢12歳まで）のお子さまの親権者または扶養者で、au IDが必要です。申込時点でau HOMEを契約している方は対象外です。1年間（初月を含む12カ月）使った場合の支払額は次のとおりです。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead>
+                  <tr className="border-b-2 border-g200 text-left">
+                    <th className="py-2 px-2 text-g700">申込方法（1台）</th>
+                    <th className="py-2 px-2 text-g700">本体代金</th>
+                    <th className="py-2 px-2 text-g700">12カ月の月額合計</th>
+                    <th className="py-2 px-2 text-g700">1年目の合計</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ['LE（かるがも貯金プログラム特典）', '0円', '5,929円（539円×11カ月）', '5,929円'],
+                    ['LE（通常の申込）', '5,680円', '5,929円（539円×11カ月）', '11,609円'],
+                    ['通常版', '11,000円', '0円（12カ月無料）', '11,000円'],
+                  ].map(([a, b, c, d]) => (
+                    <tr key={a} className="border-b border-g100">
+                      <td className="py-2 px-2 font-semibold text-g700">{a}</td>
+                      <td className="py-2 px-2 text-g600">{b}</td>
+                      <td className="py-2 px-2 text-g600">{c}</td>
+                      <td className="py-2 px-2 text-g600">{d}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-sm text-g600 mt-3">
+              1年目の合計は、特典を使えない場合、通常版のほうがLEより609円安くなります。2年目以降の月額はどちらも539円です。特典の条件は<Link href="/knowledge/anshin-watcher-le-campaign/" className="text-blue underline">あんしんウォッチャーLEの特典の解説</Link>でご案内しています。
+            </p>
+            <p className="text-xs text-g400 mt-2">出典：<a href="https://homeiot.kddi.com/anshinwatcher/kids/" target="_blank" rel="noopener noreferrer" className="text-blue underline">KDDI公式「あんしんウォッチャー」</a>・au HOME料金ページ（いずれも2026年12月16日確認・税込）。1年目の合計は当サイトの計算です。</p>
             <p className="text-xs text-g400 mt-2">出典：<a href="https://www.au.com/life/auhome/charge/" target="_blank" rel="noopener noreferrer" className="text-blue underline">au HOME料金ページ</a>（本体価格・無料期間・2026年11月22日確認）・各申込ページ（2026年6月12日確認）</p>
           </div>
 
@@ -237,6 +271,7 @@ export default function AnshinWatcherPage() {
               { icon: '', title: 'エリア通知', desc: '学校・自宅・塾など、設定したエリアへの到着・出発を自動で通知します。' },
               { icon: '', title: '現在地通知ボタン', desc: '本体ボタンを3秒長押しすると、保護者に現在地を通知します。緊急時のSOSとして利用できます。' },
               { icon: '', title: '乗り物検知', desc: '時速15km以上での移動を検知して通知します。電車・車での移動を把握できます。' },
+              { icon: '', title: '交通事故注意エリアの表示', desc: '移動履歴の画面に、過去5年間（2019〜2023年）に歩行者の交通事故が発生した場所を表示します（2025年3月26日のアップデートで追加）。' },
               { icon: '', title: '2台目無料', desc: '兄弟・姉妹で使う場合、1台あたり約270円とコストを大きく抑えられます。' },
               { icon: '', title: '最大10人見守り', desc: '契約者と招待した9人で見守れます。祖父母や親戚も見守りに参加できます。' },
             ].map((f) => (
@@ -286,8 +321,21 @@ export default function AnshinWatcherPage() {
               <li>・好意的な記述では「2台目を追加しても月額料金が変わらない」「通知スポットの登録が便利」「アップデート後に通知の遅れが改善された」などが挙げられています。一方で、au→UQ mobileへの乗り換えで無料期間が終わり本体の買い直しが必要になったという注意点の投稿もありました</li>
               <li>・App Storeのレビューは不具合を感じた方が投稿しやすい傾向があり、満足している利用者の声は少なく出やすい点にご留意ください。上記はアプリに関する声で、本体の故障率を示すものではありません</li>
             </ul>
+            <h3 className="font-bold text-g800 mb-2">みん評の口コミ4件の内容</h3>
+            <p className="text-sm text-g600 mb-3">
+              口コミサイト「みん評」には4件の投稿があり、満足度は4.00が3件、5.00が1件です（投稿日2023年12月〜2024年11月）。件数が少ないため、全体の傾向を示すものではありません。
+            </p>
+            <ul className="space-y-1 text-sm text-g600 mb-3">
+              <li>・<strong>良い点</strong>：帰宅の通知がスマートフォンに届く、初期設定が難しくない、充電の手間が少ない（約1カ月半使えたという投稿が1件）</li>
+              <li>・<strong>気になる点</strong>：通っていない場所で通知が来る、雨の日などに学校を出入りした通知が続けて届く、ボタンを押しても通知されないことがあった（相談後、新しい端末になり解決したとの記載）</li>
+              <li>・<strong>投稿で内容が分かれる点</strong>：電池残量の通知は「届く」「届かない」の両方の声があります。公式には、残量が少なくなるとアプリに通知すると案内されています</li>
+            </ul>
+            <p className="text-sm text-g600 mb-3">
+              App Storeの43件と合わせて見ると、評価の高い投稿でも位置や通知のずれに触れたものがあります。設定したスポットの出入り通知だけで判断せず、アプリの現在地や移動履歴もあわせて確認する使い方をおすすめします。
+            </p>
             <p className="text-xs text-g400">
-              出典（2026年12月3日確認）：
+              出典（2026年12月3日確認。みん評は12月16日確認）：
+              <a href="https://minhyo.jp/anshinwatcher" target="_blank" rel="noopener noreferrer" className="text-blue underline">みん評「あんしんウォッチャーの口コミ・評判」</a>／
               <a href="https://life.oricon.co.jp/rank-child-gps/company/au/" target="_blank" rel="noopener noreferrer" className="text-blue underline">オリコン顧客満足度「あんしんウォッチャーの評判・口コミ」</a>／
               <a href="https://apps.apple.com/jp/app/id1255081307" target="_blank" rel="noopener noreferrer" className="text-blue underline">App Store「au HOME」</a>（レビューはApp Storeの公開レビューフィードから取得し、当サイトで分類）。口コミの転載・創作はしていません。
             </p>
@@ -310,6 +358,8 @@ export default function AnshinWatcherPage() {
               <h3 className="font-bold text-orange-dark mb-3">デメリット</h3>
               <ul className="space-y-2 text-sm text-g700">
                 <li>・トーク・通話機能なし</li>
+                <li>・見守りアプリはスマートフォン専用（Android 13.0以上・iOS 16.0以上）で、iPad・タブレットは対象外</li>
+                <li>・充電ケーブル・ACアダプタ・専用カバーは別途用意が必要</li>
                 <li>・電池が内蔵式で交換不可（劣化したら買い替え）</li>
                 <li>・1つのau IDで登録できるのは2台まで</li>
                 <li>・海外では利用不可</li>
