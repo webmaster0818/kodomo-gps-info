@@ -5,7 +5,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 export const metadata: Metadata = {
   title: "SNSの年齢制限は何歳から？｜LINE・Instagram・TikTokなど9サービスの規約と、日本の法律の動き【2026年12月】",
   description:
-    "主なSNS9サービスが何歳から使えるかを、各社の利用規約で確認して一覧にしています。日本で検討されている法律の見直し（2026年12月の報告書骨子）と、オーストラリアなど海外の年齢制限、家庭で始める時期の決め方も整理しています。",
+    "主なSNS9サービスが何歳から使えるかを、各社の利用規約で確認して一覧にしています。日本で検討されている法律の見直し（2026年12月18日の報告書案）と、オーストラリアなど海外の年齢制限、家庭で始める時期の決め方も整理しています。",
   keywords: ["SNS 年齢制限", "SNS 年齢制限 日本", "SNS 何歳から", "インスタ 年齢制限"],
 };
 
@@ -18,7 +18,7 @@ const faqData = [
   },
   {
     q: "日本でも16歳未満は禁止になりますか？",
-    a: "2026年12月7日の報告書の骨子は、年齢による一律の禁止について、社会的なコンセンサスが得られていないとしています。事業者の年齢確認と、国が示す目安を組み合わせる方向で検討されています。",
+    a: "2026年12月18日の会合で示された報告書の案は、法律で年齢に応じて一律に利用を禁止することについて、社会的なコンセンサスが得られていないとしています。事業者の年齢確認と、国が示す目安を組み合わせる方向で検討されています。",
   },
   {
     q: "13歳未満で作ったアカウントはどうすればよいですか？",
@@ -40,7 +40,7 @@ export default function SnsNenreiSeigenPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: "SNSの年齢制限", datePublished: '2026-12-17', dateModified: '2026-12-17', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: "SNSの年齢制限", datePublished: '2026-12-17', dateModified: '2026-12-18', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: 'お役立ち情報', href: '/knowledge/' }, { name: "SNSの年齢制限" }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -135,42 +135,46 @@ export default function SnsNenreiSeigenPage() {
           </ul>
           <p className="text-sm text-g700 mb-3">すでに違う年齢で登録している場合は、子どもを責める前に、生年月日を直せるかを一緒に確認してください。</p>
           <p className="text-xs text-g400 mb-8">出典：{a("https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/7ce4fa4b-f167-4913-970e-d2fb48108e32/8e1e92bc/20260731_councils_internet-kaigi_39.pdf", "こども家庭庁 中間整理報告書（2026年7月31日）")}。不都合の例は、各社の規約と保護機能をもとに当サイトが整理したものです（{CHECKED}）</p>
-          <h2 className="section-title">日本の法律はどうなるか：2026年12月の報告書骨子</h2>
-          <p className="text-sm text-g700 mb-3">こども家庭庁の検討会は、2026年12月7日に、法律の見直しに向けた報告書の骨子を議論しました。まだ決定ではなく、検討の途中の内容です。</p>
+          <h2 className="section-title">日本の法律はどうなるか：2026年12月18日の報告書案</h2>
+          <p className="text-sm text-g700 mb-3">こども家庭庁の検討会は、2026年12月7日に報告書の骨子を、12月18日に報告書の案を議論しました。下の表は12月18日の報告書案の内容です。まだ決定ではなく、法律の改正には国会での審議が必要です。</p>
           <div className="overflow-x-auto mb-3">
             <table className="w-full text-sm border-collapse">
               <thead>
                 <tr className="bg-blue-light">
                   <th className="p-3 text-left border-b-2 border-blue">論点</th>
-                  <th className="p-3 text-left border-b-2 border-blue">骨子の内容</th>
+                  <th className="p-3 text-left border-b-2 border-blue">報告書案の内容（頁）</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-gray-100">
                   <td className="p-3 text-left font-bold text-g800">年齢で一律に禁止するか</td>
-                  <td className="p-3 text-left text-g700">影響についての科学的な根拠が確立していないことなどから、「現時点では社会的なコンセンサスが得られていない」としている</td>
+                  <td className="p-3 text-left text-g700">影響についての科学的な根拠が確立していないことなどから、「現時点では社会的なコンセンサスが得られていない」としている（20頁）</td>
                 </tr>
                 <tr className="border-b border-gray-100">
                   <td className="p-3 text-left font-bold text-g800">事業者の義務</td>
-                  <td className="p-3 text-left text-g700">サービスの危険の大きさに応じた、合理的な年齢確認を求めることが必要。自己申告だけに頼らない</td>
+                  <td className="p-3 text-left text-g700">サービスの危険の大きさに応じた、合理的な年齢確認を求めることが必要。自己申告だけに頼らない（15頁）</td>
                 </tr>
                 <tr className="border-b border-gray-100">
                   <td className="p-3 text-left font-bold text-g800">年齢確認の方法の例</td>
-                  <td className="p-3 text-left text-g700">身分証の画像、マイナンバーカード、携帯電話会社の年齢情報、スマホのOSの機能</td>
+                  <td className="p-3 text-left text-g700">身分証の画像、マイナンバーカード、携帯電話会社の年齢情報、スマホのOSが提供する仕組み（15頁）</td>
+                </tr>
+                <tr className="border-b border-gray-100">
+                  <td className="p-3 text-left font-bold text-g800">事業者が決める利用年齢</td>
+                  <td className="p-3 text-left text-g700">事業者が利用できる最低年齢（使用適正年齢）を決める場合は、決め方・理由・年齢確認の方法の公表を求めることが考えられる（16頁）</td>
                 </tr>
                 <tr className="border-b border-gray-100">
                   <td className="p-3 text-left font-bold text-g800">家庭向けの基準</td>
-                  <td className="p-3 text-left text-g700">国が指針を定め、利用を始める年齢や時間の目安を具体的に示す方向。年齢の数字はまだ空欄</td>
+                  <td className="p-3 text-left text-g700">国が指針を定め、利用を始める年齢や時間の目安を具体的に示す方向。報告書案でも「●歳であれば●時間程度まで」のように、年齢の数字は空欄のまま（20頁）</td>
                 </tr>
                 <tr className="border-b border-gray-100">
                   <td className="p-3 text-left font-bold text-g800">年齢の区分</td>
-                  <td className="p-3 text-left text-g700">0〜2歳、3〜5歳、6〜9歳、10〜12歳、13〜15歳、16〜18歳の、おおむね3歳ごとに分ける考え方</td>
+                  <td className="p-3 text-left text-g700">0〜2歳、3〜5歳、6〜9歳、10〜12歳、13〜15歳、16〜18歳の、おおむね3歳ごとに分ける考え方。一律の扱いではなく目安とする（19頁）</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="text-sm text-g700 mb-3">検討会は、12月18日に報告書の案を議論する予定です。内容が変わる可能性があるため、最新の情報はこども家庭庁のページでご確認ください。</p>
-          <p className="text-xs text-g400 mb-8">出典：{a("https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80d281fc-4fdb-400a-988e-127495be7774/fcfc1a87/20261207_councils_internet-kaigi_80d281fc_03.pdf", "こども家庭庁「青少年インターネット環境整備法の在り方等に関する報告書 骨子」（2026年12月7日）")}、{a("https://www.cfa.go.jp/councils/internet-kaigi/0ba284bb", "同 2026年12月18日の会合の案内")}。表は当サイトの要約です（{CHECKED}）</p>
+          <p className="text-sm text-g700 mb-3">表の項目は、いずれも12月7日の骨子と同じ方向の内容です（当サイトが両資料を照合）。内容が変わる可能性があるため、最新の情報はこども家庭庁のページでご確認ください。</p>
+          <p className="text-xs text-g400 mb-8">出典：{a("https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/0ba284bb-ab6a-47d3-a75a-eb056a40f42d/319f6506/20261218_councils_internet-kaigi_0ba284bb_01.pdf", "こども家庭庁「青少年インターネット環境整備法の在り方等に関する報告書（案）」（2026年12月18日 資料1）")}、{a("https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80d281fc-4fdb-400a-988e-127495be7774/fcfc1a87/20261207_councils_internet-kaigi_80d281fc_03.pdf", "こども家庭庁「青少年インターネット環境整備法の在り方等に関する報告書 骨子」（2026年12月7日）")}、{a("https://www.cfa.go.jp/councils/internet-kaigi/0ba284bb", "同 2026年12月18日の会合")}。表は当サイトの要約です（報告書案は2026年12月18日確認）</p>
           <h2 className="section-title">海外の年齢制限</h2>
           <div className="overflow-x-auto mb-3">
             <table className="w-full text-sm border-collapse">
@@ -215,8 +219,8 @@ export default function SnsNenreiSeigenPage() {
             <li>4. 知らない人と連絡を取らない、写真を載せる前に相談する、という約束を決めます。</li>
             <li>5. 3か月後など、見直す時期を先に決めておきます。</li>
           </ol>
-          <p className="text-sm text-g700 mb-3">報告書の骨子も、年齢だけでなく、SNSを始めるときなどの節目ごとに、子どもに任せる範囲を見直す考え方を示しています。規約の年齢は、始めてよい時期を決める材料の1つとお考えください。</p>
-          <p className="text-xs text-g400 mb-8">出典：{a("https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80d281fc-4fdb-400a-988e-127495be7774/fcfc1a87/20261207_councils_internet-kaigi_80d281fc_03.pdf", "こども家庭庁「青少年インターネット環境整備法の在り方等に関する報告書 骨子」（2026年12月7日）")}。手順は当サイトの提案です（{CHECKED}）</p>
+          <p className="text-sm text-g700 mb-3">12月18日の報告書案も、年齢だけでなく、SNSを始めるときなどの節目ごとに、子どもに任せる範囲を見直す考え方を示しています。規約の年齢は、始めてよい時期を決める材料の1つとお考えください。</p>
+          <p className="text-xs text-g400 mb-8">出典：{a("https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/0ba284bb-ab6a-47d3-a75a-eb056a40f42d/319f6506/20261218_councils_internet-kaigi_0ba284bb_01.pdf", "こども家庭庁「青少年インターネット環境整備法の在り方等に関する報告書（案）」（2026年12月18日）")}。手順は当サイトの提案です（{CHECKED}）</p>
 
           <h2 className="section-title">よくある質問</h2>
           {faqData.map((faq, i) => (
