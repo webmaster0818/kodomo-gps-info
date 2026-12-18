@@ -175,7 +175,7 @@ export default function BouhanBuzzerGpsPage() {
 
           <div className="card-hover p-5 mb-8 bg-orange-light/40">
             <p className="text-sm text-g700">
-              防犯ブザーを別に持たせる場合は、GPS端末は軽い機種を選ぶ方法もあります。重さの比較は「<Link href="/compare/size-weight/" className="text-blue underline">サイズ・重さ比較</Link>」、SOS機能や危険エリア通知を含む防犯面の比較は「<Link href="/purpose/safety/" className="text-blue underline">防犯・安全重視で選ぶ</Link>」、通話の要否は「<Link href="/compare/gps-vs-phone/" className="text-blue underline">GPSとキッズケータイの比較</Link>」をご覧ください。
+              防犯ブザーを別に持たせる場合は、GPS端末は軽い機種を選ぶ方法もあります。重さの比較は「<Link href="/compare/size-weight/" className="text-blue underline">サイズ・重さ比較</Link>」、SOS機能や危険エリア通知を含む防犯面の比較は「<Link href="/purpose/safety/" className="text-blue underline">防犯・安全重視で選ぶ</Link>」、通話の要否は「<Link href="/compare/gps-vs-phone/" className="text-blue underline">GPSとキッズケータイの比較</Link>」をご覧ください。防犯ブザー単体とキッズケータイの違いは「<Link href="/compare/bouhan-buzzer-vs-kids-phone/" className="text-blue underline">防犯ブザーとキッズケータイの違い</Link>」で比較しています。
             </p>
           </div>
 
