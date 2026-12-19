@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const faqData = [
   {
     q: '小学生のGPSで一番安いのはどれですか？',
-    a: '本体価格＋月額×36か月の3年総額で比べると、みてねみまもりGPS（お知らせボタン搭載モデル MG05）、まもサーチ3、BoTトーク（GPSプラン）がいずれも24,288円で最も安くなりました（BoTトークは送料が別）。いずれも月額528円の機種です。',
+    a: '本体価格と36か月分の月額を合わせた3年総額で比べると、最も安いのはあんしんウォッチャーの23,936円です（本体11,000円・月額539円が最大12か月無料）。次いで、月額528円のみてねみまもりGPS（お知らせボタン搭載モデル MG05）、まもサーチ3、BoTトーク（GPSプラン）がいずれも24,288円でした（BoTトークは送料が別）。',
   },
   {
     q: '低学年と高学年で選び方は変わりますか？',
@@ -62,10 +62,10 @@ type Row = {
 const rows: Row[] = [
   { name: 'みてねみまもりGPS（MG05）', href: '/review/mitene/', contact: 'なし（お知らせボタン）', battery: '最大2か月', weight: '61g', body: '5,280円', monthly: '528円', total36: '24,288円', checked: '2026年12月18日', fit: '低学年' },
   { name: 'まもサーチ3', href: '/review/mamosearch/', contact: 'なし（ボタン長押しで現在地を発信）', battery: '最大2か月', weight: '39g', body: '5,280円', monthly: '528円', total36: '24,288円', checked: '2026年11月22日', fit: '低学年' },
-  { name: 'あんしんウォッチャー', href: '/review/anshin-watcher/', contact: 'なし', battery: '最大2か月', weight: '約53g', body: '11,000円', monthly: '539円', total36: '30,404円', checked: '2026年12月3日', fit: '低学年' },
+  { name: 'あんしんウォッチャー', href: '/review/anshin-watcher/', contact: 'なし', battery: '最大2か月', weight: '約53g', body: '11,000円', monthly: '539円（最大12か月無料）', total36: '23,936円', checked: '2026年12月19日', fit: '低学年' },
   { name: 'BoTトーク', href: '/review/bot-talk/', contact: '音声メッセージ（GPS&トークプラン）', battery: 'GPSプラン 最長1か月以上／トークプラン 最長2週以上（電池優先モード）', weight: '約58g', body: '5,280円＋送料', monthly: '528円／748円（トーク）', total36: '24,288円／32,208円（トーク）', checked: '2026年12月13日', fit: '低〜高学年' },
   { name: 'みもりGPSトーク', href: '/review/mimori/', contact: '音声メッセージ', battery: '最大2か月（エコモード）', weight: '62g', body: '4,480円（期間限定・定価5,280円）', monthly: '748円', total36: '31,408円（定価なら32,208円）', checked: '2026年12月11日', fit: '低〜高学年' },
-  { name: 'はろここトーク（コクヨ）', href: '/review/halococo/', contact: '音声メッセージ', battery: '最大3.5週間（バッテリー持ち優先モード）', weight: '約72g', body: '5,940円', monthly: '748円（音声なしは572円）', total36: '32,868円', checked: '2026年12月5日', fit: '低〜高学年' },
+  { name: 'はろここトーク（コクヨ）', href: '/review/halococo/', contact: '音声メッセージ', battery: '最大3.5週間（バッテリー持ち優先モード）', weight: '約72g', body: '5,940円', monthly: '748円（音声なしは572円・初月無料）', total36: '32,120円', checked: '2026年12月19日', fit: '低〜高学年' },
   { name: 'SayuU 2（トヨタ）', href: '/review/sayuu/', contact: '双方向通話・テキストチャット', battery: '2日に1回の充電が目安（公式FAQ）', weight: '公式ページでご確認ください', body: '19,800円', monthly: '1,210円', total36: '63,360円', checked: '2026年12月12日', fit: '高学年' },
   { name: 'myFirst Fone R2（腕時計型）', href: '/review/myfirst-fone/', contact: 'アプリ経由の音声通話・ビデオ通話（電話番号での通話は不可）', battery: '605mAh（連続通話 約6時間）', weight: '約48g', body: '18,800円', monthly: '980円（専用SIM）', total36: '54,080円', checked: '2026年11月26日', fit: '高学年' },
 ];
@@ -113,7 +113,7 @@ export default function ElementaryPage() {
           </div>
 
           <h2 className="section-title">小学生向け8機種の比較表（税込）</h2>
-          <p className="text-sm text-g600 mb-3">3年総額は「本体価格＋月額×36か月」の単純計算です。送料・キャンペーン・端末の買い替えは含みません。</p>
+          <p className="text-sm text-g600 mb-3">3年総額は「本体価格＋36か月分の月額」で計算し、料金プランで定められた月額の無料期間（あんしんウォッチャー 最大12か月・はろここトーク 初月）は差し引いています。送料・期間限定のキャンペーン・端末の買い替えは含みません。</p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full text-xs md:text-sm border-collapse min-w-[900px]">
               <thead>

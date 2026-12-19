@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 const faqData = [
-  { q: '2026年で最もおすすめの子供用GPSはどれですか？', a: '当サイトの総合1位は、みてねみまもりGPS（お知らせボタン搭載モデル MG05）です。月額528円で3年総額は24,288円と比較した機種で最も安い水準で、電池は最大2カ月（省エネモード時）です。2026年のオリコン顧客満足度では総合3位で、項目別の「位置情報の精度」は6社中5位のため、位置の正確さを最優先する場合は他の機種もあわせてご検討ください。' },
+  { q: '2026年で最もおすすめの子供用GPSはどれですか？', a: '当サイトの総合1位は、みてねみまもりGPS（お知らせボタン搭載モデル MG05）です。月額528円で3年総額は24,288円と、比較した機種の中で安い水準です（最も安いのは、月額が最大12カ月無料のあんしんウォッチャーの23,936円）。電池は最大2カ月（省エネモード時）です。2026年のオリコン顧客満足度では総合3位で、項目別の「位置情報の精度」は6社中5位のため、位置の正確さを最優先する場合は他の機種もあわせてご検討ください。' },
   { q: '月額料金が最も安いGPSはどれですか？', a: 'みてねみまもりGPS（月額528円）、まもサーチ（月額528円）が最安クラスです。いずれも位置確認・エリア通知・SOS通知の基本機能を備えており、費用を抑えたい場合にも十分な性能です。' },
   { q: 'トーク（音声メッセージ）機能付きのGPSはありますか？', a: 'BoTトーク（月額748円）が代表的です。端末中央のボタンを長押しして録音するだけで、保護者のスマートフォンに音声メッセージを送ることができます（BoT公式・2026年11月17日確認）。また、myFirst Fone R2（アプリ経由の通話）やキッズフォン4（電話番号での通話）は通話にも対応しています。' },
   { q: 'バッテリーが最も長持ちするGPSはどれですか？', a: 'みてねみまもりGPS第3世代が最長クラスで、お知らせボタンモデル（MG05）の省エネモード（測位間隔3分）で最大約2カ月持続します。BoTトークやあんしんウォッチャーも1カ月以上の持続が可能です。腕時計型は毎日〜2日ごとの充電が必要です。' },
@@ -59,7 +59,7 @@ const rankingData = [
     review: '/review/bot-talk/',
   },
   {
-    rank: 3, name: 'あんしんウォッチャー', initial: 11000, monthly: 539,
+    rank: 3, name: 'あんしんウォッチャー', initial: 11000, monthly: 539, freeMonths: 12,
     battery: '最大2カ月', waterproof: 'IP55', weight: '約53g', carrier: 'KDDI LTE-M',
     notifications: 'エリア通知/SOS/バッテリー低下/定時',
     merit: 'au IDごとに2台目の月額が0円で、契約者を含め最大10人で見守れます（au公式・2026年10月20日確認）。きょうだいで使う場合に費用を抑えられます。',
@@ -113,7 +113,7 @@ const rankingData = [
     review: '/review/mimori/',
   },
   {
-    rank: 9, name: 'はろここトーク（コクヨ）', initial: 5940, monthly: 748,
+    rank: 9, name: 'はろここトーク（コクヨ）', initial: 5940, monthly: 748, freeMonths: 1,
     battery: '最大3.5週間（バッテリー持ち優先モード）', waterproof: 'IP53', weight: '約72g', carrier: 'LTE-M（ドコモ・ソフトバンク）',
     notifications: '出発・到着通知/みまもりフェンス/居場所通知ボタン/バッテリー低下',
     merit: '親子で音声メッセージを送り合えます。ボタンと機能が1対1で、子どもが操作を覚えやすい設計です。音声が不要なら月額572円の「音声なし」も選べます。',
@@ -122,7 +122,7 @@ const rankingData = [
     review: '/review/halococo/',
   },
   {
-    rank: 10, name: 'あんしんウォッチャー LE', initial: 5680, monthly: 539,
+    rank: 10, name: 'あんしんウォッチャー LE', initial: 5680, monthly: 539, freeMonths: 1,
     battery: '最大2カ月', waterproof: 'IP55', weight: '約53g', carrier: 'KDDI LTE-M',
     notifications: 'エリア通知/SOS/バッテリー低下/定時',
     merit: '公式サイトでは、あんしんウォッチャーと仕様・機能に違いはないと案内されています。かるがも貯金プログラムの会員特典で本体代金が無料になる申込み方法があります（2026年10月26日 公式確認）。',
@@ -132,7 +132,7 @@ const rankingData = [
   },
 ];
 
-const total36 = (d: { initial: number; monthly: number; extraMonthly?: number }) => d.initial + (d.monthly + (d.extraMonthly ?? 0)) * 36;
+const total36 = (d: { initial: number; monthly: number; extraMonthly?: number; freeMonths?: number }) => d.initial + d.monthly * (36 - (d.freeMonths ?? 0)) + (d.extraMonthly ?? 0) * 36;
 
 const fullComparisonData = rankingData.map((d) => ({
   name: d.name,
@@ -212,7 +212,7 @@ export default function Ranking2026Page() {
           </p>
           <div className="grid sm:grid-cols-5 gap-3 mb-8">
             {[
-              { axis: '料金', desc: '本体価格と月額料金、3年間の総額（本体＋月額×36か月）です。' },
+              { axis: '料金', desc: '本体価格と月額料金、3年間の総額（本体＋36か月分の月額。料金プランで定められた月額の無料期間は差し引いています）です。' },
               { axis: '電池持ち', desc: '公式の仕様に記載された、1回の充電で使える期間です。' },
               { axis: '通知', desc: 'エリア通知・SOS・バッテリー低下など、公式に記載のある通知の種類です。' },
               { axis: 'トーク・通話', desc: '音声メッセージや通話ができるかどうかです。' },
@@ -272,7 +272,7 @@ export default function Ranking2026Page() {
           </div>
 
           <h2 className="section-title">全機種比較表</h2>
-          <p className="text-sm text-g500 mb-3">※ 価格は（税込）です。3年総額は「本体価格＋月額×36か月」の単純計算で、送料・キャンペーン・端末の買い替えは含みません（キッズフォン4は保護者側の位置ナビ220円を含めています）。はろここトーク・Hamic POCKET L・あんしんウォッチャー LE は2026年10月26日、そのほかの機種は各レビューに記載した確認日の公式情報です。横にスクロールすると、すべての項目をご確認いただけます。</p>
+          <p className="text-sm text-g500 mb-3">※ 価格は（税込）です。3年総額は「本体価格＋36か月分の月額」で計算し、料金プランで定められた月額の無料期間（あんしんウォッチャー 最大12カ月、あんしんウォッチャー LE・はろここトーク 初月）は差し引いています（2026年12月19日 公式確認）。送料・期間限定のキャンペーン・端末の買い替えは含みません（キッズフォン4は保護者側の位置ナビ220円を含めています）。はろここトーク・Hamic POCKET L・あんしんウォッチャー LE は2026年10月26日、そのほかの機種は各レビューに記載した確認日の公式情報です。横にスクロールすると、すべての項目をご確認いただけます。</p>
           <div className="overflow-x-auto mb-8">
             <table className="w-full text-xs border-collapse whitespace-nowrap">
               <thead>
@@ -365,7 +365,7 @@ export default function Ranking2026Page() {
               </div>
             </div>
             <p className="text-g600 mb-3">
-              月額528円・3年総額24,288円と比較した機種で最も安い水準で、電池は最大2カ月（省エネモード時）です。
+              月額528円・3年総額24,288円と比較した機種の中で安い水準で、電池は最大2カ月（省エネモード時）です。
               2026年のオリコン顧客満足度では総合3位で、初期設定・端末の使いやすさの評価が高くなっています。
               一方で「位置情報の精度」は6社中5位のため、位置の正確さを最優先する場合は<Link href="/compare/accuracy/" className="text-blue underline">精度比較</Link>もご覧ください。
             </p>
