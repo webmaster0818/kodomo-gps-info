@@ -6,21 +6,23 @@ import { AnshinNaviAffText } from '@/components/AffiliateAnshinNavi';
 export const metadata: Metadata = {
   title: '安心ナビ（au）の口コミ・評判｜App Store★1.6・直近99件の不満の内訳と月額330円の料金・対応機種【2026年12月】',
   description:
-    'auの見守りサービス「安心ナビ」の口コミ・評判を、App Storeの直近レビュー99件を当サイトで分類して整理しています。ログインできない21件・位置の取得が遅い18件などの内訳と、月額330円（初月無料）の料金・対応機種をau公式で確認しています（2026年12月11日確認）。',
+    'auの見守りサービス「安心ナビ」の口コミ・評判を、App Storeの直近レビュー99件を当サイトで分類して整理しています。ログインできない21件・位置の取得が遅い18件などの内訳と、月額330円（初月無料）の料金・対応機種をau公式で確認しています（2026年12月22日確認）。',
 };
 
-const CHECKED = '2026年12月11日確認';
+const CHECKED = '2026年12月22日確認';
 const TOP = 'https://www.au.com/mobile/service/anshin-navi/';
 const APP = 'https://www.au.com/mobile/service/anshin-navi/family-app/';
 const DEVICE = 'https://www.au.com/mobile/service/anshin-navi/enabled-device/';
+const PLAY = 'https://play.google.com/store/apps/details?id=com.au.android.safetynavi.familyshare&hl=ja';
 const STORE = 'https://apps.apple.com/jp/app/id6451435394';
 
 const faqData = [
-  { q: '安心ナビの口コミ・評判はどうですか？', a: 'App Storeの「家族の安心ナビ」（提供：KDDI）の評価は★1.6（143件）です（2026年12月11日確認）。当サイトが直近の公開レビュー99件（2024年10月〜2026年12月）を分類したところ、★1が85件で、内容は「ログインできない・認証で先に進めない」21件、「位置の取得・表示が遅い／更新されない」18件、「位置がずれる」10件などでした。好意的な★4〜5は7件で、「塾の行き帰りをタイマーで見守れて便利」「アプリ化で使いやすくなった」といった声です。' },
+  { q: '安心ナビの口コミ・評判はどうですか？', a: 'App Storeの「家族の安心ナビ」（提供：KDDI）の評価は★1.6（147件）、Google Playは★2.2（164件）です（2026年12月22日確認）。当サイトがApp Storeの公開レビュー99件（2024年10月〜2026年12月・12月11日取得）を分類したところ、★1が85件で、内容は「ログインできない・認証で先に進めない」21件、「位置の取得・表示が遅い／更新されない」18件、「位置がずれる」10件などでした。好意的な★4〜5は7件で、「塾の行き帰りをタイマーで見守れて便利」「アプリ化で使いやすくなった」といった声です。' },
   { q: '安心ナビの料金はいくらですか？', a: 'au公式では、月額利用料（情報料）は探す方（保護者）が330円（税込）、探される方（お子さま）が無料です。新規の方は初月無料で、無料期間終了後は自動的に通常料金になります。2回目以降の加入は加入日から情報料がかかります。別途データ通信料が必要です。' },
   { q: 'au以外の携帯会社でも使えますか？', a: 'au公式の安心ナビのページには「通信会社はどこでもご利用可能です」と記載されています。ただし、探す方の家族の安心ナビアプリの利用には、auで契約している携帯電話・自宅のインターネット・クレジットカード情報のいずれかを登録したau IDが必要です。また、SMSを受信できない端末では使えず、povo2.0契約など設定アプリで電話番号が表示されないSIMは「探される：お子さま用」アプリでは利用できないと案内されています。' },
   { q: '子どもがiPhoneでも使えますか？', a: '探される方が「家族の安心ナビ」アプリを使う場合は、iOS 15以降のiPhone・Android 9.0以降のスマートフォンが対象です。2027年2月15日にiOS 18未満・Android 14未満のサポートが終了する予定と公式に掲載されています。なお、古い「安心ナビ（探される：お子さま用）」アプリはAndroidの一部機種のみで、iPhoneでは使えません。' },
   { q: 'mamorino（キッズケータイ）で使えますか？', a: 'au契約のmamorinoシリーズは、本体の「げんざいち」機能で探される方として利用できます（eSIMは非対応）。mamorino6のジュニアケータイプランME（月額847円）に、保護者側の安心ナビ月額330円が加わる形です。' },
+  { q: '見守る相手がmamorinoの場合とスマートフォンの場合で、機能は違いますか？', a: 'au公式では、「家族の安心ナビ」アプリ同士の場合は、お互いの居場所をすぐに確認できる「常時位置測位」と、学校などへの出入りを通知する「スポットでお知らせ」が使えます。探される方がmamorinoシリーズや4G LTEケータイの場合は、常時位置測位のかわりに30分間の「みまもりサーチ」を使い、出入りの通知は日程・時間・エリアを先に指定する「エリアでお知らせ」になります（2026年12月22日確認）。' },
   { q: '解約（退会）はどうすればよいですか？', a: '探す方は、家族の安心ナビアプリでパートナーを削除してから、マイページの「このアプリについて」にある退会ボタンで退会します。探される方は退会操作は不要で、パートナー削除後にアプリをアンインストールします（au公式）。App Storeのレビューには「ログインできず解約もできない」という声もあるため、ログインできない場合はauのお問い合わせ窓口に確認しておくと安心です。' },
   { q: '位置がずれたり、検索できないことはありますか？', a: 'au公式の注意事項では、通話中・メール送受信中・圏外・拒否設定中は位置検索ができず、地下街・建物内・ビルの陰では精度が低くなる場合があると記載されています。バッテリー省電力モードなどでGPSがオフになると使えない場合があり、探される方のアプリは起動した状態（バックグラウンド可）にしておく必要があります。' },
 ];
@@ -39,7 +41,7 @@ export default function AnshinNaviPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "安心ナビ（au）の口コミ・評判｜App Store直近99件の不満の内訳と料金・対応機種", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "安心ナビ（au）の口コミ・評判｜App Store直近99件の不満の内訳と料金・対応機種", "datePublished": "2026-12-11", "dateModified": "2026-12-22", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: '安心ナビ（au）' }]} />
 
       <section className="bg-orange-light py-12">
@@ -47,12 +49,12 @@ export default function AnshinNaviPage() {
           <div className="flex items-center gap-3 mb-4">
             <span className="tag-pill bg-blue text-white">au公式サービス</span>
             <span className="tag-pill bg-orange text-white">月額330円</span>
-            <span className="tag-pill bg-green text-white">2026年12月11日 更新</span>
+            <span className="tag-pill bg-green text-white">2026年12月22日 更新</span>
           </div>
           <h1 className="text-3xl md:text-4xl font-extrabold text-g800 mb-4">
             安心ナビ（au）の口コミ・評判と料金・対応機種
           </h1>
-          <p className="text-g600 text-lg">探す方 月額330円（初月無料）| 探される方 無料 | App Store★1.6（143件）| 通信会社を問わず利用可</p>
+          <p className="text-g600 text-lg">探す方 月額330円（初月無料）| 探される方 無料 | App Store★1.6（147件）・Google Play★2.2（164件）| 通信会社を問わず利用可</p>
         </div>
       </section>
 
@@ -61,12 +63,13 @@ export default function AnshinNaviPage() {
           <div className="card-hover p-6 mb-8 bg-blue-light/50 border-l-4 border-blue rounded-xl">
             <h2 className="font-extrabold text-g800 mb-3">結論：安心ナビの評判の要点</h2>
             <ul className="space-y-2 text-sm text-g700">
-              <li>・<strong>アプリの評価は低めです</strong>：App Store「家族の安心ナビ」は<strong>★1.6（143件）</strong>です。当サイトが直近99件を分類したところ、<strong>ログインできない（21件）</strong>と<strong>位置の取得が遅い・更新されない（18件）</strong>が多く挙げられています。</li>
+              <li>・<strong>アプリの評価は低めです</strong>：App Store「家族の安心ナビ」は<strong>★1.6（147件）</strong>、Google Playは<strong>★2.2（164件）</strong>です。当サイトがApp Storeの99件を分類したところ、<strong>ログインできない（21件）</strong>と<strong>位置の取得が遅い・更新されない（18件）</strong>が多く挙げられています。</li>
               <li>・<strong>料金</strong>：探す方（保護者）が<strong>月額330円</strong>（新規は初月無料）、探される方（お子さま）は無料です。別途データ通信料がかかります。</li>
               <li>・<strong>向いている方</strong>：mamorinoシリーズなどauのキッズケータイを持たせていて、通話と見守りを1台にまとめたいご家庭です。電話をかけられるキッズケータイ自体の便利さを評価する声もあります。</li>
               <li>・<strong>注意したい点</strong>：位置検索は通話中・圏外・省電力設定時にはできず、探される側のアプリは起動したままにしておく必要があります。すぐに居場所を確認したい方は、初月無料のうちに通学路で試すことをおすすめします。</li>
+              <li>・<strong>端末による機能の違い</strong>：お子さまがmamorinoの場合は、居場所を常時表示する機能（常時位置測位）は使えず、必要なときに30分間サーチする方式です。</li>
             </ul>
-            <p className="text-xs text-g500 mt-3">出典：<a href={STORE} target="_blank" rel="noopener noreferrer" className="text-blue underline">App Store「家族の安心ナビ」</a>（評価・件数はiTunes Search APIで取得）、<a href={APP} target="_blank" rel="noopener noreferrer" className="text-blue underline">au公式「家族の安心ナビアプリ」</a>（{CHECKED}）</p>
+            <p className="text-xs text-g500 mt-3">出典：<a href={STORE} target="_blank" rel="noopener noreferrer" className="text-blue underline">App Store「家族の安心ナビ」</a>（評価・件数はiTunes Search APIで取得）、<a href={PLAY} target="_blank" rel="noopener noreferrer" className="text-blue underline">Google Play「家族の安心ナビ」</a>、<a href={APP} target="_blank" rel="noopener noreferrer" className="text-blue underline">au公式「家族の安心ナビアプリ」</a>（{CHECKED}）</p>
           </div>
 
           <h2 className="section-title">安心ナビとは（au公式の説明）</h2>
@@ -104,10 +107,47 @@ export default function AnshinNaviPage() {
 
           <div className="mb-8"><AnshinNaviAffText /></div>
 
+          <h2 className="section-title">見守る相手の端末による機能の違い（スマートフォンとmamorino）</h2>
+          <div className="card-hover p-5 mb-8">
+            <p className="text-sm text-g600 mb-3">
+              安心ナビは、お子さまがスマートフォンに「家族の安心ナビ」アプリを入れる場合と、mamorinoシリーズ・4G LTEケータイを持つ場合とで、使える機能が異なります。申し込みの前に、お子さまの端末がどちらに当てはまるかをご確認ください。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead>
+                  <tr className="border-b-2 border-g200 text-left">
+                    <th className="py-2 px-2 text-g700">確認したいこと</th>
+                    <th className="py-2 px-2 text-g700">スマートフォン（アプリ同士）</th>
+                    <th className="py-2 px-2 text-g700">mamorino・4G LTEケータイなど</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ['いまの居場所', '常時位置測位（お互いの居場所をすぐに確認）', 'みまもりサーチ（常時位置測位のかわりに30分間）'],
+                    ['学校・習い事への出入り', 'スポットでお知らせ（登録した場所の出入りをプッシュ通知）', 'エリアでお知らせ（日程・時間・エリアを先に指定）'],
+                    ['決まった時刻の居場所', '—', 'タイマーでお知らせ（日程と時間を指定して自動で取得）'],
+                    ['居場所が分からないとき', '見つけてお知らせ', '見つけてお知らせ'],
+                    ['電池の残りが少ないとき', '電池残量でお知らせ', '電池残量でお知らせ'],
+                  ].map(([k, a, b]) => (
+                    <tr key={k} className="border-b border-g100 align-top">
+                      <td className="py-2 px-2 font-semibold text-g700">{k}</td>
+                      <td className="py-2 px-2 text-g600">{a}</td>
+                      <td className="py-2 px-2 text-g600">{b}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-sm text-g600 mt-3">
+              口コミに見られる「サーチしないと現在地が分からない」「30分で自動的に切れる」という不満は、mamorinoなどを見守る場合の仕様と重なります。常に位置を表示したい場合は、スマートフォンのアプリ同士で使うか、<Link href="/compare/2026-ranking/" className="text-blue underline">子ども用GPS端末</Link>と比べて選ぶことをおすすめします。お子さまがAndroidスマートフォンを使う場合は、<Link href="/knowledge/family-link-settei/" className="text-blue underline">Google ファミリーリンク</Link>でも端末の位置を確認できます。
+            </p>
+            <p className="text-xs text-g400 mt-2">出典：<a href={APP} target="_blank" rel="noopener noreferrer" className="text-blue underline">au公式「家族の安心ナビアプリ」機能紹介</a>・<a href={DEVICE} target="_blank" rel="noopener noreferrer" className="text-blue underline">「対応機種一覧」</a>（{CHECKED}）</p>
+          </div>
+
           <h2 className="section-title">安心ナビの口コミ・評判（App Storeレビュー99件の集計）</h2>
           <div className="card-hover p-6 mb-8">
             <p className="text-sm text-g600 mb-3">
-              App Storeの「家族の安心ナビ」（提供：KDDI CORPORATION）の評価は<strong>★1.6（143件）</strong>です。App Storeで公開されている直近のレビュー<strong>99件</strong>（投稿日2024年10月〜2026年12月）を当サイトで取得し、本文とタイトルのキーワードで分類しました。
+              App Storeの「家族の安心ナビ」（提供：KDDI CORPORATION）の評価は<strong>★1.6（147件）</strong>、Google Playの評価は<strong>★2.2（164件）</strong>です（{CHECKED}）。App Storeで公開されているレビュー<strong>99件</strong>（投稿日2024年10月〜2026年12月）を2026年12月11日に当サイトで取得し、本文とタイトルのキーワードで分類しました。
             </p>
             <div className="overflow-x-auto mb-3">
               <table className="w-full text-sm">
@@ -141,7 +181,7 @@ export default function AnshinNaviPage() {
               <li>・App Storeのレビューは不具合を感じた方が投稿しやすい傾向があり、満足している利用者の声は少なく出やすい点にご留意ください。件数は当サイトの分類によるもので、サービス全体の不具合の発生率を示すものではありません</li>
             </ul>
             <p className="text-xs text-g400">
-              出典（{CHECKED}）：<a href={STORE} target="_blank" rel="noopener noreferrer" className="text-blue underline">App Store「家族の安心ナビ」</a>（評価・件数はiTunes Search API、レビューはApp Storeの公開レビューフィードから取得し、当サイトで分類）。口コミの転載・創作はしていません。
+              出典：<a href={PLAY} target="_blank" rel="noopener noreferrer" className="text-blue underline">Google Play「家族の安心ナビ」</a>、<a href={STORE} target="_blank" rel="noopener noreferrer" className="text-blue underline">App Store「家族の安心ナビ」</a>（評価・件数はiTunes Search API・いずれも{CHECKED}。レビューは2026年12月11日にApp Storeの公開レビューフィードから取得し、当サイトで分類）。口コミの転載・創作はしていません。
             </p>
           </div>
 
