@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 const PRODUCT = 'https://www.softbank.jp/mobile/products/mimamorimobile/kids-phone3/';
 const PLAN = 'https://www.softbank.jp/mobile/price_plan/kids-phone/';
-const CHECKED = '2026年11月24日確認';
+const CHECKED = '2026年12月21日確認';
 
 const specs: [string, string][] = [
   ['発売日', '2023年1月27日（製造：ZTE Corporation）'],
@@ -44,7 +44,7 @@ const faqData = [
   },
   {
     q: '通話料はかかりますか？',
-    a: '料金プランページでは、1回5分以内の国内通話は無料、5分を超えた分は22円／30秒と案内されています。「家族割引」で同一家族グループ内の場合、家族への国内通話は無料です。SMSの送信は3.3円／通（ソフトバンク携帯電話宛は無料・受信は無料）です。',
+    a: '料金プランページでは、1回5分以内の国内通話は無料、5分を超えた分は22円／30秒と案内されています。「家族割引」で同一家族グループ内の場合、家族への国内通話は無料です。SMSの送信は3.3円／通（ソフトバンク携帯電話宛は無料。ただしみまもりカメラ宛は3.3円／通・受信は無料）です。料金プランページには「SMS送信はキッズフォン3以降対応」と記載されています。',
   },
   {
     q: '海外で使えますか？',
@@ -66,7 +66,7 @@ export default function KidsPhone3Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'キッズフォン3（ソフトバンク）のレビュー', datePublished: '2026-11-24', dateModified: '2026-11-24', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'キッズフォン3（ソフトバンク）のレビュー', datePublished: '2026-11-24', dateModified: '2026-12-21', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'キッズフォン3' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
