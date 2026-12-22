@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const PRODUCT = 'https://www.softbank.jp/mobile/products/mimamorimobile/kids-phone4/';
 const PLAN = 'https://www.softbank.jp/mobile/price_plan/kids-phone/';
 const JUSETSU = 'https://www.softbank.jp/mobile/set/common/p/pdf/kids-phone/kihon-plan2-kids-phone4.pdf';
-const CHECKED = '2026年11月29日確認';
+const CHECKED = '2026年12月22日確認';
 
 const specs: [string, string][] = [
   ['発売日', '2026年2月20日（製造：ZTE Corporation）'],
@@ -45,7 +45,7 @@ const diff: [string, string, string][] = [
 const faqData = [
   {
     q: 'キッズフォン4の月額料金はいくらですか？',
-    a: 'ソフトバンクの料金プランページでは、キッズフォン4で使う「基本プラン2（キッズフォン）」が月額748円（税込）と案内されています。製品ページでは、機種代金820円（36回払い）と合わせた毎月の支払い目安を1,568円（2〜37カ月目）としています。保護者のスマートフォンから居場所を確認する位置ナビは、保護者側で月額220円です（2026年11月29日確認）。',
+    a: 'ソフトバンクの料金プランページでは、キッズフォン4で使う「基本プラン2（キッズフォン）」が月額748円（税込）と案内されています。製品ページでは、機種代金820円（36回払い）と合わせた毎月の支払い目安を1,568円（2〜37カ月目）としています。保護者のスマートフォンから居場所を確認する位置ナビは、保護者側で月額220円です（2026年12月22日確認）。',
   },
   {
     q: 'キッズフォン3とどちらを選べばよいですか？',
@@ -79,7 +79,7 @@ export default function KidsPhone4Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'キッズフォン4（ソフトバンク）の料金・仕様', datePublished: '2026-11-29', dateModified: '2026-11-29', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'キッズフォン4（ソフトバンク）の料金・仕様', datePublished: '2026-11-29', dateModified: '2026-12-22', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'キッズフォン4' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -135,19 +135,22 @@ export default function KidsPhone4Page() {
                 <tr className="border-b border-gray-100 align-top"><td className="p-3 font-bold text-g800">機種代金</td><td className="p-3 text-g700">820円×36回（総額29,520円）</td><td className="p-3 text-g700">オンラインショップ・直営店で36回払いの場合</td></tr>
                 <tr className="border-b border-gray-100 align-top"><td className="p-3 font-bold text-g800">基本プラン2（キッズフォン）</td><td className="p-3 text-g700">月額748円</td><td className="p-3 text-g700">1回5分以内の国内通話は無料（ソフトバンク携帯電話宛）・超過は22円/30秒。家族割引の同一家族グループ内の国内通話は無料</td></tr>
                 <tr className="border-b border-gray-100 align-top"><td className="p-3 font-bold text-g800">位置ナビ（保護者側）</td><td className="p-3 text-g700">月額220円</td><td className="p-3 text-g700">セキュリティパック・基本パックなどに加入中なら、その料金内で利用可</td></tr>
-                <tr className="border-b border-gray-100 align-top"><td className="p-3 font-bold text-g800">SMS送信</td><td className="p-3 text-g700">3.3円/通</td><td className="p-3 text-g700">ソフトバンク携帯電話宛は無料・受信は無料</td></tr>
+                <tr className="border-b border-gray-100 align-top"><td className="p-3 font-bold text-g800">SMS送信</td><td className="p-3 text-g700">3.3円/通</td><td className="p-3 text-g700">ソフトバンク携帯電話宛は無料（みまもりカメラ宛は3.3円/通）・受信は無料</td></tr>
                 <tr className="border-b border-gray-100 align-top"><td className="p-3 font-bold text-g800">契約解除料</td><td className="p-3 text-g700">528円</td><td className="p-3 text-g700">2026年7月1日以降の新規・のりかえで、回線提供開始月から12カ月以内に解約した場合</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-g400 mb-8">出典：{a(PRODUCT, '製品ページ')}・{a(PLAN, '基本プラン2（キッズフォン）')}（{CHECKED}）。料金プランページでは、対象の料金プランの家族がいる場合に6ヵ月間748円を割り引く「基本プラン2（キッズフォン）セット割」も案内されています。</p>
+          <p className="text-xs text-g400 mb-8">出典：{a(PRODUCT, '製品ページ')}・{a(PLAN, '基本プラン2（キッズフォン）')}（{CHECKED}）。料金プランページでは、対象の料金プランの家族がいる場合に6ヵ月間748円を割り引く「基本プラン2（キッズフォン）セット割」も案内されています。適用されると、回線の月額は翌請求月から6カ月間0円になります。申し込みが必要で、終了日は未定とされています。</p>
 
           <h2 className="section-title">見守り機能</h2>
           <ul className="space-y-2 text-sm text-g700 mb-3">
             <li>・<strong>位置ナビ</strong>：子どもの現在地と、過去3日分の位置情報を地図で確認できます。</li>
+            <li>・<strong>タイマー通知・エリア通知</strong>：指定した時間の位置情報や、指定した場所への出入りを自動で知らせます（位置ナビの機能）。</li>
             <li>・<strong>ただいま通知</strong>：自宅などの Wi-Fi を登録すると、子どもが家に着いた・出たことをメールで知らせます。</li>
             <li>・<strong>タッチでメール</strong>：電車やバスで交通系ICカードをタッチしたことを知らせます。</li>
             <li>・<strong>撮影機能付き防犯ブザー</strong>：ブザーを引っ張ると、位置情報と周囲を撮影した写真が保護者に自動で送信されます。</li>
+            <li>・<strong>遠隔ロック・アラーム</strong>：保護者のスマートフォンから特別なメールを送ると、端末をロックしたり、音を鳴らしたりできます。</li>
+            <li>・<strong>利用制限とレポート</strong>：指定した時間になると利用を制限でき、利用状況は毎週メールで届きます。</li>
             <li>・<strong>連絡相手の制限</strong>：保護者が登録した人とだけ電話やメールができ、知らない人からの連絡はブロックされます。連絡先は最大99台まで設定できます。</li>
           </ul>
           <p className="text-xs text-g400 mb-8">出典：{a(PRODUCT, '製品ページ')}・{a(JUSETSU, 'キッズフォン4 重要事項説明書（PDF）')}（{CHECKED}）。これなにAI は ZTEジャパン株式会社が第三者提供の生成AIを利用して提供する機能で、保護者が機能のオン・オフを設定でき、回答は必ずしも正しいとは限らないと注記されています。</p>
