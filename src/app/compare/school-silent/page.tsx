@@ -11,14 +11,14 @@ export const metadata: Metadata = {
 };
 
 const tcoData = [
-  { name: 'みてねみまもりGPS', slug: '/review/mitene/', body: '5,280円', monthly: '528円', tco: '24,288円', note: '位置情報プラン（トークなし）です。販売中の機種の中で最も安価です。' },
-  { name: 'あんしんウォッチャー', slug: '/review/anshin-watcher/', body: '11,000円', monthly: '539円', tco: '30,404円', note: '通話・トーク機能はありません。2台目の月額が0円のため、兄弟での利用に適しています。' },
+  { name: 'みてねみまもりGPS', slug: '/review/mitene/', body: '5,280円', monthly: '528円', tco: '24,288円', note: '位置情報プラン（トークなし）です。本体価格は比較した機種の中で最も安価です。' },
+  { name: 'あんしんウォッチャー', slug: '/review/anshin-watcher/', body: '11,000円', monthly: '539円（最大12か月無料）', tco: '23,936円', note: '通話・トーク機能はありません。2台目の月額が0円のため、兄弟での利用に適しています。' },
   { name: 'ソラノメ（販売終了）', slug: '/review/soranome/', body: '14,520円', monthly: '539円', tco: '33,924円', note: '2026年4月1日付の公式告知で現行端末の販売が終了しています（2026年10月17日 公式確認）。新規の購入はできません（参考として販売時の価格で算出）。' },
 ];
 
 const faqData = [
   { q: '学校に持たせるGPSは、どのように選べばよいですか？', a: '学校が懸念するのは「授業中に音が鳴る」「スマートフォンのように使われる」ことです。そのため、通話・トーク機能がなく音が鳴らない（または通知音をオフにできる）位置情報専用のGPSが持ち込みやすい傾向があります。本ページではその条件を満たす機種だけを比較しています。' },
-  { q: '最も安い機種はどれですか？', a: '本体＋月額×36カ月の3年総額（TCO）で比べると、みてねみまもりGPSが24,288円で最安です。兄弟2人で使う場合は、2台目の月額が0円になるあんしんウォッチャーが割安になります（2台で約41,404円＝1人あたり約20,702円）。' },
+  { q: '最も安い機種はどれですか？', a: '本体＋月額×36カ月の3年総額（TCO）で比べると、月額が最大12か月無料のあんしんウォッチャーが23,936円で最安、次いでみてねみまもりGPSが24,288円です（料金プランで定められた無料期間を差し引き・あんしんウォッチャーは2026年12月23日 au公式確認）。兄弟2人で使う場合は、2台目の月額が0円になるあんしんウォッチャーがさらに割安です（2台で約34,936円＝1人あたり約17,468円・当サイト計算）。' },
   { q: 'トーク機能付きのGPSは学校に持ち込めませんか？', a: '一概に不可とはいえませんが、校内で音声メッセージの送受信ができるトーク機能は「授業の妨げ」「スマートフォン化」と見なされやすく、学校が敬遠する傾向があります。学校用には、音が鳴らない位置情報専用機種をおすすめします。最終的な可否は各校の判断によるため、事前にご確認ください。' },
   { q: 'トーク機能付きで、授業中だけ音を止められる機種はありますか？', a: 'みもりGPSトークには、指定した時間帯・場所でスピーカー・ボタン・着信ランプを無効にする「学校モード」があります。公式サイトでは、登録エリアに入ると自動で消音になると案内されています。2026年4月3日以降のアップデートで、指定した時間・場所ではトーク機能そのものを停止できる「新・学校モード」にも順次対応しています（2026年10月27日 公式確認）。放課後は家族とトークで連絡を取りたい場合の候補になります。持ち込みの可否は各校の判断によるため、事前にご確認ください。' },
   { q: '音が鳴らない設定にできますか？', a: 'みてねみまもりGPS（位置情報プラン）は通話・トークがなく音が鳴りません（同じく音が鳴らないソラノメは、現行端末の販売を終了しています）。あんしんウォッチャーは通話・トークがなく、通知音もオフに設定できます。いずれも授業中はランドセルに入れたままで問題ありません。' },
@@ -34,7 +34,7 @@ export default function SchoolSilentComparePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: '学校に持たせやすい完全静音GPS比較', datePublished: '2026-06-23', dateModified: '2026-11-02', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: '学校に持たせやすい完全静音GPS比較', datePublished: '2026-06-23', dateModified: '2026-12-23', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: '比較', href: '/compare/' }, { name: '学校向け静音GPS比較' }]} />
 
       <section className="bg-[#F4F7FA] py-12">

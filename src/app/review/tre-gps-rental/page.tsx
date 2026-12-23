@@ -66,7 +66,7 @@ export default function TreGpsRentalPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'TRE GPS レンタルの料金と端末', datePublished: '2026-11-17', dateModified: '2026-12-16', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'TRE GPS レンタルの料金と端末', datePublished: '2026-11-17', dateModified: '2026-12-23', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'TRE GPS レンタル' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -125,11 +125,11 @@ export default function TreGpsRentalPage() {
             出典：TRE GPS レンタル「<a href={PRODUCT} target="_blank" rel="noopener noreferrer" className="text-blue underline">商品一覧（機能比較）</a>」「<a href={TOP} target="_blank" rel="noopener noreferrer" className="text-blue underline">トップページ</a>」（{CHECKED}）
           </p>
 
-          <h2 className="section-title">年末年始に使う場合の申込期限とクーポン（2026年12月16日確認）</h2>
-          <p className="mb-3">冬休みや帰省で使う場合は、<strong>2026年12月23日（水）正午までの申し込み</strong>が必要です。公式の案内では、12月24日〜2027年1月3日が休業期間で、12月23日正午以降の申し込みは1月4日からの発送になります。休業中はサポート対応も休みのため、到着後の動作確認は12月23日までに済ませられる日程が安心です。</p>
-          <p className="mb-3">また、12月22日までの申し込みで Type U・Type U+ のレンタル料金が10％オフになるクーポン（コード santa26）が案内されています。2027年1月11日までの納品日指定が条件で、利用は1人1回です。Type U の7日プラン（3,880円）なら、割引額は388円です（当サイト計算）。</p>
+          <h2 className="section-title">年末年始の休業と発送の再開日（2026年12月23日確認）</h2>
+          <p className="mb-3">公式の案内では、年内の申し込み受付は<strong>2026年12月23日（水）正午まで</strong>で、12月24日〜2027年1月3日が休業期間です。年始の営業は2027年1月4日（月）からのため、12月23日正午より後の申し込みは1月4日以降の対応になります。休業中はサポート対応も休みとなります。</p>
+          <p className="mb-3">12月1日〜12月22日に受け付けていた「クリスマス Wチャンスキャンペーン」（Type U・Type U+ のレンタル料金10％オフ、クーポンコード santa26）は、公式の案内に記載された受付期間を終えています。</p>
           <p className="text-xs text-gray-500 mb-6">
-            出典：TRE GPS レンタル「<a href={TOP} target="_blank" rel="noopener noreferrer" className="text-blue underline">トップページのお知らせ</a>」（{CHECKED}）
+            出典：TRE GPS レンタル「<a href={TOP} target="_blank" rel="noopener noreferrer" className="text-blue underline">トップページのお知らせ</a>」（2026年12月23日確認）
           </p>
 
           <h2 className="section-title">レンタル料金表（税込）</h2>

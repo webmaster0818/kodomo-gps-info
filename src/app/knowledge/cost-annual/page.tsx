@@ -34,8 +34,8 @@ const faqJsonLd = {
 };
 
 const costData = [
-  { name: 'みてねみまもりGPS', initial: 5280, monthly: 528, annual1: 11616, annual2: 17904, annual3: 24192 },
-  { name: 'あんしんウォッチャー', initial: 11000, monthly: 539, annual1: 17468, annual2: 23936, annual3: 30404 },
+  { name: 'みてねみまもりGPS', initial: 5280, monthly: 528, annual1: 11616, annual2: 17952, annual3: 24288 },
+  { name: 'あんしんウォッチャー', initial: 11000, monthly: 539, annual1: 11000, annual2: 17468, annual3: 23936 },
   { name: 'BoTトーク', initial: 5280, monthly: 748, annual1: 14256, annual2: 23232, annual3: 32208 },
   { name: 'まもサーチ', initial: 5280, monthly: 528, annual1: 11616, annual2: 17952, annual3: 24288 },
 ];
@@ -51,7 +51,7 @@ export default function CostAnnualPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供用GPSの年間コスト比較｜月額料金と初期費用の総まとめ", "datePublished": "2026-03-15", "dateModified": "2026-05-27", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供用GPSの年間コスト比較｜月額料金と初期費用の総まとめ", "datePublished": "2026-03-15", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/knowledge/' }, { name: '年間コスト比較' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -77,7 +77,7 @@ export default function CostAnnualPage() {
           </p>
 
           <h2 className="section-title">主要GPS端末の年間コスト比較表</h2>
-          <p className="text-sm text-g500 mb-3">※ 価格はすべて（税込）で表示しています。2026年5月時点の公式サイト掲載価格にもとづいています。キャンペーン割引は含んでいません。</p>
+          <p className="text-sm text-g500 mb-3">※ 価格はすべて（税込）で表示しています。2026年5月時点の公式サイト掲載価格にもとづいています（あんしんウォッチャーは2026年12月23日 au公式確認）。料金プランで定められた月額の無料期間（あんしんウォッチャー 最大12か月）は差し引き、期間限定のキャンペーン割引は含んでいません。</p>
           <div className="overflow-x-auto mb-8">
             <table className="w-full text-sm border-collapse">
               <thead>
