@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 
 export const metadata: Metadata = {
-  title: "学校の防犯対策｜文部科学省の「3段階のチェック体制」と小学校の実施率63.4％、不審者が来たときの動き、保護者ができること【2026年12月】",
+  title: "学校の防犯対策｜文部科学省の「3段階のチェック体制」と小学校の記載率63.4％、不審者が来たときの動き、保護者ができること【2026年12月】",
   description:
     "学校の防犯対策の基本は、校門・校舎の入口まで・校舎の入口の3段階で確認する体制です。マニュアルに3段階まで記載している小学校は63.4％、警察と防犯訓練を行う小学校は72.9％でした。不審者が来たときの動きと、保護者ができることを整理しました。",
   keywords: ["学校 防犯対策", "学校 不審者対策", "小学校 防犯対策", "3段階のチェック体制"],
@@ -50,7 +50,7 @@ export default function GakkouBouhanTaisakuPage() {
             <span className="tag-pill bg-orange text-white">防犯</span>
           </div>
           <h1 className="text-3xl md:text-4xl font-extrabold text-g800 mb-4">学校の防犯対策：3段階のチェック体制と保護者ができること</h1>
-          <p className="text-g600 text-lg">学校が行う不審者対策の基本と実施率、保護者ができることを、文部科学省の手引と調査をもとに整理しています（{CHECKED}）。</p>
+          <p className="text-g600 text-lg">学校が行う不審者対策の基本と調査の結果、保護者ができることを、文部科学省の手引と調査をもとに整理しています（{CHECKED}）。</p>
         </div>
       </section>
 
