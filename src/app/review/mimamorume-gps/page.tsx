@@ -3,9 +3,9 @@ import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
 import { MimamorumeAffText } from '@/components/AffiliateMimamorume';
 
-// 2026年12月2日に株式会社ミマモルメの公式サイト（https://www.hanshin-anshin.jp/ の gps2・gps_hikaku・gps・gps/payments・mimamorume・company）、
+// 2026年12月24日に株式会社ミマモルメの公式サイト（https://www.hanshin-anshin.jp/ の gps2・gps_hikaku・gps・gps/payments・mimamorume・company）、
 // 公式オンラインストアのGPS2ページ（https://mimamorume-store.jp/pages/gps-lp）、公式FAQ（helpfeel）を開いて確認した内容のみを掲載
-const CHECKED = '2026年12月2日';
+const CHECKED = '2026年12月24日';
 const OFFICIAL = 'https://www.hanshin-anshin.jp/gps2/';
 const STORE = 'https://mimamorume-store.jp/pages/gps-lp';
 // 口コミ節：2026年12月14日に App Store の公開データ（iTunes Search API・カスタマーレビューRSS）を取得して当サイトで集計
@@ -15,16 +15,16 @@ const APP_URL = 'https://apps.apple.com/jp/app/id1077120198';
 export const metadata: Metadata = {
   title: 'ミマモルメGPS2のレビュー【2026年12月】月額638円・電池1か月以上・登下校ミマモルメとの違いを公式情報で解説',
   description:
-    'ミマモルメGPS2（株式会社ミマモルメ・阪神電鉄グループ）を公式サイトで確認しました。初期登録料6,380円（本体代含む）・月額638円（登下校ミマモルメ等の契約者は528円）、電池1か月以上（条件付き）・約50gです。2年総額と登下校ミマモルメとの違いを整理しています（2026年12月2日 公式確認）。',
+    'ミマモルメGPS2（株式会社ミマモルメ・阪神電鉄グループ）を公式サイトで確認しました。初期登録料6,380円（本体代含む）・月額638円（登下校ミマモルメ等の契約者は528円）、電池1か月以上（条件付き）・約50gです。2年総額と登下校ミマモルメとの違いを整理しています（2026年12月24日 公式確認）。',
 };
 
 const faqData = [
-  { q: 'ミマモルメGPS2の料金はいくらですか？', a: '初期登録料（本体代含む・申込時のみ）6,380円と、月あたり利用料638円です（税込）。登下校ミマモルメ・まちなかミマモルメを契約している方は、月額528円になります。登下校ミマモルメ等を途中で解約すると、次回の請求から割引は適用されません（2026年12月2日 公式確認）。' },
+  { q: 'ミマモルメGPS2の料金はいくらですか？', a: '初期登録料（本体代含む・申込時のみ）6,380円と、月あたり利用料638円です（税込）。登下校ミマモルメ・まちなかミマモルメを契約している方は、月額528円になります。登下校ミマモルメ等を途中で解約すると、次回の請求から割引は適用されません（2026年12月24日 公式確認）。' },
   { q: '2年間使うと総額はいくらですか？', a: '当サイトの料金比較と同じ計算式（本体・初期費用＋月額×24か月）では、6,380円＋638円×24か月＝21,692円です。登下校ミマモルメ等の契約者は6,380円＋528円×24か月＝19,052円です（登下校ミマモルメ自体の利用料は含みません）。' },
   { q: '電池はどれくらい持ちますか？', a: '公式の仕様では、1回の充電で1か月以上です。ただし「おすすめモード」で1日の総移動時間が約3時間の場合の値で、環境や持ち方によって変動すると注記されています。従来モデル（ミマモルメGPS・約10日）と比べて持ち時間は約3倍です。' },
   { q: 'リアルタイムで位置を追えますか？', a: '公式サイトには「位置情報の変化をカーナビゲーションのようにリアルタイムで自動的に捉え、地図上に表示することはできません」と記載されています。位置の検知間隔は3段階（頻度優先 約2〜3分／おすすめ 約3〜5分／バランス 約10〜15分）から選びます。' },
   { q: '登下校ミマモルメとは何が違いますか？', a: '登下校ミマモルメは、ランドセルに入れたICタグが校門のセンサーを通過したときに通知するサービスで、お子さまの学校が導入校である必要があります。ミマモルメGPS2は学校に関係なく申し込めるGPS端末で、学校外の現在地や移動履歴を確認できます。公式サイトでは2つの併用を案内しています。' },
-  { q: '最低利用期間や解約金はありますか？', a: '公式オンラインストアのよくある質問では、契約期間の縛りや解約時の違約金はないと案内されています。一括お支払いコースの場合は、残りの利用料金から返金手数料1,100円（税込）を差し引いて返金されます（2026年12月2日 公式確認）。' },
+  { q: '最低利用期間や解約金はありますか？', a: '公式オンラインストアのよくある質問では、契約期間の縛りや解約時の違約金はないと案内されています。一括お支払いコースの場合は、残りの利用料金から返金手数料1,100円（税込）を差し引いて返金されます（2026年12月24日 公式確認）。' },
   { q: 'ミマモルメGPSの口コミ・評判はどうですか？', a: 'App Store のアプリ「ミマモルメ」は評価4.3（26,841件）です。ただし、このアプリは登下校ミマモルメ（ICタグ）と共通のため、GPSの評価だけを表す数字ではありません。公開されている最新のレビュー413件のうち、GPS・位置情報に触れた64件を当サイトで分類したところ、位置のずれ・精度に触れたものが28件、更新や表示が遅い・止まるが19件、アプリの起動・動作が重いが10件で、★1〜2が49件でした。安心・便利といった好意的な内容は10件です（2026年12月14日取得）。端末の機種はレビューから判別できません。' },
   { q: 'どのスマートフォンで使えますか？', a: '公式オンラインストアのよくある質問では、アプリ「ミマモルメ」の対応OSはiOS 11以上・Android 8.0以上で、通信キャリアは問わないと案内されています。契約者が許可した家族であれば、何名でもアプリにGPS端末を登録できます。' },
 ];
@@ -43,7 +43,7 @@ export default function MimamorumeGpsPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ミマモルメGPS2のレビュー", "datePublished": "2026-12-02", "dateModified": "2026-12-14", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ミマモルメGPS2のレビュー", "datePublished": "2026-12-02", "dateModified": "2026-12-24", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'ミマモルメGPS2' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
