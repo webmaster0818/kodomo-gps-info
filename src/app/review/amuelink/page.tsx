@@ -9,12 +9,12 @@ export const metadata: Metadata = {
 };
 
 const faqData = [
-  { q: 'amue linkの月額料金はいくらですか？', a: '月額748円（税込・クレジットカード払い）です。月額料金のみで、位置確認・ボイスメッセージなどの機能を追加料金なし・回数無制限でご利用いただけます。1カ月単位の契約のため、いつでも解約できます（出典：amue link公式 2026年11月15日確認）。' },
+  { q: 'amue linkの月額料金はいくらですか？', a: '月額748円（税込・クレジットカード払い）です。月額料金のみで、位置確認・ボイスメッセージなどの機能を追加料金なし・回数無制限でご利用いただけます。1カ月単位の契約のため、いつでも解約できます（出典：amue link公式 2026年12月26日確認）。' },
   { q: '本体価格はいくらですか？', a: '本体価格は5,980円（税込・メーカー希望小売価格）です。端末の購入後、アプリから月額748円の支払いを設定すると、サービスをご利用いただけます。端末のみでは見守りサービスを利用できません。' },
-  { q: 'バッテリーはどれくらい持ちますか？', a: '通常使用で最大約5日間です（GPS圏内移動・通信/センサー取得間隔2分・1日2時間程度使用の場合）。連続使用では最大約14時間です。ボイスメッセージ対応端末のため、位置確認専用機（1〜2カ月持つタイプ）と比べると電池持ちは短く、こまめな充電が必要です（出典：amue link公式 2026年11月15日確認）。' },
-  { q: '通話やメッセージはできますか？', a: '通話はできませんが、端末とアプリの間で双方向のボイスメッセージ（音声）を送り合えます。追加料金なしで利用でき、お迎えの連絡などに活用できます。テキスト通話のような同時通話機能はありません。' },
+  { q: 'バッテリーはどれくらい持ちますか？', a: '通常使用で最大約5日間です（GPS圏内移動・通信/センサー取得間隔2分・1日2時間程度使用の場合）。連続使用では最大約14時間です。ボイスメッセージ対応端末のため、位置確認専用機（1〜2カ月持つタイプ）と比べると電池持ちは短く、こまめな充電が必要です（出典：amue link公式 2026年12月26日確認）。' },
+  { q: '通話やメッセージはできますか？', a: '通話はできませんが、端末とアプリの間で双方向のボイスメッセージ（音声）を送り合えます。追加料金なしで利用でき、お迎えの連絡などに活用できます。端末とアプリの間でリアルタイムに会話する音声通話の機能はありません（出典：amue link公式 2026年12月26日確認）。' },
   { q: 'amue linkはセコムのサービスですか？', a: 'いいえ。amue linkを提供しているのはソニーネットワークコミュニケーションズ株式会社です。セコムは別の見守りサービス（ココセコム等）を提供しています。混同されやすいため、ご注意ください。' },
-  { q: '何人で見守りできますか？', a: '最大5人（端末は最大5台まで登録）で見守ることができます。両親や祖父母など、複数人で位置情報・ボイスメッセージを共有できます（出典：amue link公式 2026年11月15日確認）。' },
+  { q: '何人で見守りできますか？', a: '最大5人（端末は最大5台まで登録）で見守ることができます。両親や祖父母など、複数人で位置情報・ボイスメッセージを共有できます（出典：amue link公式 2026年12月26日確認）。' },
   { q: '防水ですか？学校に持って行けますか？', a: '防水IPX8・防塵IP6Xの防水防塵性能を備えており、雨の日にも使用できます。約23.7gと軽量で目立ちにくい形状のため持ち込みやすい端末ですが、規則は学校ごとに異なるため、事前にご確認ください。' },
 ];
 
@@ -32,7 +32,7 @@ export default function AmuelinkPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "amue link（アミューリンク）の口コミ・評判は？料金・電池持ち・特徴を解説", "datePublished": "2026-06-30", "dateModified": "2026-12-04", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "amue link（アミューリンク）の口コミ・評判は？料金・電池持ち・特徴を解説", "datePublished": "2026-06-30", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Product", "name": "amue link（アミューリンク）", "brand": {"@type": "Brand", "name": "ソニーネットワークコミュニケーションズ"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'amue link（アミューリンク）' }]} />
 
@@ -42,7 +42,7 @@ export default function AmuelinkPage() {
           <div className="flex items-center gap-3 mb-4">
             <span className="tag-pill bg-orange text-white">本体販売終了</span>
             <span className="tag-pill bg-blue text-white">約23.7gの軽さ</span>
-            <span className="tag-pill bg-green text-white">2026年11月15日 確認</span>
+            <span className="tag-pill bg-green text-white">2026年12月26日 確認</span>
           </div>
           <h1 className="text-3xl md:text-4xl font-extrabold text-g800 mb-4">
             amue link（アミューリンク）のレビュー
@@ -61,7 +61,7 @@ export default function AmuelinkPage() {
               「お話しできるGPS」をコンセプトに、端末とアプリの双方向ボイスメッセージに対応しています。
               約23.7gという世界最小・最軽量クラスの軽さが最大の特徴です。セコムのサービスと混同されることがありますが、別のサービスです。
             </p>
-            <p className="text-xs text-g500 mt-2">出典：amue link公式サイト（2026年11月15日確認）</p>
+            <p className="text-xs text-g500 mt-2">出典：amue link公式サイト（2026年12月26日確認）</p>
           </div>
 
           <div className="rounded-lg border border-amber-300 bg-amber-50 p-4 mb-6 text-sm text-gray-700">
@@ -77,7 +77,7 @@ export default function AmuelinkPage() {
 
           <div className="grid sm:grid-cols-2 gap-4 mb-8">
             <div className="card-hover p-5">
-              <h3 className="font-bold text-orange mb-3">基本スペック（公式・2026年11月15日確認）</h3>
+              <h3 className="font-bold text-orange mb-3">基本スペック（公式・2026年12月26日確認）</h3>
               <table className="w-full text-sm">
                 <tbody>
                   {[
@@ -102,7 +102,7 @@ export default function AmuelinkPage() {
                   ))}
                 </tbody>
               </table>
-              <p className="text-xs text-g400 mt-2">出典：amue link公式 特徴・仕様ページ（2026年11月15日確認）</p>
+              <p className="text-xs text-g400 mt-2">出典：amue link公式 特徴・仕様ページ（2026年12月26日確認）</p>
             </div>
             <div className="card-hover p-5">
               <h3 className="font-bold text-orange mb-3">料金</h3>
@@ -129,7 +129,15 @@ export default function AmuelinkPage() {
               バッテリーが1〜2カ月持つ位置確認専用機（あんしんウォッチャーやみまもりGPSなど）と比べると短く、週1回以上の充電が前提です。
               「話せること」と「充電の手間の少なさ」のどちらを重視するかで、選び分けることをおすすめします。
             </p>
-            <p className="text-xs text-g500 mt-2">出典：amue link公式（2026年11月15日確認）</p>
+            <p className="text-xs text-g500 mt-2">出典：amue link公式（2026年12月26日確認）</p>
+          </div>
+
+          <div className="card-hover p-5 mb-8">
+            <h3 className="font-bold text-g800 text-sm mb-2">2026年12月24日からの海外アクセス制限</h3>
+            <p className="text-sm text-g600 leading-relaxed">
+              2026年12月24日以降、日本国外からのアプリへのアクセスが制限されています。海外渡航時（海外の通信網・Wi-Fiに接続しているとき）や、海外のサーバーを経由するVPNを利用しているときは、アプリへのログイン、位置情報の確認、ボイスメッセージの送受信ができません。同日付で利用規約に「13. 海外からのアクセスの制限」が追加されています。
+            </p>
+            <p className="text-xs text-g500 mt-2">出典：<a href="https://amuelink.sonynetwork.co.jp/news/20261211.html" target="_blank" rel="noopener noreferrer" className="underline">amue link公式 お知らせ（2026年12月11日掲載）</a>（2026年12月26日確認）</p>
           </div>
 
           {/* Features */}
@@ -149,7 +157,7 @@ export default function AmuelinkPage() {
               </div>
             ))}
           </div>
-          <p className="text-xs text-g400 mb-8">出典：amue link公式 特徴・仕様ページ（2026年11月15日確認）</p>
+          <p className="text-xs text-g400 mb-8">出典：amue link公式 特徴・仕様ページ（2026年12月26日確認）</p>
 
           {/* Pros & Cons */}
           <h2 className="section-title">メリット・デメリット</h2>
@@ -180,7 +188,7 @@ export default function AmuelinkPage() {
           {/* User Reviews */}
           <h2 className="section-title">口コミ・評判（App Storeの評価と当サイト集計）</h2>
           <p className="text-g600 mb-4 text-sm">
-            保護者が使う「amue link」アプリのApp Storeの評価は<strong>1.7（153件の評価）</strong>です（2026年12月4日確認・最新版2.4.7は2026年10月27日公開）。アプリの評価には、端末の位置の精度や通知など、サービス全体への感想が含まれます。
+            保護者が使う「amue link」アプリのApp Storeの評価は<strong>1.7（154件の評価）</strong>です（2026年12月26日確認・最新版2.4.7は2026年10月27日公開）。アプリの評価には、端末の位置の精度や通知など、サービス全体への感想が含まれます。
           </p>
           <div className="card-hover p-5 mb-4">
             <h3 className="font-bold text-g800 text-sm mb-2">App Storeの新しいレビュー50件の内訳（2023年5月〜2026年10月投稿・当サイト集計）</h3>
