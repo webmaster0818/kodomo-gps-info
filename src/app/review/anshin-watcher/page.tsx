@@ -27,6 +27,8 @@ const faqData = [
   { q: '解約した端末を、あとで再び使えますか？', a: '公式FAQによると、解約後はその端末を利用できなくなります。ただし、解約月の翌月末までに同じau IDでau HOME（またはwith HOME）に申し込み、機器登録を行った場合に限り再利用できます。それ以外の場合は、新しい機器の購入が必要です。' },
   { q: 'あんしんウォッチャーの2台目の月額はいくらですか？', a: '2台目の月額は0円です。月額539円は1つのau ID（au HOME契約）単位の料金で、2台目を登録しても月額は増えません（本体代金は別途必要です）。兄弟・姉妹2人で使うと、1台あたり約270円のランニングコストになります。なお、1つのau IDで登録できるのは2台までです。' },
   { q: 'あんしんウォッチャーのデメリット・短所は？', a: '主なデメリットは、(1)トーク・通話機能がない、(2)電池が内蔵式で交換できない（劣化したら買い替え）、(3)見守りアプリはスマートフォン専用で、iPad・タブレットでは利用できない、(4)1つのau IDで登録できるのは2台まで、(5)海外では利用できない、(6)解約した端末は原則再利用できない、の6点です。口コミでは、位置のずれと通知の遅れ・不達の指摘が多く見られます（当サイトがApp Storeのレビュー43件を分類）。お子さまと通話・メッセージをしたい場合は、トーク機能のある他機種もあわせてご検討ください。' },
+  { q: '移動履歴はどれくらい前まで見られますか？', a: 'au公式のお知らせ（2024年2月27日）によると、ソフトウエアアップデートで移動履歴の確認期間が直近1週間から3カ月間に延長されました（au HOMEアプリは2024年2月27日、本体ソフトウエアは2月29日に配信開始）。3カ月より前の履歴を見たい場合は、必要な画面を早めに保存しておく必要があります（2026年12月26日確認）。' },
+  { q: '盗難保険のプレゼントは今も受けられますか？', a: 'au公式のデバイスページによると、あんしんウォッチャー利用者向けの「盗難保険1年間プレゼント」は、2026年9月30日16時で新規受付を終了しています。受付終了までに登録した方は、登録日から1年間が補償の対象です（2026年12月26日確認）。' },
 ];
 
 const faqJsonLd = {
@@ -43,7 +45,7 @@ export default function AnshinWatcherPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "あんしんウォッチャーの寿命と買い替えの目安｜電池交換不可・保証1年・充電できない時の対処", "datePublished": "2026-03-15", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "あんしんウォッチャーの寿命と買い替えの目安｜電池交換不可・保証1年・充電できない時の対処", "datePublished": "2026-03-15", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'あんしんウォッチャー' }]} />
 
       <section className="bg-orange-light py-12">
@@ -51,7 +53,7 @@ export default function AnshinWatcherPage() {
           <div className="flex items-center gap-3 mb-4">
             <span className="tag-pill bg-orange text-white">2台目無料</span>
             <span className="tag-pill bg-blue text-white">au品質</span>
-            <span className="tag-pill bg-green text-white">2026年12月16日 更新</span>
+            <span className="tag-pill bg-green text-white">2026年12月26日 更新</span>
           </div>
           <h1 className="text-3xl md:text-4xl font-extrabold text-g800 mb-4">
             あんしんウォッチャーの寿命と買い替えの目安・レビュー
@@ -281,6 +283,38 @@ export default function AnshinWatcherPage() {
               </div>
             ))}
           </div>
+
+          <h2 className="section-title">公式のアップデート履歴と、使う前に確認したい仕様</h2>
+          <p className="text-g600 mb-4">
+            あんしんウォッチャーは、発売後も本体とアプリのソフトウエアアップデートで機能が追加されています。当サイトではau公式のお知らせで確認できた変更点を時系列で整理しました。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="border-b-2 border-g200 text-left">
+                  <th className="py-2 px-2 text-g700 whitespace-nowrap">配信日</th>
+                  <th className="py-2 px-2 text-g700">主な変更点（公式のお知らせより）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-g100 align-top">
+                  <td className="py-2 px-2 font-semibold text-g700 whitespace-nowrap">2024年2月27日<br />（本体は2月29日）</td>
+                  <td className="py-2 px-2 text-g600">位置情報の精度の向上／電池持ちを最大2カ月に（従来比＋33％）／移動履歴の確認期間を直近1週間から<strong>3カ月間</strong>に延長／ボタン長押しによる通知にかかる時間を<strong>20秒程度</strong>に短縮／本体ボタンの長押しで「あんしんスマートロック」を解錠できる機能を追加</td>
+                </tr>
+                <tr className="border-b border-g100 align-top">
+                  <td className="py-2 px-2 font-semibold text-g700 whitespace-nowrap">2025年3月26日</td>
+                  <td className="py-2 px-2 text-g600">移動履歴の画面に、過去5年間（2019〜2023年）に歩行者の交通事故が発生した場所を表示する機能を追加。実証実験として、利用者の多い世田谷区のエリアに限り、KDDIの「交通安全インサイト」による事故発生リスクの高い場所も表示</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <ul className="space-y-2 text-sm text-g700 mb-3">
+            <li>・<strong>スポット通知の再設定</strong>：2024年2月のアップデートの際、公式は「ピンポイントでのスポット通知設定をしている場合は位置情報の設定追加が必要で、設定しないと通知スポットの出入りの通知が受け取れなくなる」と案内していました。出入りの通知が届かないときは、まずアプリのスポット設定を確認してください。</li>
+            <li>・<strong>使用できる温度</strong>：製品仕様の動作温度は-5℃〜40℃、湿度は20％〜80％（結露しないこと）です。防水・防塵はIP55で、水の噴流には耐えますが、水没に耐える等級ではありません。</li>
+            <li>・<strong>盗難保険の特典は終了</strong>：利用者向けの「盗難保険1年間プレゼント」は、2026年9月30日16時で新規受付を終了しています。申し込みの前に、公式ページで最新の特典をご確認ください。</li>
+            <li>・<strong>専用カバー</strong>：公式のシリコン製専用カバー（カラビナ付き・4色）は本体とは別売りで、au PAY マーケットで販売されています。カバーを付けたまま充電とボタン操作ができます。</li>
+          </ul>
+          <p className="text-xs text-g400 mb-8">出典：<a href="https://www.au.com/information/notice_life/service/20240227-01/" target="_blank" rel="noopener noreferrer" className="text-blue underline">au「あんしんウォッチャー」のソフトウエアアップデートでさらに安心で使いやすく（2024年2月27日）</a>・<a href="https://www.au.com/information/notice_life/service/20250326-01/" target="_blank" rel="noopener noreferrer" className="text-blue underline">au「au HOME あんしんウォッチャー 機能アップデート 交通事故注意エリア表示機能を追加」（2025年3月26日）</a>・<a href="https://www.au.com/life/auhome/device/uha01a/" target="_blank" rel="noopener noreferrer" className="text-blue underline">au公式デバイスページ（製品仕様・特典情報）</a>（いずれも2026年12月26日確認）</p>
 
           <h2 className="section-title">あんしんウォッチャーの口コミ・評判（第三者調査とアプリレビューの集計）</h2>
           <div className="card-hover p-6 mb-8">
