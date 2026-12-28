@@ -6,16 +6,17 @@ import { HamicAffText } from '@/components/AffiliateHamic';
 export const metadata: Metadata = {
   title: 'Hamic（ハミック）の口コミ・評判｜App Store 3.3・Google Play 2.8と2028年春のサービス終了予定【2026年11月】',
   description:
-    'Hamee提供のキッズスマホ「Hamic」の口コミ・評判を、App Store 3.3（243件）・Google Play 2.8（102件）の評価と公式情報で確認しました。2028年春のサービス終了予定、電話番号を使わない通話の仕様、MIELS nicoの購入とシェアプランの料金、解約条件を整理しています。',
+    'Hameeのキッズスマホ「Hamic」は端末の販売とシェアプランの受付を終了し、新規契約はできません（2026年12月29日 公式確認）。App Store 3.3・Google Play 2.8の評価と、2028年春のサービス終了予定、利用中の方の解約条件を整理しています。',
 };
 
 const faqData = [
+  { q: 'Hamicは今から新しく契約できますか？', a: 'できません。Hamic公式サイトには「Hamic MIELSの端末（本体）の販売は終了しました」「シェアプランの新規受付は終了しました」と記載されています。旧機種のHamic POCKET Lも公式ストアでは全色が売り切れです（いずれも2026年12月29日確認）。すでに利用中の方は、2028年春に予定されているサービス終了まで、これまでどおり使えます。' },
   { q: 'HamicはスマートフォンとGPS端末のどちらに近いですか？', a: 'Hamicはキッズスマートフォン型のデバイスです。GPSによる位置確認に加え、専用アプリでのメッセージ・通話やカメラを搭載しており、スマートフォンに近い使い勝手です。アプリの利用やフィルタリングは、保護者がGoogleファミリーリンクで設定します（Hamic公式 料金ページ・2026年11月28日確認）。' },
-  { q: 'Hamicの月額料金はいくらですか？', a: 'Hamic POCKETは月額1,100円（税込）で、データ通信1GB/月と通話・メッセージ・みまもり機能が含まれます。本体は18,700円（税込）です。端末・通信・アプリが一体となったサービスのため、別途SIMを契約する必要はありません（Hamic公式「Hamic POCKETの価格・料金」・2026年11月13日確認）。' },
+  { q: 'Hamicの月額料金はいくらですか？', a: '端末を購入した方は月額1,100円（税込）、シェアプラン（レンタル）を利用中の方は月額2,200円（税込・最低契約期間6ヶ月）です。どちらもデータ通信1GB/月と、通話・メッセージ・みまもり機能が含まれます（Hamic公式「MIELS / MIELS nico の価格・料金」・2026年12月29日確認）。端末の販売とシェアプランの新規受付は終了しています。' },
   { q: 'メッセージ機能はどのように使いますか？', a: '専用アプリ「Hamicアプリ」で、テキスト・スタンプ・写真のやりとりが可能です。LINEに似た操作感のため、お子さまも直感的に使えます。送受信の相手は保護者が管理できます。' },
   { q: 'カメラ機能はありますか？', a: 'はい。カメラを搭載しています。撮影した写真をメッセージで送信したり、保護者のアプリで確認したりできます。' },
   { q: 'GPS見守り機能はありますか？', a: 'はい。リアルタイムの位置確認、移動履歴、エリア通知などのGPS見守り機能を標準で搭載しています。' },
-  { q: 'Hamicのサービスはいつまで使えますか？', a: 'Hamic公式FAQでは、2028年春にサービスを終了する予定とされています。正確な終了日は2026年11月時点で未定で、2027年中に案内され、確定した終了日は90日以上前までに知らされます。終了までは従来どおり使え、いつでも違約金なしで解約できます（Hamic公式FAQ・2026年11月28日確認）。' },
+  { q: 'Hamicのサービスはいつまで使えますか？', a: 'Hamic公式FAQでは、2028年春にサービスを終了する予定とされています。正確な終了日は2026年11月時点で未定で、2027年中に案内され、確定した終了日は90日以上前までに知らされます。終了までは従来どおり使え、いつでも違約金なしで解約できます（Hamic公式FAQ・2026年12月29日確認）。' },
   { q: 'Hamicの口コミ・評判はどうですか？', a: '保護者が使うHamicアプリの評価は、App Storeで3.3（243件）、Google Playで2.8（102件）です（2026年12月9日確認）。アプリの評価のため、端末そのものの評価とは異なる点にご注意ください。' },
   { q: 'Hamicから110番やキッズケータイに電話できますか？', a: 'Hamic公式FAQでは、Hamic端末の通話はデータ通信を使うもので「電話番号を用いた音声通話非対応」とされています。そのため、電話番号あての発信（110番・119番や、キッズケータイなど電話番号で通話する端末を含む）はこの仕様では想定されていないと当サイトでは判断しています。110番について明記した公式の記載は、2026年12月9日時点で当サイトでは確認できていません。緊急時の連絡手段は、契約前にご家庭で決めておくことをおすすめします（Hamic公式FAQ・2026年12月9日確認）。' },
   { q: 'HamicでLINEは使えますか？', a: 'Hamic MIELS nicoの公式ページでは「電話番号認証が必要なアプリはご利用いただけません」とされています。LINEの新規登録は通常、電話番号の認証を使うため、Hamicの回線だけでLINEを始めることは難しいとお考えください。アプリの追加は保護者がGoogleファミリーリンクで許可する仕組みです（Hamic公式 MIELS nico ページ・2026年12月9日確認）。' },
@@ -35,7 +36,7 @@ export default function HamicPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "Hamic レビュー", "datePublished": "2026-03-15", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "Hamic レビュー", "datePublished": "2026-03-15", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'Hamic' }]} />
 
       {/* Hero */}
@@ -56,12 +57,25 @@ export default function HamicPage() {
       {/* Overview */}
       <section className="py-10">
         <div className="mx-auto max-w-4xl px-4">
+          {/* 販売終了（2026-12-29 追加・公式で確認） */}
+          <div className="mb-8 rounded-xl border-2 border-orange p-5 bg-orange-light">
+            <h2 className="font-extrabold text-g800 mb-2">Hamicは新規の購入・契約ができなくなっています（2026年12月29日 公式確認）</h2>
+            <ul className="space-y-2 text-sm text-g700">
+              <li>・<strong>Hamic MIELS nico</strong>：公式サイトに「端末（本体）の販売は終了しました」と記載されています。専用アクセサリーの販売は続いています</li>
+              <li>・<strong>シェアプラン（レンタル）</strong>：新規受付は終了しました。公式ストアの商品名には「再販予定なし」と表示されています</li>
+              <li>・<strong>Hamic POCKET L</strong>：公式ストアでは全色が売り切れです</li>
+              <li>・<strong>利用中の方</strong>：2028年春に予定されているサービス終了まで、これまでどおり使えます</li>
+            </ul>
+            <p className="text-sm text-g700 mt-3">これから見守り端末を選ぶ場合は、通話ができる機種として<Link href="/review/kids-phone4/" className="text-blue underline">キッズフォン4</Link>・<Link href="/review/myfirst-fone/" className="text-blue underline">myFirst Fone</Link>、親子でメッセージをやり取りできる機種として<Link href="/review/bot-talk/" className="text-blue underline">BoTトーク</Link>・<Link href="/review/mimori/" className="text-blue underline">みもりGPSトーク</Link>があります。</p>
+            <p className="text-xs text-g500 mt-3">出典：Hamic公式「Hamic MIELS nico」「MIELS / MIELS nico の価格・料金」「MIELS nico シェアプラン」の各ページ、公式ストアの商品一覧。</p>
+          </div>
+
           <h2 className="section-title">Hamicとは</h2>
           <p className="text-g600 mb-6">
             Hamicは、スマートフォンアクセサリー大手のHameeが提供する、キッズスマートフォン型の見守りデバイスです。
             GPSによる位置確認に加え、LINEのようなメッセージ機能やカメラを搭載しており、
-            「GPS端末では機能が足りないが、スマートフォンを持たせるにはまだ早い」とお考えのご家庭に適しています。
-            保護者が利用範囲を管理できるため、スマートフォンを持たせる前の準備段階として活用できます。
+            「GPS端末では機能が足りないが、スマートフォンを持たせるにはまだ早い」とお考えのご家庭向けに販売されていました。
+            保護者が利用範囲を管理できる点が特長です。
           </p>
 
           <div className="grid sm:grid-cols-2 gap-4 mb-8">
@@ -74,8 +88,8 @@ export default function HamicPage() {
                     ['端末タイプ', 'キッズスマートフォン型'],
                     ['月額料金', '1,100円（税込・データ通信1GB/月込み。追加データは200MB 220円・500MB 440円・1GB 880円。1GBを超えると最大256kbpsに制限）'],
                     ['通話・メッセージ', '専用のHamicアプリで通話・メッセージが可能（追加料金なし）'],
-                    ['後継機種', 'Hamic MIELS／MIELS nico（購入：本体29,700円＋月額1,100円／シェアプラン：初期費用3,300円＋月額2,200円・最低契約期間6ヶ月）'],
-                    ['本体価格', '18,700円（税込・Hamic POCKET L。2026年10月26日時点で公式ストアは全色売り切れ）'],
+                    ['後継機種', 'Hamic MIELS／MIELS nico（販売終了・シェアプランの新規受付も終了。利用中の方の月額は購入1,100円・シェアプラン2,200円）'],
+                    ['本体価格', '18,700円（税込・Hamic POCKET L。2026年12月29日時点で公式ストアは全色売り切れ）'],
                     ['測位方式', 'GPS+Wi-Fi'],
                     ['メッセージ', 'テキスト・スタンプ・写真'],
                     ['カメラ', '搭載'],
@@ -89,7 +103,7 @@ export default function HamicPage() {
                   ))}
                 </tbody>
               </table>
-              <p className="text-xs text-g500 mt-2">出典：Hamic公式「Hamic POCKETの価格・料金」「MIELS / MIELS nico の料金」（料金・追加データ・速度制限・後継機種は2026年11月28日確認）・Hamic POCKET 製品ページ・公式トップ。防水・バッテリー・在庫は2026年10月26日の公式ストアの製品ページによります（11/13は製品ページが混雑で表示できず未再確認）。</p>
+              <p className="text-xs text-g500 mt-2">出典：Hamic公式「Hamic POCKETの価格・料金」「MIELS / MIELS nico の料金」（追加データの料金は2026年11月28日、月額・速度制限・販売状況・在庫は2026年12月29日確認）・Hamic POCKET 製品ページ・公式トップ。防水・バッテリーは2026年10月26日の公式ストアの製品ページによります。</p>
             </div>
             <div className="card-hover p-5">
               <h3 className="font-bold text-blue mb-3">コミュニケーション機能</h3>
@@ -111,8 +125,8 @@ export default function HamicPage() {
           </div>
 
           {/* 現行機種 MIELS nico の仕様（2026-12-09 追加・公式製品ページで確認） */}
-          <h2 className="section-title">現行機種 Hamic MIELS nico の仕様</h2>
-          <p className="text-g600 mb-3 text-sm">公式ストアで現在案内されている端末はHamic MIELS nicoです（上の基本スペックの防水・バッテリーは旧機種Hamic POCKET Lの値です）。</p>
+          <h2 className="section-title">最終機種 Hamic MIELS nico の仕様（販売終了）</h2>
+          <p className="text-g600 mb-3 text-sm">最後に販売されていた端末はHamic MIELS nicoです。すでに販売を終了しているため、利用中の方の参考として掲載しています（上の基本スペックの防水・バッテリーは旧機種Hamic POCKET Lの値です）。</p>
           <div className="overflow-x-auto mb-3">
             <table className="w-full text-sm">
               <tbody>
@@ -127,7 +141,7 @@ export default function HamicPage() {
                   ['防犯ブザー', '録音機能付き。作動時に現在地を記録・送信し、周囲の音を自動で録音して保護者に送信'],
                   ['ビーコン', '内蔵。電池切れや電源オフの状態でも、一定期間は位置情報を送信（公式は「2025年6月自社調べ」で他にない機能と説明）'],
                   ['アプリの管理', 'Googleファミリーリンクでアプリのインストール許可・利用時間の制限・閲覧制限'],
-                  ['料金', '購入：本体29,700円＋月額1,100円／シェアプラン：初期費用3,300円＋月額2,200円（いずれも税込・データ1GB/月）'],
+                  ['料金', '利用中の方の月額：購入した端末 1,100円／シェアプラン 2,200円（いずれも税込・データ1GB/月）。販売時の本体価格は29,700円、シェアプランの初期費用は3,300円'],
                 ].map(([k, v]) => (
                   <tr key={k} className="border-b border-g100">
                     <td className="py-2 font-semibold text-g700 w-1/3">{k}</td>
@@ -137,7 +151,7 @@ export default function HamicPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-g500 mb-8">出典：Hamic公式「Hamic MIELS nico」製品ページ（2026年12月9日確認）。</p>
+          <p className="text-xs text-g500 mb-8">出典：Hamic公式「Hamic MIELS nico」製品ページ（仕様は2026年12月9日、販売状況と月額は2026年12月29日確認）。</p>
 
           {/* 通話・LINE・緊急時（2026-12-09 追加・公式FAQで確認） */}
           <h2 className="section-title">通話・LINE・緊急時の連絡で確認したい仕様</h2>
@@ -155,11 +169,13 @@ export default function HamicPage() {
             <h2 className="section-title">Hamicは2028年春にサービス終了予定です</h2>
             <ul className="space-y-2 text-sm text-g700">
               <li>・Hamic公式FAQでは「2028年春に終了する予定」とされています。正確な終了日は2026年11月時点で未定で、2027年中に案内され、確定した終了日は<strong>終了日の90日以上前まで</strong>に知らされます</li>
-              <li>・終了後は、Hamicアプリ（通話・メッセージ・スタンプ・ブザー通知）やottaのサービスなどが使えなくなります</li>
+              <li>・終了後は、Hamicアプリ（通話・メッセージ・スタンプ・ブザー通知）、ottaのサービス、電池が切れても見守れる機能が使えなくなります。Hamicアプリの過去のやりとりも見られなくなります</li>
+              <li>・終了後も使えるのは、Wi-Fiでのインターネット・アプリ、カメラ、Googleファミリーリンクなどです。ただし、終了後は端末のソフトウェア更新（セキュリティ更新を含む）は行われません</li>
+              <li>・端末が故障した場合は、サービス終了まで、購入日から1年の保証期間内であれば交換・修理の対象です</li>
               <li>・Hamic MIELSは終了後も「Android端末」として使えます。公式は、IIJmioのドコモ網のデータ通信専用eSIMで動作することを確認したとしています（Hamicの回線は他社への引き継ぎ〔MNP〕に対応していません）</li>
               <li>・終了までは従来どおり使え、<strong>いつでも違約金なしで解約</strong>できます。解約は申し込んだ月の末日まで使え、月額料金は日割りになりません。購入した端末は返送不要です</li>
             </ul>
-            <p className="text-xs text-g500 mt-3">出典：Hamic公式「FAQ」（2026年11月28日確認）。これから契約する場合は、終了予定までの利用期間を前提に、購入（本体29,700円）とシェアプラン（最低6ヶ月）のどちらが合うかをご検討ください。</p>
+            <p className="text-xs text-g500 mt-3">出典：Hamic公式「FAQ」・「サービス終了後も、Hamic MIELSをお使いいただくために」（2026年12月29日確認）。公式は「乗り換えを急ぐ必要はありません」と案内しており、具体的な日程は2027年中に知らされます。</p>
           </div>
 
           <h2 className="section-title">Hamicの口コミ・評判（アプリストアの評価）</h2>
@@ -211,8 +227,8 @@ export default function HamicPage() {
             <div className="bg-orange-light rounded-xl p-6">
               <h3 className="font-bold text-orange-dark mb-3">デメリット</h3>
               <ul className="space-y-2 text-sm text-g700">
+                <li>・端末の販売とシェアプランの受付が終了しており、新規の契約ができない点（2026年12月29日 公式確認）</li>
                 <li>・月額1,100円とGPS端末より高い料金</li>
-                <li>・本体価格18,700円（Hamic POCKET L）の初期費用が必要。公式ストアでは2026年10月26日時点で全色売り切れ</li>
                 <li>・バッテリーの持ちは約1.5日が目安と短め（公式の目安）</li>
                 <li>・学校への持ち込みの可否は学校ごとの規則によるため、事前の確認が必要な点</li>
                 <li>・2028年春（予定）にサービスが終了する点（公式FAQ）</li>
@@ -236,7 +252,7 @@ export default function HamicPage() {
           {/* CTA */}
           <div className="mt-10 text-center bg-blue-light rounded-2xl p-8">
             <h2 className="text-xl font-extrabold text-g800 mb-3">Hamicが気になる方へ</h2>
-            <p className="text-g600 mb-6 text-sm">キッズスマートフォン型で、見守りとコミュニケーションの両方に対応しています。スマートフォンを持たせる前の選択肢としてご検討ください。</p>
+            <p className="text-g600 mb-6 text-sm">端末の販売とシェアプランの受付は終了しています（2026年12月29日 公式確認）。これから端末を選ぶ場合は、ほかの機種をご検討ください。</p>
             <div className="mb-6"><HamicAffText /></div>
             <div className="flex flex-wrap justify-center gap-4">
               <Link href="/" className="btn-primary">他の機種と比較する</Link>

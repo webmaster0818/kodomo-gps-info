@@ -46,7 +46,7 @@ export default function PricePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供GPSの月額料金比較一覧", "datePublished": "2026-03-15", "dateModified": "2026-05-27", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供GPSの月額料金比較一覧", "datePublished": "2026-03-15", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: '比較', href: '/compare/' }, { name: '月額料金比較' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -89,7 +89,7 @@ export default function PricePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-g500 mb-8">※ 価格は税込です。はろここトーク・ハミック（Hamic POCKET L）・SayuU 2 は2026年10月26日に各社の公式サイトで確認しました。</p>
+          <p className="text-xs text-g500 mb-8">※ 価格は税込です。はろここトーク・ハミック（Hamic POCKET L）・SayuU 2 は2026年10月26日に各社の公式サイトで確認しました。ハミックは後継のHamic MIELS nicoも販売を終了しており、新規の購入はできません（2026年12月29日 公式確認）。</p>
           <div className="card-hover p-5 mb-8">
             <h3 className="font-bold text-g800 mb-2">参考：上記10機種の表に含めていない機種（2026年12月2日 公式確認）</h3>
             <div className="overflow-x-auto">

@@ -31,7 +31,7 @@ export default function SmartphoneVsGpsPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供にスマホとGPS、どっちがいい？【年齢別おすすめ】", "datePublished": "2026-03-15", "dateModified": "2026-05-27", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供にスマホとGPS、どっちがいい？【年齢別おすすめ】", "datePublished": "2026-03-15", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'お役立ち', href: '/knowledge/' }, { name: 'スマートフォンとGPSの比較' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -162,7 +162,7 @@ export default function SmartphoneVsGpsPage() {
                   { name: 'キッズケータイ KY-41C', carrier: 'ドコモ', price: '660円〜', gps: 'あり（イマドコサーチ）' },
                   { name: 'mamorino6', carrier: 'au', price: '660円〜', gps: 'あり（安心ナビ）' },
                   { name: 'キッズフォン3', carrier: 'ソフトバンク', price: '748円', gps: 'あり（位置ナビ）' },
-                  { name: 'Hamic POCKET L', carrier: 'SIMフリー', price: '1,100円〜', gps: 'あり（専用アプリ）' },
+                  { name: 'Hamic POCKET L（公式ストア売り切れ）', carrier: 'SIMフリー', price: '1,100円〜', gps: 'あり（専用アプリ）' },
                 ].map((row) => (
                   <tr key={row.name} className="border-b border-gray-200">
                     <td className="p-3 font-bold text-g700">{row.name}</td>

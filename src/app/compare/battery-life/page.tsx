@@ -16,7 +16,7 @@ const batteryData = [
   { name: 'BoTトーク(旧GPS BoTは完売)', slug: '/review/bot-talk/', battery: '最長1ヶ月以上', type: '位置情報（トーク版あり）', note: '公式の公表値は、GPSプランが電池優先モードで最長1ヶ月以上・頻度優先モードで最長3週間以上、GPS＆トークプランが最長2週以上・最長1週間以上です。条件により1〜2日で充電が必要になる場合があると公式FAQに記載されています（2026年10月19日 公式確認）。' },
   { name: 'ソラノメ（販売終了）', slug: '/review/soranome/', battery: '最大約1週間', type: '位置情報専用', note: '2026年4月1日付の公式告知で現行端末の販売が終了しています（2026年10月17日 公式確認）。' },
   { name: 'coneco（新規販売終了）', slug: '/review/coneco/', battery: '約4日程度', type: '位置情報（メッセージ機能あり）', note: '公式の公表値は、1日4時間の移動と4回のメッセージを想定して約4日程度です。2026年5月25日の告知により在庫限りで販売を終了しています（2026年11月21日 公式確認）。' },
-  { name: 'Hamic POCKET L', slug: '/review/hamic/', battery: '約1.5日が目安', type: 'キッズスマートフォン型', note: '公式の目安は約1.5日（2,000mAh）で、ほぼ毎日の充電が必要です。公式ストアでは2026年10月19日時点で全色が売り切れです。' },
+  { name: 'Hamic POCKET L', slug: '/review/hamic/', battery: '約1.5日が目安', type: 'キッズスマートフォン型', note: '公式の目安は約1.5日（2,000mAh）で、ほぼ毎日の充電が必要です。公式ストアでは全色が売り切れで、新規の購入はできません（2026年12月29日確認）。' },
   { name: 'myFirst Fone', slug: '/review/myfirst-fone/', battery: '待機最大24時間（M1）', type: '通話/スマートウォッチ型', note: '通話・ビデオ通話に対応しているため、消費が大きい機種です。毎日の充電が必要です。' },
 ];
 
@@ -37,7 +37,7 @@ export default function BatteryLifeComparePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: '電池持ちが良い子供GPS比較', datePublished: '2026-06-26', dateModified: '2026-10-19', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: '電池持ちが良い子供GPS比較', datePublished: '2026-06-26', dateModified: '2026-12-29', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: '比較', href: '/compare/' }, { name: '電池持ち比較' }]} />
 
       <section className="bg-[#F4F7FA] py-12">

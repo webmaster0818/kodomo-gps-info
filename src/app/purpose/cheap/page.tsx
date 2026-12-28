@@ -32,7 +32,7 @@ export default function CheapPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供GPS 安い順ランキング", "datePublished": "2026-03-15", "dateModified": "2026-05-27", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供GPS 安い順ランキング", "datePublished": "2026-03-15", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: '目的別', href: '/purpose/' }, { name: '安い・コスパ重視' }]} />
 
       {/* Hero */}
@@ -74,7 +74,7 @@ export default function CheapPage() {
                   ['6', 'みもりGPSトーク', '748円', '4,480円（期間限定）', '13,456円', '/review/mimori/'],
                   ['7', 'BoTトーク（トーク付）', '748円', '5,280円', '14,256円', '/review/bot-talk/'],
                   ['8', 'myFirst Fone', '980円', '14,800円〜（M1）', '26,560円〜', '/review/myfirst-fone/'],
-                  ['9', 'Hamic POCKET L', '1,100円', '18,700円', '31,900円', '/review/hamic/'],
+                  ['9', 'Hamic POCKET L（公式ストア売り切れ）', '1,100円', '18,700円', '31,900円', '/review/hamic/'],
                   ['10', 'SayuU 2', '1,210円', '19,800円', '34,320円', '/review/sayuu/'],
                 ].map(([rank, name, monthly, device, annual, href]) => (
                   <tr key={rank + name} className="border-b border-g100">
@@ -88,7 +88,7 @@ export default function CheapPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-g500 mb-8">※年間総コスト＝本体価格＋月額料金×12カ月（税込・初年度）です。myFirst FoneはM1（14,800円）と専用SIMの月額980円で計算しています（2026年11月11日 公式確認。M1は初回30日間無料のため、実際はこれより安くなります）。</p>
+          <p className="text-xs text-g500 mb-8">※年間総コスト＝本体価格＋月額料金×12カ月（税込・初年度）です。myFirst FoneはM1（14,800円）と専用SIMの月額980円で計算しています（2026年11月11日 公式確認。M1は初回30日間無料のため、実際はこれより安くなります）。Hamicは端末の販売を終了しており、新規の購入はできません（2026年12月29日 公式確認）。</p>
 
           {/* 2台目割引 */}
           <h2 className="section-title">2台目割引・兄弟利用に適した機種</h2>

@@ -46,7 +46,7 @@ const sizeData = [
   { name: 'みもりGPSトーク（MR-03B）', size: '52×52×22', weight: '約62g', w: 62, type: 'ポケット型', battery: '最大2ヶ月（エコモード）', water: 'IPX5', src: 'https://machicomi.jp/mimori/spec.html', status: '' },
   { name: 'coneco', size: '43×106×16', weight: '約64g', w: 64, type: 'ポケット型（縦長）', battery: '約4日程度', water: 'IPX3相当', src: 'https://www.carmate.jp/coneco/', status: '新規販売終了' },
   { name: 'みてねみまもりGPS トークPlus（MB06）', size: '50×98.2×20', weight: '約89g', w: 89, type: '画面付き', battery: '最大約3週間（ボイスメッセージ付きプラン）', water: 'IP54', src: 'https://mitene.us/gps/spec', status: '' },
-  { name: 'Hamic POCKET L', size: '約57.6×106.5×24.2（専用ケース込み）', weight: '約151.8g（ケース・電池込み）', w: 151.8, type: 'スマートフォン型', battery: '約1.5日が目安', water: 'IP64（ケース装着時）', src: 'https://hamic.ai/collections/hamic-pocket/products/hamic-pocket-l-%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88', status: '公式ストアは全色売り切れ（10/19時点）' },
+  { name: 'Hamic POCKET L', size: '約57.6×106.5×24.2（専用ケース込み）', weight: '約151.8g（ケース・電池込み）', w: 151.8, type: 'スマートフォン型', battery: '約1.5日が目安', water: 'IP64（ケース装着時）', src: 'https://hamic.ai/collections/hamic-pocket/products/hamic-pocket-l-%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88', status: '公式ストアは全色売り切れ（12/29時点）' },
 ];
 
 const coin500 = 7.1; // 500円硬貨（2021年発行）の質量 7.1g・直径26.5mm（造幣局）
@@ -62,7 +62,7 @@ export default function SizeWeightPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供用GPSの大きさ・重さ比較｜10機種の公式サイズ一覧", "datePublished": "2026-03-15", "dateModified": "2026-12-02", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供用GPSの大きさ・重さ比較｜10機種の公式サイズ一覧", "datePublished": "2026-03-15", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: '比較', href: '/compare/' }, { name: 'サイズ・重さ比較' }]} />
 
       <section className="bg-[#F4F7FA] py-12">

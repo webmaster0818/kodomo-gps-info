@@ -99,8 +99,8 @@ const rankingData = [
     battery: '約1.5日が目安', waterproof: 'IP64', weight: '約151.8g（ケース・電池込み）', carrier: 'ドコモ LTE',
     notifications: 'エリア通知/SOS/バッテリー低下',
     merit: 'メッセージ・通話に対応しています。スマートフォンを持つ前の段階として使うことができ、子供向けの画面設計です。',
-    demerit: '本体18,700円・月額1,100円と費用が高めです。2026年10月26日時点で公式ストアは全色売り切れです。バッテリー持ちは約1.5日が目安で、重さもあります。',
-    recommend: 'スマートフォンを持つ前の段階として持たせたい方',
+    demerit: '新規の購入ができません。公式ストアは全色売り切れで、後継のHamic MIELS nicoも販売を終了し、サービスは2028年春に終了する予定です（2026年12月29日 公式確認）。バッテリー持ちは約1.5日が目安で、重さもあります。',
+    recommend: 'すでに端末をお持ちの方（これから購入する方は、ほかの機種をご検討ください）',
     review: '/review/hamic/',
   },
   {
@@ -177,7 +177,6 @@ const purposeRecommendations = [
     picks: [
       { name: 'myFirst Fone R2', reason: '腕時計型で、通話・ビデオ通話が可能です。' },
       { name: 'キッズフォン4', reason: '電話・メールに対応し、防犯ブザーの作動時に写真と位置を保護者に送ります。' },
-      { name: 'Hamic POCKET', reason: 'スマートフォンを持つ前の段階として使える機種です。メッセージと通話に対応しています。' },
     ],
   },
 ];
@@ -186,7 +185,7 @@ export default function Ranking2026Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供用GPSおすすめランキング10選｜3年総額・電池・通話で全機種比較【2026年12月】", "datePublished": "2026-03-15", "dateModified": "2026-12-19", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供用GPSおすすめランキング10選｜3年総額・電池・通話で全機種比較【2026年12月】", "datePublished": "2026-03-15", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: '比較', href: '/compare/' }, { name: '2026年おすすめランキング' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -272,7 +271,7 @@ export default function Ranking2026Page() {
           </div>
 
           <h2 className="section-title">全機種比較表</h2>
-          <p className="text-sm text-g500 mb-3">※ 価格は（税込）です。3年総額は「本体価格＋36か月分の月額」で計算し、料金プランで定められた月額の無料期間（あんしんウォッチャー 最大12カ月、あんしんウォッチャー LE・はろここトーク 初月）は差し引いています（2026年12月19日 公式確認）。送料・期間限定のキャンペーン・端末の買い替えは含みません（キッズフォン4は保護者側の位置ナビ220円を含めています）。はろここトーク・Hamic POCKET L・あんしんウォッチャー LE は2026年10月26日、そのほかの機種は各レビューに記載した確認日の公式情報です。横にスクロールすると、すべての項目をご確認いただけます。</p>
+          <p className="text-sm text-g500 mb-3">※ 価格は（税込）です。3年総額は「本体価格＋36か月分の月額」で計算し、料金プランで定められた月額の無料期間（あんしんウォッチャー 最大12カ月、あんしんウォッチャー LE・はろここトーク 初月）は差し引いています（2026年12月19日 公式確認）。送料・期間限定のキャンペーン・端末の買い替えは含みません（キッズフォン4は保護者側の位置ナビ220円を含めています）。はろここトーク・Hamic POCKET L・あんしんウォッチャー LE は2026年10月26日（Hamic POCKET L は公式ストア売り切れ・新規購入不可／2026年12月29日確認）、そのほかの機種は各レビューに記載した確認日の公式情報です。横にスクロールすると、すべての項目をご確認いただけます。</p>
           <div className="overflow-x-auto mb-8">
             <table className="w-full text-xs border-collapse whitespace-nowrap">
               <thead>
@@ -333,7 +332,7 @@ export default function Ranking2026Page() {
             <p className="text-g600 mb-4">以下の質問に順にお答えいただくと、お子さまに合ったGPS端末の候補を確認できます。</p>
             <div className="space-y-4">
               {[
-                { q: '通話機能は必要ですか？', yes: 'myFirst Fone R2 / キッズフォン4 / Hamic POCKET をおすすめします', no: '次の質問へ' },
+                { q: '通話機能は必要ですか？', yes: 'myFirst Fone R2 / キッズフォン4 をおすすめします', no: '次の質問へ' },
                 { q: '音声メッセージ（トーク）機能は必要ですか？', yes: 'BoTトーク をおすすめします', no: '次の質問へ' },
                 { q: 'きょうだい2人で使いますか？', yes: 'あんしんウォッチャー（2台目の月額0円）をおすすめします', no: '次の質問へ' },
                                 { q: '費用を最も重視しますか？', yes: 'みてねみまもりGPS をおすすめします（3年総額24,288円）', no: 'まもサーチ（最軽量）をおすすめします' },

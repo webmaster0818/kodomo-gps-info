@@ -6,6 +6,9 @@ import { MimamorumeAffText } from '@/components/AffiliateMimamorume';
 // 2026年12月24日に株式会社ミマモルメの公式サイト（https://www.hanshin-anshin.jp/ の gps2・gps_hikaku・gps・gps/payments・mimamorume・company）、
 // 公式オンラインストアのGPS2ページ（https://mimamorume-store.jp/pages/gps-lp）、公式FAQ（helpfeel）を開いて確認した内容のみを掲載
 const CHECKED = '2026年12月24日';
+// 解約・新入学特典・充電・保証・行動履歴：2026年12月29日に公式FAQ（helpfeel）・GPS会員規約（2026年11月20日施行）・スペックページを開いて確認
+const FAQ_CHECKED = '2026年12月29日';
+const FAQ_URL = 'https://helpfeel.com/mimamorume-faq/';
 const OFFICIAL = 'https://www.hanshin-anshin.jp/gps2/';
 const STORE = 'https://mimamorume-store.jp/pages/gps-lp';
 // 口コミ節：2026年12月14日に App Store の公開データ（iTunes Search API・カスタマーレビューRSS）を取得して当サイトで集計
@@ -25,6 +28,8 @@ const faqData = [
   { q: 'リアルタイムで位置を追えますか？', a: '公式サイトには「位置情報の変化をカーナビゲーションのようにリアルタイムで自動的に捉え、地図上に表示することはできません」と記載されています。位置の検知間隔は3段階（頻度優先 約2〜3分／おすすめ 約3〜5分／バランス 約10〜15分）から選びます。' },
   { q: '登下校ミマモルメとは何が違いますか？', a: '登下校ミマモルメは、ランドセルに入れたICタグが校門のセンサーを通過したときに通知するサービスで、お子さまの学校が導入校である必要があります。ミマモルメGPS2は学校に関係なく申し込めるGPS端末で、学校外の現在地や移動履歴を確認できます。公式サイトでは2つの併用を案内しています。' },
   { q: '最低利用期間や解約金はありますか？', a: '公式オンラインストアのよくある質問では、契約期間の縛りや解約時の違約金はないと案内されています。一括お支払いコースの場合は、残りの利用料金から返金手数料1,100円（税込）を差し引いて返金されます（2026年12月24日 公式確認）。' },
+  { q: 'ミマモルメGPS2を解約するにはどうすればよいですか？', a: '保護者のマイページから手続きします。公式FAQでは、最短の解約日は手続きをした月の翌月末とされています。例外は3月で、3月25日までに手続きをすれば3月末で解約できます。端末を返却しただけでは解約になりません。卒業しても自動では解約されないため、続けない場合は手続きが必要です（2026年12月29日 公式確認）。' },
+  { q: '新入生はミマモルメGPS2を割引で申し込めますか？', a: '2027年4月に入学する新入生には、初期登録料の値引きがあります。通常6,380円のところ、2027年4月1日時点で登下校メールサービスを利用していれば880円、利用していなければ4,180円です（税込）。対象は2026年9月1日〜2027年5月21日に新規で申し込んだ場合で、特典の内容は学校ごとに異なると案内されています（2026年12月29日 公式確認）。' },
   { q: 'ミマモルメGPSの口コミ・評判はどうですか？', a: 'App Store のアプリ「ミマモルメ」は評価4.3（26,841件）です。ただし、このアプリは登下校ミマモルメ（ICタグ）と共通のため、GPSの評価だけを表す数字ではありません。公開されている最新のレビュー413件のうち、GPS・位置情報に触れた64件を当サイトで分類したところ、位置のずれ・精度に触れたものが28件、更新や表示が遅い・止まるが19件、アプリの起動・動作が重いが10件で、★1〜2が49件でした。安心・便利といった好意的な内容は10件です（2026年12月14日取得）。端末の機種はレビューから判別できません。' },
   { q: 'どのスマートフォンで使えますか？', a: '公式オンラインストアのよくある質問では、アプリ「ミマモルメ」の対応OSはiOS 11以上・Android 8.0以上で、通信キャリアは問わないと案内されています。契約者が許可した家族であれば、何名でもアプリにGPS端末を登録できます。' },
 ];
@@ -43,7 +48,7 @@ export default function MimamorumeGpsPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ミマモルメGPS2のレビュー", "datePublished": "2026-12-02", "dateModified": "2026-12-24", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "ミマモルメGPS2のレビュー", "datePublished": "2026-12-02", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'ミマモルメGPS2' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -66,6 +71,7 @@ export default function MimamorumeGpsPage() {
             <h2 className="font-extrabold text-g800 mb-2">登下校ミマモルメの導入校に通うご家庭は月額528円で使える、電池持ちを重視したGPS端末です（{CHECKED} 公式確認）</h2>
             <ul className="space-y-1.5 text-sm text-g700">
               <li>・<strong>料金</strong>：初期登録料<strong>6,380円</strong>（本体代含む）＋月額<strong>638円</strong>。登下校ミマモルメ・まちなかミマモルメの契約者は<strong>月額528円</strong>です。</li>
+              <li>・<strong>新入生の値引き</strong>：2027年4月に入学するお子さまは、2027年5月21日までの申込で初期登録料が<strong>880円または4,180円</strong>になります（<a href="#campaign" className="text-blue underline">条件</a>・{FAQ_CHECKED} 公式確認）。</li>
               <li>・<strong>電池</strong>：1回の充電で<strong>1か月以上</strong>（おすすめモード・1日の総移動時間約3時間の場合）。約50g・50×50×16.5mmです。</li>
               <li>・<strong>機能</strong>：現在地・移動履歴・通知場所への到着通知・電池残量通知。お子さまが端末のボタンを長押しすると保護者のアプリに通知が届きます。<strong>通話・メッセージ機能は公式の機能一覧に記載がありません</strong>。</li>
               <li>・<strong>注意点</strong>：位置をカーナビのようにリアルタイムで追う表示はできないと公式に記載されています。ACアダプターは付属しません。</li>
@@ -172,15 +178,67 @@ export default function MimamorumeGpsPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-g500 mb-4">※ 税込。1年目＝初期登録料＋月額×12か月、2年総額＝初期登録料＋月額×24か月で当サイトが計算しました（<Link href="/compare/price/" className="text-blue underline">料金比較</Link>と同じ計算式）。登下校ミマモルメ等の利用料は含みません。支払い方法はクレジットカードまたは口座振替です。登下校ミマモルメ等を利用中の場合、支払い方法と月払い・年払いのコースはそちらに統一されます。公式オンラインストアでは、本体の送料は無料・注文後5営業日程度で発送と表示されています（{CHECKED} 公式確認）。</p>
+          <p className="text-xs text-g500 mb-4">※ 税込。1年目＝初期登録料＋月額×12か月、2年総額＝初期登録料＋月額×24か月で当サイトが計算しました（<Link href="/compare/price/" className="text-blue underline">料金比較</Link>と同じ計算式）。登下校ミマモルメ等の利用料は含みません。支払い方法はクレジットカードまたは口座振替です。登下校ミマモルメ等を利用中の場合、支払い方法と月払い・年払いのコースはそちらに統一されます。公式オンラインストアでは、本体の送料は無料・注文後5営業日程度で発送と表示されています（{CHECKED} 公式確認）。公式サイトから申し込む場合の発送の目安は、公式FAQで約2〜3週間とされています（{FAQ_CHECKED}確認）。</p>
           <p className="text-g600 mb-4 text-sm">
             登下校ミマモルメの導入校に通い、すでに登下校メールを契約しているご家庭では、月額が110円安くなり、2年間で2,640円の差になります。
             登下校ミマモルメ（保護者が直接契約する場合）の料金は、初期登録料2,620円と、一括払いの場合は年5,280円（440円×12か月）、毎月払いの場合は月515円です（{CHECKED} 公式確認）。
           </p>
+          <h3 className="font-bold text-g800 mb-2" id="campaign">2027年度の新入生・進学する方の初期登録料の値引き</h3>
+          <p className="text-g600 mb-3 text-sm">
+            2027年4月に入学する新入生が、2026年9月1日〜2027年5月21日にGPS2を新規で申し込むと、初期登録料が値引きされます。金額は、2027年4月1日時点で登下校メールサービスを利用しているかどうかで変わります。
+          </p>
+          <div className="overflow-x-auto mb-3">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-blue-light">
+                  <th className="py-3 px-3 text-left font-bold text-g800">登下校メールの利用</th>
+                  <th className="py-3 px-3 text-right font-bold text-g800">初期登録料</th>
+                  <th className="py-3 px-3 text-right font-bold text-g800">月額</th>
+                  <th className="py-3 px-3 text-right font-bold text-g800">2年総額</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-g100">
+                  <td className="py-3 px-3 font-semibold text-g700">あり</td>
+                  <td className="py-3 px-3 text-right text-g600">880円（5,500円引き）</td>
+                  <td className="py-3 px-3 text-right text-g600">528円</td>
+                  <td className="py-3 px-3 text-right text-g600">13,552円</td>
+                </tr>
+                <tr className="border-b border-g100">
+                  <td className="py-3 px-3 font-semibold text-g700">なし</td>
+                  <td className="py-3 px-3 text-right text-g600">4,180円（2,200円引き）</td>
+                  <td className="py-3 px-3 text-right text-g600">638円</td>
+                  <td className="py-3 px-3 text-right text-g600">19,492円</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-g500 mb-6">※ 税込。2年総額は上の表と同じ計算式で当サイトが計算しました（登下校メールの利用料は含みません）。申込の時期によっては先に高いほうの金額で請求され、差額は後日返金されます（公式の返金予定は2027年6月末）。小学6年生・中学3年生で進学手続きをする方にも同額の値引きがあり、進学手続きの期限は2027年3月25日です。特典の内容は学校ごとに異なるため、学校から配布される案内資料もご確認ください。出典：<a href={FAQ_URL} target="_blank" rel="noopener noreferrer nofollow" className="text-blue underline">ミマモルメ公式FAQ</a>「【2027年度】新入学・進学キャンペーンについて」（{FAQ_CHECKED}確認）。</p>
           {/* ASP: A8 s00000027044001 承認後に設置 */}
           <div className="text-center mb-8">
             <a href={OFFICIAL} target="_blank" rel="noopener noreferrer nofollow" className="btn-accent">公式サイトで申込方法を確認する</a>
           </div>
+
+          <h2 className="section-title" id="cancel">解約の方法と締め日</h2>
+          <ul className="space-y-2 text-sm text-g700 mb-3">
+            <li>・<strong>手続きの場所</strong>：保護者のマイページです。端末を返却しただけでは解約になりません</li>
+            <li>・<strong>解約日</strong>：最短で、手続きをした月の<strong>翌月末</strong>です。当月末での解約はできません</li>
+            <li>・<strong>3月の例外</strong>：<strong>3月25日まで</strong>に手続きをすれば、3月末で解約できます。3月25日を過ぎると最短で4月末になり、次年度の利用料がかかります</li>
+            <li>・<strong>更新</strong>：契約の有効期間は3月31日までで、申し出がなければ1年ごとに自動で更新されます。卒業しても自動では解約されません</li>
+            <li>・<strong>返金</strong>：一括払いの場合は、残りの利用料から端末1台につき1,100円（税込）を差し引いて返金されます</li>
+            <li>・<strong>登下校メールだけを解約した場合</strong>：GPSの契約は続き、月額は528円から638円に変わります</li>
+          </ul>
+          <p className="text-xs text-g500 mb-8">出典：<a href={FAQ_URL} target="_blank" rel="noopener noreferrer nofollow" className="text-blue underline">ミマモルメ公式FAQ</a>「有料サービスの解約」「卒業・進学時のGPSサービスについて」、<a href="https://www.hanshin-anshin.jp/agreement/" target="_blank" rel="noopener noreferrer nofollow" className="text-blue underline">GPS利用規約</a>（2026年11月20日施行）（{FAQ_CHECKED}確認）。</p>
+
+          <h2 className="section-title" id="battery">電池・充電と故障時の扱い</h2>
+          <ul className="space-y-2 text-sm text-g700 mb-3">
+            <li>・<strong>残量の通知</strong>：アプリで「バッテリー低下通知」をオンにすると、残量25%と15%の2段階で通知が届きます。設定はアプリごとのため、家族それぞれのスマートフォンで必要です</li>
+            <li>・<strong>充電器</strong>：推奨は出力5V/2AのACアダプターと、Type-AからType-Cへのケーブルです。USB Power Delivery（急速充電）には対応していません。パソコンやたこ足配線からの充電では、満充電にならない場合があるとされています</li>
+            <li>・<strong>買い替えの目安</strong>：電池の劣化を考慮し、2〜3年に一度の買い替えが勧められています。電池の劣化による交換は保証の対象外で、再購入が必要です</li>
+            <li>・<strong>保証</strong>：購入から1年以内の自然故障は無償で交換されます。落下・水没・紛失・破損は対象外です。雨で多少濡れる程度は問題ないものの、水没させると故障すると案内されています</li>
+            <li>・<strong>移動履歴</strong>：当日を含む直近8日分が残ります</li>
+          </ul>
+          <p className="text-xs text-g500 mb-8">出典：<a href={FAQ_URL} target="_blank" rel="noopener noreferrer nofollow" className="text-blue underline">ミマモルメ公式FAQ</a>「ミマモルメGPSの電池残量の確認方法」「ミマモルメGPS２故障切り分け」「ミマモルメGPSの買い替えの目安」「GPS端末の紛失・水没・破損」、公式サイト「スペック・GPS機能」（{FAQ_CHECKED}確認）。</p>
 
           <h2 className="section-title">GPS2と登下校ミマモルメ（ICタグ）の違い</h2>
           <div className="overflow-x-auto mb-4">
@@ -202,7 +260,7 @@ export default function MimamorumeGpsPage() {
                   ['料金', '初期6,380円＋月額638円（528円）', '初期2,620円＋年5,280円または月515円'],
                 ].map(([k, a, b]) => (
                   <tr key={k} className="border-b border-g100 align-top">
-                    <td className="py-3 px-3 font-semibold text-g700">{k}</td>
+                    <td className="py-3 px-3 font-semibold text-g700 whitespace-nowrap">{k}</td>
                     <td className="py-3 px-3 text-g600">{a}</td>
                     <td className="py-3 px-3 text-g600">{b}</td>
                   </tr>

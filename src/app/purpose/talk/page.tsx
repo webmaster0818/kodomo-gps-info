@@ -33,7 +33,7 @@ export default function TalkPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供GPS トーク機能付き比較", "datePublished": "2026-03-15", "dateModified": "2026-05-27", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "子供GPS トーク機能付き比較", "datePublished": "2026-03-15", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: '目的別', href: '/purpose/' }, { name: 'トーク機能付き' }]} />
 
       {/* Hero */}
@@ -68,7 +68,7 @@ export default function TalkPage() {
             <div className="card-hover p-5">
               <h3 className="font-bold text-orange mb-2">テキストメッセージ</h3>
               <p className="text-sm text-g600 mb-3">定型文やスタンプを送信します。文字が読めないお子さまでも、スタンプで返信できます。</p>
-              <p className="text-xs text-g500">対応機種: みてねGPS、Hamic</p>
+              <p className="text-xs text-g500">対応機種: みてねGPS、Hamic（新規契約は終了）</p>
             </div>
             <div className="card-hover p-5">
               <h3 className="font-bold text-green-dark mb-2">音声通話</h3>
@@ -99,7 +99,7 @@ export default function TalkPage() {
                   ['はろここトーク', '○', '×', '×', '×', '748円', '/review/halococo/'],
                   ['みもりGPSトーク', '○', '△（文字を音声に変換して送信）', '×', '×', '748円', '/review/mimori/'],
                   ['myFirst Fone', '○', '○', '○', '○', '約980円〜', '/review/myfirst-fone/'],
-                  ['Hamic', '×', '○（チャット形式）', '○（Hamicアプリ）', '×', '1,100円', '/review/hamic/'],
+                  ['Hamic（新規契約は終了）', '×', '○（チャット形式）', '○（Hamicアプリ）', '×', '1,100円', '/review/hamic/'],
                   ['キッズケータイ', '×', '○（SMS）', '○', '×', '660円〜', '/review/kids-phone/'],
                 ].map(([name, voice, text, call, video, price, href]) => (
                   <tr key={name} className="border-b border-g100">
@@ -122,7 +122,7 @@ export default function TalkPage() {
               { rank: 1, name: 'BoTトーク', reason: '月額748円で親子の声のメッセージ（トーク）を無制限に送受信できます。保護者のテキストは音声AIが代読し、お子さまの声は文字起こしされます。見守りAIによる到着・出発の通知も備えています（BoT公式・2026年10月28日確認）。', href: '/review/bot-talk/' },
               { rank: 2, name: 'みてねみまもりGPS トークPlus', reason: '公式サイトで「利用者数No.1」と表記している機種にトーク機能を追加したプランです。月額748円で、使い慣れた「みてね」アプリで操作できる点が特長です。', href: '/review/mitene/' },
               { rank: 3, name: 'myFirst Fone', reason: '唯一、音声通話とビデオ通話の両方に対応しています。リアルタイムの会話を重視する場合に最適です。SOS機能も搭載しています。', href: '/review/myfirst-fone/' },
-              { rank: 4, name: 'Hamic', reason: 'LINEに似たメッセージ機能で、スタンプや写真をやり取りできます。スマートフォンを持つ前の練習にも適しています。', href: '/review/hamic/' },
+              { rank: 4, name: 'Hamic', reason: '端末の販売とシェアプランの新規受付が終了しており、これから契約することはできません（2026年12月29日 公式確認）。LINEに似たメッセージ機能でスタンプや写真をやり取りでき、利用中の方は2028年春のサービス終了予定まで使えます。', href: '/review/hamic/' },
               { rank: 5, name: 'SayuU', reason: 'トヨタの交通安全サポートを備えています。音声メッセージに加え、独自の安全機能が充実しています。', href: '/review/sayuu/' },
             ].map((item) => (
               <div key={item.rank} className="flex gap-4 items-start card-hover p-4">
