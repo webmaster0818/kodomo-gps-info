@@ -6,7 +6,7 @@ import { MyfirstAffText } from '@/components/AffiliateMyfirst';
 export const metadata: Metadata = {
   title: 'myFirst Fone R1・R1sとは｜公式ストアの販売状況（R1sは処分特価9,980円）・使えるSIM・アプリ移行の注意点【2026年11月】',
   description:
-    'myFirst Fone R1sは公式ストアで2色とも売り切れです（2026年12月19日確認）。楽天市場の公式店のレビュー13件の集計、重さ53g・電池580mAhの仕様、使えるSIM、後継のM1・M2との違いを公式情報で整理しています。',
+    'myFirst Fone R1sは公式ストアで2色とも売り切れです（2026年12月30日確認）。楽天市場の公式店のレビュー13件の集計、重さ53g・電池580mAhの仕様、使えるSIM、後継のM1・M2との違いを公式情報で整理しています。',
   keywords: ['myFirst Fone R1', 'myFirst Fone R1s', 'マイファーストフォン R1', 'キッズスマートウォッチ', 'SIM'],
 };
 
@@ -42,7 +42,7 @@ const faqData = [
   },
   {
     q: 'R1s の価格はいくらですか？',
-    a: '公式ストアの「【処分特価】myFirst Fone R1s」は9,980円で、2026年12月19日の確認時点ではスペースブルー・コットンキャンディーの2色とも「売り切れ」と表示されています。商品ページには、在庫限りの販売で完売後の再入荷は未定と記載されています。楽天市場の公式店も売り切れで、価格.comに掲載された最安価格は17,907円でした（いずれも2026年12月19日確認）。別途、通信用のSIMが必要です。',
+    a: '公式ストアの「【処分特価】myFirst Fone R1s」は9,980円で、2026年12月30日の確認時点ではスペースブルー・コットンキャンディーの2色とも「売り切れ」と表示されています。商品ページには、在庫限りの販売で完売後の再入荷は未定と記載されています。楽天市場の公式店も売り切れで、価格.comに掲載された最安価格は17,907円でした（いずれも2026年12月19日確認）。別途、通信用のSIMが必要です。',
   },
   {
     q: 'R1s の口コミ・評判はどうですか？',
@@ -54,7 +54,7 @@ const faqData = [
   },
   {
     q: 'R1s が買えない場合、代わりになる機種はありますか？',
-    a: '2026年12月19日時点で、myFirst Japan 公式ストアの myFirst Fone シリーズでは M1（14,800円）・M2（17,800円）・R2（18,800円）・S4（34,800円）が販売中です。R1s と同じく nanoSIM を入れ替えて使いたい場合は、nanoSIM 付属の M1・M2 が候補になります（M2 は2026年12月9日に商品ページが公開）。機能の違いは「myFirst Fone のレビュー」で整理しています。',
+    a: '2026年12月30日時点で、myFirst Japan 公式ストアの myFirst Fone シリーズでは M1（14,800円）・M2（17,800円）・R2（18,800円）・S4（34,800円）が販売中です。ただし M1・R2・S4 は在庫のある色が1色ずつです（M1 サクラピンク・R2 ブルーベリー・S4 スペースブルー）。公式ストアの年始の発送は2027年1月4日からと案内されています。R1s と同じく nanoSIM を入れ替えて使いたい場合は、nanoSIM 付属の M1・M2 が候補になります（M2 は2026年12月9日に商品ページが公開）。機能の違いは「myFirst Fone のレビュー」で整理しています。',
   },
   {
     q: 'R1・R1s で電話番号を使った通話はできますか？',
@@ -84,7 +84,7 @@ export default function MyfirstFoneR1sPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'myFirst Fone R1・R1sとは', datePublished: '2026-11-17', dateModified: '2026-12-19', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'myFirst Fone R1・R1sとは', datePublished: '2026-11-17', dateModified: '2026-12-30', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'myFirst Fone R1・R1s' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -94,20 +94,20 @@ export default function MyfirstFoneR1sPage() {
             <span className="tag-pill bg-blue text-white">myFirst Fone</span>
           </div>
           <h1 className="text-3xl md:text-4xl font-extrabold text-g800 mb-4">myFirst Fone R1・R1sの販売状況と使う前の注意点</h1>
-          <p className="text-g600 text-lg">myFirst Japan 公式ストアの商品ページとよくある質問の記載をもとに、R1・R1s の現在の扱いと、SIM・アプリの注意点を整理しています（{CHECKED}。販売状況・レビューは{CHECKED2}）。</p>
+          <p className="text-g600 text-lg">myFirst Japan 公式ストアの商品ページとよくある質問の記載をもとに、R1・R1s の現在の扱いと、SIM・アプリの注意点を整理しています（{CHECKED}。販売状況は2026年12月30日確認、レビューは{CHECKED2}）。</p>
         </div>
       </section>
 
       <section className="py-10">
         <div className="mx-auto max-w-4xl px-4">
           <div className="card-hover p-6 mb-8">
-            <h2 className="font-extrabold text-g800 mb-2">結論：R1s は公式ストアで2色とも売り切れです（2026年12月19日確認）。R1 は公式ストアに商品ページがありません</h2>
+            <h2 className="font-extrabold text-g800 mb-2">結論：R1s は公式ストアで2色とも売り切れです（2026年12月30日確認）。R1 は公式ストアに商品ページがありません</h2>
             <p className="text-g600">
               R1・R1s は、SIMを入れ替えられる <strong>nanoSIM 機種</strong>です。使える回線は<strong>ドコモ回線・ソフトバンク回線のみ</strong>で、保護者側は <strong>myFirst Circle アプリ</strong>が必要です（旧アプリは終了）。R1s は公式ストアの処分特価（9,980円）が<strong>2色とも売り切れ</strong>で、再入荷は未定と記載されています。同じ nanoSIM 機種を選ぶ場合は、公式ストアで販売中の <strong>M1（14,800円）・M2（17,800円）</strong>が比較対象になります。
             </p>
           </div>
 
-          <h2 className="section-title">公式ストアでの扱い（2026年12月19日時点）</h2>
+          <h2 className="section-title">公式ストアでの扱い（2026年12月30日時点）</h2>
           <div className="overflow-x-auto mb-3">
             <table className="w-full text-sm border-collapse">
               <thead>
@@ -130,15 +130,23 @@ export default function MyfirstFoneR1sPage() {
                 </tr>
                 <tr className="border-b border-gray-100 align-top">
                   <td className="p-3 font-bold text-g800">S4・R2・M1・M2</td>
-                  <td className="p-3 text-g700">販売中（M1 14,800円・M2 17,800円・R2 18,800円・S4 34,800円）。M2 は2026年12月9日に商品ページが公開</td>
+                  <td className="p-3 text-g700">販売中（M1 14,800円・M2 17,800円・R2 18,800円・S4 34,800円）。M2 は2色とも在庫あり。M1 はサクラピンク、R2 はブルーベリー、S4 はスペースブルー以外の色が「売り切れ」表示。M2 は2026年12月9日に商品ページが公開</td>
                   <td className="p-3 text-g700">S4・R2はeSIM／M1・M2はnanoSIM</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-xs text-g400 mb-8">
-            出典：myFirst Japan 公式ストア「<a href={STORE_R1S} target="_blank" rel="noopener noreferrer" className="text-blue underline">【処分特価】myFirst Fone R1s</a>」「<a href={FONE_SERIES} target="_blank" rel="noopener noreferrer" className="text-blue underline">myFirst Fone シリーズ</a>」・「<a href={STORE_M2} target="_blank" rel="noopener noreferrer" className="text-blue underline">myFirst Fone M2</a>」（{CHECKED2}）、商品ページ一覧（サイトマップ）・「<a href={FAQ_URL} target="_blank" rel="noopener noreferrer" className="text-blue underline">よくある質問</a>」（{CHECKED}）。在庫と価格は変わるため、購入時に公式ストアでご確認ください。
+            出典：myFirst Japan 公式ストア「<a href={STORE_R1S} target="_blank" rel="noopener noreferrer" className="text-blue underline">【処分特価】myFirst Fone R1s</a>」「<a href={FONE_SERIES} target="_blank" rel="noopener noreferrer" className="text-blue underline">myFirst Fone シリーズ</a>」・「<a href={STORE_M2} target="_blank" rel="noopener noreferrer" className="text-blue underline">myFirst Fone M2</a>」（2026年12月30日確認）、商品ページ一覧（サイトマップ）・「<a href={FAQ_URL} target="_blank" rel="noopener noreferrer" className="text-blue underline">よくある質問</a>」（{CHECKED}）。在庫と価格は変わるため、購入時に公式ストアでご確認ください。
           </p>
+
+          <div className="card-hover p-5 mb-8">
+            <h3 className="font-bold text-g800 mb-2">公式ストアの年末年始の発送と問い合わせ</h3>
+            <p className="text-sm text-g700">
+              myFirst Japan の休業期間は2026年12月26日〜2027年1月4日です。公式オンラインストアの注文は休業中も受け付けていますが、年内の出荷は12月29日の注文分までで、その後の注文は1月4日から順次発送されます。メール・フォームの問い合わせへの対応は1月5日からです。
+            </p>
+            <p className="text-xs text-g400 mt-2">出典：myFirst Japan「<a href="https://jp.myfirst.tech/blogs/news-1/2026121401" target="_blank" rel="noopener noreferrer" className="text-blue underline">【更新】クリスマスのお届け・年末年始の休業期間について</a>」（2026年12月30日確認）</p>
+          </div>
 
           <h2 className="section-title">myFirst Fone R1s の主な特徴（公式ストア・FAQの記載）</h2>
           <div className="overflow-x-auto mb-3">
