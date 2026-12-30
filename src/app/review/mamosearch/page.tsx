@@ -5,7 +5,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 export const metadata: Metadata = {
   title: 'まもサーチ3の評判・口コミは？【2026年】月額528円・電池最大2か月のGPSの実力・料金を解説',
   description:
-    'まもサーチ3（BBソフトサービス・現行第3世代）を公式サイトの情報（2026年11月22日確認）でレビューします。本体5,280円・月額528円、保護者は最大5人、電池は最大2か月。機能・料金・注意点を解説します。',
+    'まもサーチ3（BBSS株式会社・現行第3世代）を公式サイトの情報（2026年11月22日確認）でレビューします。本体5,280円・月額528円、保護者は最大5人、電池は最大2か月。機能・料金・注意点を解説します。',
 };
 
 const faqData = [
@@ -14,7 +14,7 @@ const faqData = [
   { q: '第3世代の改良点を教えてください。', a: '公式サイトのトップページでは、お客様の意見・要望をもとに「バッテリーの持続時間や位置情報の精度などをさらにパワーアップ」させたと記載されています。改良点の具体的な一覧や旧製品との数値比較は公式サイトに見当たらないため、当サイトでは記載していません（2026年11月22日確認）。' },
   { q: 'バッテリーはどのくらい持ちますか？', a: 'バッテリー持ち優先モード（更新3〜4分）で最大2か月、頻度優先モード（更新1〜2分）で最大6週間です（公式・2026年11月22日確認）。使い方によって変動します。' },
   { q: 'トーク・通話機能はありますか？', a: '公式サイトにトーク・通話機能の記載はありません。本体のボタンを3秒間長押しすると、現在地を保護者のアプリに発信できます（2026年11月22日確認）。' },
-  { q: 'どこで購入できますか？', a: '公式サイトのストア（https://mamosearch.jp/store/）から購入できます。ほかの販売店での取り扱いは、各販売店でご確認ください。' },
+  { q: 'どこで購入できますか？', a: '公式サイトの取り扱いストア一覧（https://mamosearch.jp/store/）では、まもサーチ3の購入先としてAmazon・楽天市場・Yahoo!ショッピングが案内されています（2026年12月30日確認）。公式FAQには「まもサーチオンラインストアをはじめ、ECサイトでご購入いただきます」と記載されています。' },
 ];
 
 const faqJsonLd = {
@@ -31,7 +31,7 @@ export default function MamosearchPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "まもサーチ3 レビュー", "datePublished": "2026-03-15", "dateModified": "2026-11-22", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "まもサーチ3 レビュー", "datePublished": "2026-03-15", "dateModified": "2026-12-30", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'まもサーチ' }]} />
 
       <section className="bg-green-light py-12">
@@ -43,7 +43,7 @@ export default function MamosearchPage() {
           <h1 className="text-3xl md:text-4xl font-extrabold text-g800 mb-4">
             まもサーチのレビュー
           </h1>
-          <p className="text-g600 text-lg">BBソフトサービスが提供する、月額528円のコンパクトなGPS端末です。</p>
+          <p className="text-g600 text-lg">BBSS株式会社が提供する、月額528円のコンパクトなGPS端末です。</p>
         </div>
       </section>
 
@@ -51,10 +51,11 @@ export default function MamosearchPage() {
         <div className="mx-auto max-w-4xl px-4">
           <h2 className="section-title">まもサーチの概要</h2>
           <p className="text-g600 mb-6">
-            まもサーチは、BBソフトサービスが提供する子供用GPS端末です。
+            まもサーチは、BBSS株式会社が提供する子供用GPS端末です（公式サイトのお知らせの署名による・2026年12月30日確認）。
             本体5,280円・月額528円（年額5,500円）で、1台につき最大5人の保護者（メイン管理者1人＋サブ管理者4人）が位置を確認できます。
             電池はバッテリー持ち優先モードで最大2か月です。
             記載はいずれも公式サイトで2026年11月22日に確認した内容です。
+            運営会社名・購入先・測位方式は、2026年12月30日に公式サイトで再確認しました。公式サイトでは、2026年12月29日〜2027年1月3日の注文分は倉庫休業のため、2027年1月4日から順次発送すると案内されています（2026年12月30日確認）。
           </p>
 
           <div className="grid gap-4 mb-8">
@@ -63,11 +64,11 @@ export default function MamosearchPage() {
               <table className="w-full text-sm">
                 <tbody>
                   {[
-                    ['提供元', 'BBソフトサービス'],
+                    ['提供元', 'BBSS株式会社'],
                     ['世代', '第3世代（最新）'],
                     ['月額料金', '528円（税込）／年額5,500円（税込）'],
                     ['本体価格', '5,280円（税込）'],
-                    ['測位方式', 'GNSS（GPS／みちびき QZSS／BDS／GLONASS）＋周辺のWi-Fi情報など'],
+                    ['測位方式', 'GNSS（GPS／みちびき QZSS／BDS／GLONASS）／Wi-Fi／基地局測位（公式の仕様表・2026年12月30日確認）'],
                     ['バッテリー', '最大2か月（バッテリー持ち優先モード）／最大6週間（頻度優先モード）'],
                     ['見守れる保護者', '1台につき最大5人（メイン1人＋サブ4人）'],
                     ['登録できる端末', '1つのアプリに最大10台'],
