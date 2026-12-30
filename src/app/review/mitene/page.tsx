@@ -6,13 +6,15 @@ import Breadcrumb from '@/components/Breadcrumb';
 export const metadata: Metadata = {
   title: 'みてねみまもりGPSの口コミ・評判｜App Store直近500件の集計・オリコン3位と3機種の違い【2026年12月】',
   description:
-    'みてねみまもりGPSの口コミ・評判を、2026年オリコン顧客満足度（総合75.0点・3位、回答4,952人）、App Storeの評価4.2（約9.6万件）と直近500件のレビュー集計で整理しました。3機種の料金と公式仕様も掲載しています。',
+    'みてねみまもりGPSの口コミ・評判を、2026年オリコン顧客満足度（総合75.0点・3位、回答4,952人）、App Store 4.2・Google Play 4.3と直近500件のレビュー集計で整理しました。3機種別の検証の点数と料金も掲載しています。',
 };
 
 const faqData = [
-  { q: 'みてねみまもりGPSの評判はどうですか？', a: '2026年オリコン顧客満足度ランキング（子ども見守りGPS）では総合75.0点で3位（みもりGPSトークと同点）、評価項目では「初期設定のしやすさ」79.2点・「GPS端末の使いやすさ」78.9点が2位、「位置情報の精度」70.0点は5位でした。App Storeのアプリ評価は4.2（約9.6万件・2026年12月18日確認）です（オリコンは2026年11月12日確認）。エリア通知やボタン操作の手軽さを評価する声が多い一方、位置の更新の遅れや誤差を指摘する声もあります。' },
-  { q: 'みてねみまもりGPSの口コミはどこで読めますか？', a: 'オリコン顧客満足度の企業ページ（life.oricon.co.jp）に利用者の口コミが、App Storeのアプリページにレビューが掲載されています。機種（MG05／トーク／トークPlus）によって機能が異なるため、どの機種に対する口コミかを確認したうえで参考にされることをおすすめします。当ページでは口コミの転載・創作は行わず、傾向の要約と出典・確認日のみを掲載しています。' },
+  { q: 'みてねみまもりGPSの評判はどうですか？', a: '2026年オリコン顧客満足度ランキング（子ども見守りGPS）では総合75.0点で3位（みもりGPSトークと同点）、評価項目では「初期設定のしやすさ」79.2点・「GPS端末の使いやすさ」78.9点が2位、「位置情報の精度」70.0点は5位でした。アプリの評価は、App Storeが4.2（約9.6万件）、Google Playが4.3（9,770件）です（いずれも2026年12月30日確認。オリコンは2026年11月12日確認）。エリア通知やボタン操作の手軽さを評価する声が多い一方、位置の更新の遅れや誤差を指摘する声もあります。' },
+  { q: 'みてねみまもりGPSの口コミはどこで読めますか？', a: 'オリコン顧客満足度の企業ページ（life.oricon.co.jp）に利用者の口コミが、App StoreとGoogle Playのアプリページにレビューが掲載されています。機種（MG05／トーク／トークPlus）によって機能が異なるため、どの機種に対する口コミかを確認したうえで参考にされることをおすすめします。当ページでは口コミの転載・創作は行わず、傾向の要約と出典・確認日のみを掲載しています。' },
   { q: 'みてねみまもりGPSの月額料金はいくら？', a: '公式ヘルプの名称で、GPSプラン（位置情報のみ）が月額528円（税込）、ボイスメッセージ付GPSプラン（トーク・トークPlus）が月額748円（税込）です（2026年12月7日確認）。' },
+  { q: '3機種のうち評価が高いのはどれですか？', a: 'マイベストの検証（子ども見守りGPS 12商品・2026年12月30日確認）では、トークPlus（MB06）が4.55で5位、お知らせボタンモデル（MG05）が4.45で8位、トーク（MT05）が4.35で10位です。コストの低さはMG05の4.71、機能の充実度はトークPlusの5.00が3機種で最も高く、通信システムの精度は3機種とも5.00で同点です。' },
+  { q: 'あとからトークなしの安いプランに変更できますか？', a: '変更できません。利用中のプランを変更する機能は、2025年8月のアプリ更新（バージョン1.12.0）で提供が停止されました（App Storeのバージョン履歴・2026年12月30日確認）。月額はMG05が528円、トークとトークPlusが748円と機種で決まるため、購入前にトーク機能の要否を決めておくことをおすすめします。' },
   { q: 'トークとトークPlusの違いは何ですか？', a: 'どちらもボイスメッセージを送り合える機種です。トークPlus（MB06・2026年発売）は、これに防犯ブザーとディスプレイが加わったモデルで、防犯ブザーが作動すると保護者のスマートフォンに通知が届きます。本体はトーク（MT05）が5,680円、トークPlusが7,480円で、月額はどちらも748円です（2026年11月12日 公式サイト確認）。' },
   { q: 'バッテリーはどれくらい持ちますか？', a: '公式の製品仕様では、お知らせボタンモデル（MG05）は省エネモードで最大2ヶ月、高頻度モードで最大1ヶ月です。トーク対応機種（MT05・MB06）は、トークを1日2往復使う条件で省エネモード最大3週間、高頻度モード最大2週間です（2026年10月25日確認）。いずれも位置情報の更新頻度や使い方によって変動します。更新間隔を長めに設定すると、バッテリーの持ちが向上します。' },
   { q: '本体価格はいくらですか？', a: '本体価格（税込）は、お知らせボタン搭載モデル（MG05）5,280円、トーク（MT05）5,680円、トークPlus（MB06）7,480円です。月額通信費は、GPS端末をアプリに登録してお支払情報（クレジットカード／キャリア決済）を登録した日から発生します（公式ヘルプ・2026年12月7日確認）。時期によっては、キャンペーンによる割引が実施される場合もあります。' },
@@ -34,7 +36,7 @@ export default function MitenePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "みてねみまもりGPSの口コミ・評判と3機種レビュー", "datePublished": "2026-03-15", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "みてねみまもりGPSの口コミ・評判と3機種レビュー", "datePublished": "2026-03-15", "dateModified": "2026-12-30", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'みてねみまもりGPS' }]} />
 
       {/* Hero */}
@@ -60,7 +62,7 @@ export default function MitenePage() {
             <ul className="space-y-1.5 text-sm text-g700">
               <li>・<strong>強み</strong>：東証プライム上場の<strong>MIXI（旧ミクシィ）</strong>が運営しています。用途に応じて<strong>3機種（MG05・トーク・トークPlus）</strong>から選べます。</li>
               <li>・<strong>弱み</strong>：トーク・通話を使う場合は上位プランとなり、月額が上がります。位置精度に特化した設計ではありません。</li>
-              <li>・<strong>評判</strong>：2026年オリコン顧客満足度で<strong>総合75.0点・3位</strong>（回答4,952人）、App Storeの評価は<strong>4.2（約9.6万件・12月18日確認）</strong>です。初期設定・端末の使いやすさの評価が高く、位置情報の精度は6社中5位でした。</li>
+              <li>・<strong>評判</strong>：2026年オリコン顧客満足度で<strong>総合75.0点・3位</strong>（回答4,952人）、アプリの評価は<strong>App Store 4.2（約9.6万件）・Google Play 4.3（9,770件）</strong>です（12月30日確認）。初期設定・端末の使いやすさの評価が高く、位置情報の精度は6社中5位でした。機種別では、マイベストの検証でトークPlusが12商品中5位、MG05が8位、トークが10位です（<a href="#model-review" className="text-blue underline">機種別の評価</a>）。</li>
               <li>・<strong>料金</strong>：月額<strong>528円〜748円</strong>です（機種により異なります）。</li>
               <li>・<strong>適したご家庭</strong>：大手企業が運営する安心感を重視するご家庭、将来トーク機能も使いたいご家庭です。<strong>適さないご家庭</strong>：最安値や位置精度を最優先するご家庭です。</li>
             </ul>
@@ -69,7 +71,7 @@ export default function MitenePage() {
           <MiteneAffBannerSlim className="mt-4 mb-2" />
 
           <h2 className="section-title">口コミ・評判（第三者の調査とアプリ評価）</h2>
-          <p className="text-g600 mb-4 text-sm">当サイトでは、出典を確認できる第三者の調査とアプリストアの評価のみを掲載しています。個別の口コミの転載・創作は行っていません（2026年11月12日確認）。</p>
+          <p className="text-g600 mb-4 text-sm">当サイトでは、出典を確認できる第三者の調査・検証記事と、アプリストアや通販サイトの評価のみを掲載しています。個別の口コミの転載・創作は行っていません。オリコンの値は2026年11月12日の確認です。</p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full text-sm">
               <thead>
@@ -89,7 +91,8 @@ export default function MitenePage() {
                   ['サポートサービス', '70.1点・4位', '同上'],
                   ['位置情報の精度', '70.0点・5位', '同上'],
                   ['推奨意向／継続意向', '89.6点／93.6点', '同上'],
-                  ['アプリの評価', '4.2（約9.6万件・2026年12月18日確認）', 'App Store「みてねみまもりGPS」（MIXI, Inc.）'],
+                  ['アプリの評価（iPhone）', '4.2（約9.6万件・2026年12月30日確認）', 'App Store「みてねみまもりGPS」（MIXI, Inc.）'],
+                  ['アプリの評価（Android）', '4.3（9,770件・2026年12月30日確認）', 'Google Play「みてねみまもりGPS」（MIXI, Inc.）'],
                   ['商品レビュー（トーク MT05）', '4.29（1,024件。星5 576件／星4 297件／星3 67件／星2 40件／星1 44件）', '楽天市場 ミクシィ楽天市場店（2026年12月7日確認）'],
                 ].map(([k, v, src]) => (
                   <tr key={k} className="border-b border-g100">
@@ -159,6 +162,73 @@ export default function MitenePage() {
             </ul>
             <p className="text-xs text-g400 mt-3">出典：Apple が公開している App Store（日本）のレビュー一覧（みてねみまもりGPS・新しい順の上限500件）を2026年12月18日に取得し、当サイトで集計しました。話題の分類は本文のキーワードによるもので、1件が複数の話題に該当する場合があります。アプリのレビューは全機種（MG05・トーク・トークPlus）共通で、不満のある方ほど本文を書き込みやすい傾向がある点にご注意ください。</p>
           </div>
+
+          <h2 id="model-review" className="section-title">機種別の評価（マイベストの検証とアプリオの実機レビュー）</h2>
+          <p className="text-g600 mb-4 text-sm">アプリの評価やオリコンの得点は、3機種をまとめた値です。機種ごとの違いは、マイベストが子ども見守りGPS 12商品を比べた検証の点数で確認できます。</p>
+          <div className="overflow-x-auto mb-3">
+            <table className="w-full text-sm min-w-0">
+              <thead>
+                <tr className="border-b-2 border-g200 bg-blue-light text-left">
+                  <th className="py-2 px-2 text-g700">検証の項目</th>
+                  <th className="py-2 px-2 text-g700">MG05</th>
+                  <th className="py-2 px-2 text-g700">トーク</th>
+                  <th className="py-2 px-2 text-g700">トークPlus</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  ['総合（12商品中の順位）', '4.45 (8位)', '4.35 (10位)', '4.55 (5位)'],
+                  ['コストの低さ', '4.71', '3.93', '3.88'],
+                  ['通信システムの精度', '5.00', '5.00', '5.00'],
+                  ['更新頻度の調整しやすさ', '4.15', '4.15', '4.15'],
+                  ['機能の充実度', '4.25', '4.40', '5.00'],
+                ].map(([k, a, b, c]) => (
+                  <tr key={k} className="border-b border-g100">
+                    <td className="py-2 px-2 font-semibold text-g700">{k}</td>
+                    <td className="py-2 px-2">{a}</td>
+                    <td className="py-2 px-2">{b}</td>
+                    <td className="py-2 px-2">{c}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <ul className="space-y-1.5 text-sm text-g700 mb-3">
+            <li>・3機種の点差は、費用と機能から生じています。通信システムの精度と更新頻度の調整しやすさは同点です。</li>
+            <li>・費用を抑える場合はMG05、防犯ブザーまで1台にまとめる場合はトークPlusの点数が高くなっています。</li>
+            <li>・「通信システムの精度」は12商品中11商品が満点で、差がつきにくい項目です。利用者が答えたオリコンの「位置情報の精度」は6社中5位です。評価の方法が異なるため、当サイトでは両方を掲載しています。</li>
+          </ul>
+          <p className="text-xs text-g400 mb-8">出典：<a href="https://my-best.com/31639" target="_blank" rel="noopener nofollow" className="text-blue underline">マイベスト「子ども見守りGPSのおすすめ人気ランキング」</a>（2026年12月24日更新・2026年12月30日確認）。コストの検証は2026年7月24日時点の情報にもとづくと記載されています。</p>
+
+          <div className="card-hover p-5 mb-8">
+            <h3 className="font-bold text-g800 mb-2">アプリオ編集部がトーク（MT05）を約1週間使った結果</h3>
+            <ul className="space-y-1.5 text-sm text-g700">
+              <li>・<strong>通知</strong>：学校をみまもりスポットに登録したところ、登校時・下校時ともすぐに通知が届き、通知漏れはありませんでした。</li>
+              <li>・<strong>電池</strong>：約1週間の使用で残量は約80％でした。トークはほとんど使っていない条件です。</li>
+              <li>・<strong>電車での移動</strong>：途中で約15分間、測位できない時間がありました。同時に持たせたBoTトークは、電車の移動中も更新されていました。</li>
+              <li>・<strong>トークの受信</strong>：カバンやランドセルの中に入れていると、届いても気づかないことが多いとしています。</li>
+              <li>・<strong>取り付け</strong>：付属のストラップはランドセルに付けるには長めで、短くする工夫が必要としています。</li>
+            </ul>
+            <p className="text-xs text-g400 mt-3">出典：<a href="https://appllio.com/mitene-gps-review" target="_blank" rel="noopener nofollow" className="text-blue underline">アプリオ「みてねみまもりGPSトークってどう？」</a>（2026年4月24日付・2026年12月30日確認）を当サイトで要約しました。1つの家庭での結果です。同サイトは、広告主との取引関係にもとづき対価を受け取ることがあると明記しています。</p>
+          </div>
+
+          <h2 className="section-title">口コミで挙がる不満と、アプリで確認できること</h2>
+          <p className="text-g600 mb-4 text-sm">App Storeのレビューで挙がった話題（位置・トーク・料金）について、MIXIが公開しているアプリの更新履歴から、関係する機能を整理しました。</p>
+          <div className="space-y-3 mb-3">
+            {[
+              ['位置がずれる', 'アプリの「位置精度の調整」にある「有効な測位レベル」で、地図に表示する測位の精度を選べます（2024年7月のバージョン1.9.0で追加）。高精度の位置だけを表示することも、除外されていた低精度の位置を含めることもできます。'],
+              ['位置が更新されない', '地図画面の「最終測位」の時刻をタップすると、測位履歴が開きます。GPS・Wi-Fiなどの測位方式と精度を時系列で確認でき、誤差が大きく地図に表示されなかった測位もわかります（2023年4月のバージョン1.7.0で追加）。'],
+              ['トーク（ボイスメッセージ）を残したい', '端末から届いたボイスメッセージをダウンロードできます（2025年10月のバージョン1.13.0で追加）。'],
+              ['料金プランを変えたい', '利用中のプランを変更する機能は、2025年8月のバージョン1.12.0で提供を停止しています。月額は機種で決まるため、購入前にトーク機能の要否を決めておく必要があります。'],
+            ].map(([k, v]) => (
+              <div key={k} className="rounded-xl border border-g200 p-4">
+                <h3 className="font-bold text-g800 text-sm mb-1">{k}</h3>
+                <p className="text-sm text-g700">{v}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-sm text-g700 mb-3">通知が届かない場合や、位置が更新されない場合の確認手順は、<Link href="/knowledge/mitene-not-updating/" className="text-blue underline">みてねみまもりGPSが更新されないときの確認方法</Link>にまとめています。</p>
+          <p className="text-xs text-g400 mb-8">出典：App Store「みてねみまもりGPS」のバージョン履歴（2026年12月30日確認）。確認時点の最新は12月14日公開のバージョン1.17.0で、ログイン時の二段階認証が追加されています。</p>
 
           <h2 className="section-title">みてねみまもりGPSとは</h2>
           <p className="text-g600 mb-6">
