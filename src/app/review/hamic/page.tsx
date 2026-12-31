@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumb from '@/components/Breadcrumb';
-import { HamicAffText } from '@/components/AffiliateHamic';
 
 export const metadata: Metadata = {
   title: 'Hamic（ハミック）の口コミ・評判｜App Store 3.3・Google Play 2.8と2028年春のサービス終了予定【2026年11月】',
@@ -253,7 +252,6 @@ export default function HamicPage() {
           <div className="mt-10 text-center bg-blue-light rounded-2xl p-8">
             <h2 className="text-xl font-extrabold text-g800 mb-3">Hamicが気になる方へ</h2>
             <p className="text-g600 mb-6 text-sm">端末の販売とシェアプランの受付は終了しています（2026年12月29日 公式確認）。これから端末を選ぶ場合は、ほかの機種をご検討ください。</p>
-            <div className="mb-6"><HamicAffText /></div>
             <div className="flex flex-wrap justify-center gap-4">
               <Link href="/" className="btn-primary">他の機種と比較する</Link>
               <Link href="/review/kids-phone/" className="btn-accent">キッズケータイとの比較を見る</Link>
