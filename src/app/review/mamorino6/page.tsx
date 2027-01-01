@@ -18,6 +18,7 @@ const COCO = 'https://www.855756.com/mobile-mamorino/';
 const KAKAKU = 'https://kakaku.com/item/J0000040556/';
 const MINHYO = 'https://minhyo.jp/aukddi-kids';
 const CHECKED = '2026年12月22日確認';
+const DEVICE = 'https://www.au.com/mobile/service/anshin-navi/enabled-device/';
 
 const specs: [string, string][] = [
   ['発売日', '2023年2月10日（メーカー：SHARP）'],
@@ -31,7 +32,7 @@ const specs: [string, string][] = [
   ['カメラ', 'メイン約500万画素・サブ約200万画素（mamorinoシリーズ初のカメラ搭載）'],
   ['防水・防塵', 'IPX5／IPX8・IP6X（泡タイプのハンドソープで洗える）'],
   ['耐衝撃', 'MIL-STD-810H Method 516.8 準拠の試験（高さ1.22mから鋼板に26方向で落下）'],
-  ['SIM', 'nanoSIM／eSIM（どちらか片方で利用）'],
+  ['SIM', 'nanoSIM／eSIM（どちらか片方で利用。eSIMで使う場合、保護者が居場所を確認する安心ナビ（げんざいち）は使えません：au公式・2027年1月2日確認）'],
 ];
 
 const faqData = [
@@ -65,7 +66,7 @@ const faqData = [
   },
   {
     q: '解約金はかかりますか？',
-    a: '料金プランページでは、2025年10月1日以降に新規契約した回線を1年以内に解約した場合、660円の契約解除料がかかると案内されています。',
+    a: '料金プランページでは、2025年10月1日以降に新規契約した回線を1年以内に解約した場合、ジュニアケータイプランMEは660円、ジュニアケータイプランNは550円の契約解除料がかかると案内されています（2025年9月30日までに新規契約した回線は条件が異なります。au公式・2027年1月2日確認）。',
   },
 ];
 
@@ -79,7 +80,7 @@ export default function Mamorino6Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'mamorino6（au）のレビュー', datePublished: '2026-11-24', dateModified: '2026-12-22', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'mamorino6（au）のレビュー', datePublished: '2026-11-24', dateModified: '2027-01-02', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'mamorino6' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -157,7 +158,7 @@ export default function Mamorino6Page() {
             </table>
           </div>
           <p className="text-xs text-g400 mb-8">
-            出典：<a href={PLAN} target="_blank" rel="noopener noreferrer" className="text-blue underline">au「ジュニアケータイプランME」</a>・<a href={PLAN_N} target="_blank" rel="noopener noreferrer" className="text-blue underline">「ジュニアケータイプランN」</a>、<a href={PRODUCT} target="_blank" rel="noopener noreferrer" className="text-blue underline">mamorino6 製品ページ（安心ナビ・注記）</a>、<a href={COCO} target="_blank" rel="noopener noreferrer" className="text-blue underline">セコム「mamorino」</a>（{CHECKED}）。別途、電話ユニバーサルサービス料などがかかります。au PAY カードお支払い割は「スマイルハート割引」と重ねて適用できないと記載されています。本体代金は契約状況や購入店で異なるため掲載していません。
+            出典：<a href={PLAN} target="_blank" rel="noopener noreferrer" className="text-blue underline">au「ジュニアケータイプランME」</a>・<a href={PLAN_N} target="_blank" rel="noopener noreferrer" className="text-blue underline">「ジュニアケータイプランN」</a>、<a href={DEVICE} target="_blank" rel="noopener noreferrer" className="text-blue underline">安心ナビ 対応機種（eSIMの注意・2027年1月2日確認）</a>、<a href={PRODUCT} target="_blank" rel="noopener noreferrer" className="text-blue underline">mamorino6 製品ページ（安心ナビ・注記）</a>、<a href={COCO} target="_blank" rel="noopener noreferrer" className="text-blue underline">セコム「mamorino」</a>（{CHECKED}）。別途、電話ユニバーサルサービス料などがかかります。au PAY カードお支払い割は「スマイルハート割引」と重ねて適用できないと記載されています。本体代金は契約状況や購入店で異なるため掲載していません。
           </p>
 
           <p className="text-sm text-g600 mb-3">安心ナビの口コミ（App Storeレビューの集計）・対応機種・au以外の回線での利用条件は、<Link href="/review/anshin-navi/" className="text-blue underline">安心ナビ（au）の口コミ・評判</Link>のページにまとめています。</p>
