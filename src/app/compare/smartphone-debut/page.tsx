@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   keywords: ['スマホデビュー 比較', 'スマホデビュープラン 比較', '子供 スマホ プラン 比較', 'U15 はじめてスマホ', 'U12バリュープラン'],
 };
 
-const CHECKED = '2026年11月30日確認';
+const CHECKED = '2027年1月1日確認';
 
 type Row = { carrier: string; plan: string; age: string; data: string; price: string; discount: string; href: string };
 
@@ -18,15 +18,19 @@ const rows: Row[] = [
   { carrier: 'au', plan: 'U12バリュープラン', age: '申込時に5〜12歳（13歳以降も継続可）', data: '通信速度は最大300kbps', price: '1,870円', discount: 'U12家族割1,100円＋au PAY カードお支払い割220円で550円', href: 'https://www.au.com/mobile/charge/smartphone/plan/u12value/' },
   { carrier: 'au', plan: 'U18バリュープラン', age: '申込時に5〜18歳', data: '20GBまで（22歳まで2段階）', price: '割引前 3GBまで2,398円・20GBまで4,048円', discount: '各種割引の適用後 3GBまで1,078円・20GBまで2,728円', href: 'https://www.au.com/mobile/charge/smartphone/plan/u18value/' },
   { carrier: 'ソフトバンク', plan: 'スマホデビュープラン2', age: '新規は5〜18歳。ケータイからの機種変更・のりかえは5〜18歳または60歳以上', data: '3GB／30GB', price: '3GBまで1,958円・30GBまで4,246円', discount: '家族3人加入＋PayPayカード ゴールド払いで3GBまで858円・30GBまで3,146円', href: 'https://www.softbank.jp/mobile/price_plan/data/sumaho-debut-plan2/' },
-  { carrier: 'ワイモバイル', plan: 'ワイモバ親子割（シンプル3 M／L）', age: '申込時の使用者が5〜18歳', data: 'シンプル3 M／L（S は対象外）', price: '公式の料金ページを参照', discount: '基本使用料を13か月目まで毎月1,100円割引（家族も対象）', href: 'https://www.ymobile.jp/sp/oyako/' },
-  { carrier: 'UQ mobile', plan: 'UQ親子応援割（コミコミプランバリュー／トクトクプラン2）', age: '契約者または利用者が5〜18歳', data: '対象プランに準じる', price: '公式の料金ページを参照', discount: '条件を満たした翌月から1年間、毎月1,100円割引（受付は2026年11月19日から）', href: 'https://www.uqwimax.jp/mobile/ouenwari/' },
+  { carrier: 'ワイモバイル', plan: 'ワイモバ親子割（シンプル3 M／L）', age: '申込時の使用者が5〜18歳', data: 'シンプル3 M 30GB／L 35GB（S は対象外）', price: '基本使用料 シンプル3 M 4,378円・L 5,478円', discount: '基本使用料を13か月目まで毎月1,100円割引（家族も対象）', href: 'https://www.ymobile.jp/sp/oyako/' },
+  { carrier: 'UQ mobile', plan: 'UQ親子応援割（コミコミプランバリュー／トクトクプラン2）', age: '契約者または利用者が5〜18歳', data: 'コミコミプランバリュー 35GB・トクトクプラン2 30GB', price: '割引前 コミコミプランバリュー 3,828円・トクトクプラン2 4,048円', discount: '条件を満たした翌月から1年間、毎月1,100円割引（受付は2026年11月19日から・受付終了時期は公式で「別途ご案内」）', href: 'https://www.uqwimax.jp/mobile/ouenwari/' },
   { carrier: '楽天モバイル', plan: '最強こども割（Rakuten最強プラン）', age: '13歳の誕生月前月まで・子ども名義', data: '使った分だけ（3GB／20GB／無制限）', price: '3GBまで1,078円・20GBまで2,178円・無制限3,278円', discount: '3GBまでの月は440円、3GB超の月は110円割引', href: 'https://network.mobile.rakuten.co.jp/fee/kids/' },
 ];
 
 const faqData = [
   {
     q: '子どもの初めてのスマホに向けたプランは、どの会社にありますか？',
-    a: 'ドコモ（スマホデビュープラン U15）、au（U12バリュープラン・U18バリュープラン）、ソフトバンク（スマホデビュープラン2）は専用の料金プランを、ワイモバイル（ワイモバ親子割）・UQ mobile（UQ親子応援割）・楽天モバイル（最強こども割）は既存プランへの割引を用意しています（2026年11月30日確認）。',
+    a: 'ドコモ（スマホデビュープラン U15）、au（U12バリュープラン・U18バリュープラン）、ソフトバンク（スマホデビュープラン2）は専用の料金プランを、ワイモバイル（ワイモバ親子割）・UQ mobile（UQ親子応援割）・楽天モバイル（最強こども割）は既存プランへの割引を用意しています（2027年1月1日確認）。',
+  },
+  {
+    q: 'UQ mobile・ワイモバイルで子どものスマホデビューをすると月額はいくらですか？',
+    a: '公式の割引例では、UQ mobile のトクトクプラン2（割引前4,048円）は、UQ親子応援割・自宅セット割・au PAY カードお支払い割の適用で1年間1,628円、自宅セット割の代わりに家族セット割の場合は2,178円です。ワイモバイルのシンプル3 M（基本使用料4,378円）は、ワイモバ親子割・おうち割 光セット(A)・PayPayカード ゴールド支払いの割引で858円（14か月目以降1,958円）です。いずれも自宅のインターネットや指定カードなどの条件があるため、条件を満たさない場合は高くなります（2027年1月1日確認）。',
   },
   {
     q: '割引後の最安額はそのまま信用してよいですか？',
@@ -56,7 +60,7 @@ export default function SmartphoneDebutComparePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'スマホデビューのプラン比較｜携帯6社の子ども向け料金と対象年齢', datePublished: '2026-11-30', dateModified: '2026-11-30', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'スマホデビューのプラン比較｜携帯6社の子ども向け料金と対象年齢', datePublished: '2026-11-30', dateModified: '2027-01-01', author: { '@type': 'Organization', name: '子供見守りGPS最新情報 編集部', url: 'https://gps-kodomo.com/' }, publisher: { '@type': 'Organization', name: '子供見守りGPS最新情報' } }) }} />
       <Breadcrumb items={[{ name: '比較', href: '/compare/' }, { name: 'スマホデビューのプラン比較' }]} />
 
       <section className="bg-[#F4F7FA] py-12">
@@ -107,7 +111,54 @@ export default function SmartphoneDebutComparePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-g400 mb-8">出典：表内の各社公式ページ（{CHECKED}）。au U18バリュープランの「各種割引の適用後」の料金は公式ページの表示で、割引の条件は公式ページをご確認ください。ワイモバイル・UQ mobile は既存プランへの割引のため、プラン本体の月額は各社の料金ページでご確認ください。通話料・端末代金・各種手数料は含みません。</p>
+          <p className="text-xs text-g400 mb-8">出典：表内の各社公式ページ（{CHECKED}）。au U18バリュープランの「各種割引の適用後」の料金は公式ページの表示で、割引の条件は公式ページをご確認ください。ワイモバイル・UQ mobile は既存プランへの割引のため、表の月額は割引の対象になるプラン本体の料金です。通話料・端末代金・各種手数料は含みません。</p>
+
+          <h2 className="section-title">UQ mobile・ワイモバイルの子ども回線の月額（公式の割引例）</h2>
+          <p className="text-sm text-g700 mb-3">UQ mobile とワイモバイルは子ども専用のプランではなく、既存のプランに親子向けの割引を重ねる形です。公式ページに載っている割引の内訳を、そのまま表にしています（{CHECKED}・税込）。</p>
+          <div className="overflow-x-auto mb-3">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-blue-light">
+                  <th className="p-3 text-left border-b-2 border-blue">会社・プラン</th>
+                  <th className="p-3 text-left border-b-2 border-blue">割引前</th>
+                  <th className="p-3 text-left border-b-2 border-blue">公式の割引例の内訳</th>
+                  <th className="p-3 text-left border-b-2 border-blue">割引後（期間）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-gray-100 align-top">
+                  <td className="p-3 text-g800"><strong>UQ mobile</strong><br />トクトクプラン2（30GB）</td>
+                  <td className="p-3 text-g700">4,048円</td>
+                  <td className="p-3 text-g700">UQ親子応援割 −1,100円／自宅セット割 −1,100円／au PAY カードお支払い割 −220円</td>
+                  <td className="p-3 text-g700">1,628円（1年間）。自宅セット割の代わりに家族セット割（−550円）の場合は2,178円</td>
+                </tr>
+                <tr className="border-b border-gray-100 align-top">
+                  <td className="p-3 text-g800"><strong>UQ mobile</strong><br />コミコミプランバリュー（親子応援プラン）</td>
+                  <td className="p-3 text-g700">3,828円</td>
+                  <td className="p-3 text-g700">UQ親子応援割 −1,100円（1年間）／UQコミコミおトク割 −660円（加入から最大13か月。au PAY ゴールドカードの条件を満たすと14か月目以降も継続）</td>
+                  <td className="p-3 text-g700">2,068円（1年間）。公式の表示では14か月目以降3,168円、au PAY ゴールドカードの条件なしの場合3,828円</td>
+                </tr>
+                <tr className="border-b border-gray-100 align-top">
+                  <td className="p-3 text-g800"><strong>ワイモバイル</strong><br />シンプル3 M（30GB）</td>
+                  <td className="p-3 text-g700">4,378円</td>
+                  <td className="p-3 text-g700">ワイモバ親子割 −1,100円／おうち割 光セット(A) −1,650円／PayPayカード割（ゴールド）−550円／同 増額特典 −220円</td>
+                  <td className="p-3 text-g700">858円（翌月から12か月間）。14か月目以降1,958円</td>
+                </tr>
+                <tr className="border-b border-gray-100 align-top">
+                  <td className="p-3 text-g800"><strong>ワイモバイル</strong><br />シンプル3 L（35GB）</td>
+                  <td className="p-3 text-g700">5,478円</td>
+                  <td className="p-3 text-g700">シンプル3 M と同じ4つの割引</td>
+                  <td className="p-3 text-g700">1,958円（翌月から12か月間）。14か月目以降3,058円</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <ul className="space-y-1.5 text-xs text-g500 mb-8">
+            <li>・UQ mobile の自宅セット割・ワイモバイルのおうち割 光セット(A)は、自宅のインターネット（SoftBank Air など）や電気の契約が条件です。au PAY ゴールドカード・PayPayカード ゴールドは年会費11,000円がかかります。</li>
+            <li>・UQ mobile のコミコミプランバリュー（親子応援プラン）は、このほかに300GBのデータ容量が提供されます（My UQ mobile での受け取りが必要・受け取りから3年間有効）。</li>
+            <li>・UQ親子応援割・ワイモバ親子割は、子ども（5〜18歳）と同じ家族割引のグループに入った家族の回線も対象です。</li>
+            <li>・出典：{a('https://www.uqwimax.jp/mobile/ouenwari/', 'UQ mobile「UQ親子応援割」')}、{a('https://www.ymobile.jp/sp/oyako/', 'ワイモバイル「ワイモバ親子割」')}（{CHECKED}）</li>
+          </ul>
 
           <h2 className="section-title">各社の注意点</h2>
           <ul className="space-y-2 text-sm text-g700 mb-3">
