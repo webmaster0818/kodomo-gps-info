@@ -38,7 +38,7 @@ export default function TrackimoPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "トラッキモGPS（Trackimo）のレビュー｜料金・電池持ち・防水・特徴を解説", "datePublished": "2026-07-02", "dateModified": "2026-12-15", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Article", "headline": "トラッキモGPS（Trackimo）のレビュー｜料金・電池持ち・防水・特徴を解説", "datePublished": "2026-07-02", "dateModified": "2027-01-02", "author": {"@type": "Organization", "name": "子供見守りGPS最新情報 編集部", "url": "https://gps-kodomo.com/"}, "publisher": {"@type": "Organization", "name": "子供見守りGPS最新情報"}}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Product", "name": "トラッキモGPS（Trackimo）", "brand": {"@type": "Brand", "name": "Trackimo"}}) }} />
       <Breadcrumb items={[{ name: 'GPS端末レビュー', href: '/review/' }, { name: 'トラッキモGPS（Trackimo）' }]} />
 
@@ -59,6 +59,18 @@ export default function TrackimoPage() {
 
       <section className="py-10">
         <div className="mx-auto max-w-4xl px-4">
+          {/* 料金の直答 */}
+          <div className="card-hover p-6 mb-8 border-l-4 border-green rounded-xl">
+            <h2 className="font-extrabold text-g800 mb-2">トラッキモGPSの料金（結論）</h2>
+            <ul className="text-sm text-g700 space-y-1">
+              <li>・端末の購入費用に<strong>1年間の利用料が含まれます</strong>（TrackiPetは3か月分）。</li>
+              <li>・2年目以降は<strong>年契約6,600円（税込）</strong>または<strong>月次契約660円（税込）</strong>で更新します。</li>
+              <li>・月次契約で12か月続けると7,920円となり、年契約のほうが1,320円安く、1か月あたり550円相当です（当サイト計算）。</li>
+              <li>・端末本体の価格は公式サイトに掲載されていないため、購入先の販売店でご確認ください。</li>
+            </ul>
+            <p className="text-xs text-g500 mt-2">（出典：トラッキモGPS公式 トップページ・FAQ 2027年1月2日確認）</p>
+          </div>
+
           {/* 位置づけの注意 */}
           <div className="card-hover p-6 mb-8 bg-blue-light/50 border-l-4 border-blue rounded-xl">
             <h2 className="font-extrabold text-g800 mb-2">トラッキモは「子供専用」ではなく汎用GPSトラッカー</h2>
